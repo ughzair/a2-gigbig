@@ -1,0 +1,74 @@
+[
+ {
+  "id": "data_analyst-r00",
+  "project": "data_analyst-p13",
+  "text": "Great work on our property valuation pipeline. They built interactive workbooks that managers filter themselves. Communication was clear.",
+  "rating": 4.8
+ },
+ {
+  "id": "data_analyst-r01",
+  "project": "data_analyst-p14",
+  "text": "Great work on our product catalogue pipeline. They queried billions of rows in Google's serverless warehouse. Communication was clear.",
+  "rating": 4.8
+ },
+ {
+  "id": "data_analyst-r02",
+  "project": "data_analyst-p17",
+  "text": "Great work on our cart recovery portal. They connected free Google reporting to the marketing sources. Communication was clear.",
+  "rating": 4.8
+ },
+ {
+  "id": "data_analyst-r03",
+  "project": "data_analyst-p05",
+  "text": "Great work on our shipment tracking service. They published Microsoft dashboards with DAX measures. Communication was clear.",
+  "rating": 4.8
+ },
+ {
+  "id": "data_analyst-r04",
+  "project": "data_analyst-p00",
+  "text": "Great work on our student support assistant. They published Microsoft dashboards with DAX measures. Communication was clear.",
+  "rating": 4.5
+ },
+ {
+  "id": "data_analyst-r05",
+  "project": "data_analyst-p03",
+  "text": "Great work on our delivery routing portal. They queried billions of rows in Google's serverless warehouse. Communication was clear.",
+  "rating": 5.0
+ },
+ {
+  "id": "data_analyst-r06",
+  "project": "data_analyst-p02",
+  "text": "Great work on our property valuation toolkit. They scheduled the daily pipeline as a dependency graph of tasks. Communication was clear.",
+  "rating": 4.8
+ },
+ {
+  "id": "data_analyst-r07",
+  "project": "data_analyst-p09",
+  "text": "Great work on our booking pipeline. They version-controlled the warehouse transformations as tested models. Communication was clear.",
+  "rating": 4.5
+ },
+ {
+  "id": "data_analyst-r08",
+  "project": "data_analyst-p01",
+  "text": "Great work on our defect inspection assistant. They built interactive workbooks that managers filter themselves. Communication was clear.",
+  "rating": 4.8
+ },
+ {
+  "id": "data_analyst-r09",
+  "project": "data_analyst-p19",
+  "text": "Great work on our student support pipeline. They used Power BI for this part. Communication was clear.",
+  "rating": 4.8
+ },
+ {
+  "id": "data_analyst-r10",
+  "project": "data_analyst-p16",
+  "text": "Great work on our lab report portal. The work relied on Tableau. Communication was clear.",
+  "rating": 5.0
+ },
+ {
+  "id": "data_analyst-r11",
+  "project": "data_analyst-p06",
+  "text": "Great work on our machine downtime service. They automated the finance spreadsheet with formulas and pivot tables. Communication was clear.",
+  "rating": 4.8
+ }
+]

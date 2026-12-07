@@ -1,0 +1,16 @@
+Omar Siddiqui (synthetic)
+Data Analyst
+
+Skills: SQL, Power BI, Tableau, pandas, dbt, Airflow, Excel, Looker Studio, BigQuery, A/B Testing, Forecasting, Python
+
+Projects:
+- Student Support Assistant (education, 2025): reduced manual handling time by 23%
+- Defect Inspection Assistant (manufacturing, 2024): raised completion rate by 22%
+- Property Valuation Toolkit (real estate, 2025): reduced manual handling time by 43%
+- Delivery Routing Portal (logistics, 2024): raised completion rate by 14%
+- Loan Screening Dashboard (fintech, 2024): raised completion rate by 38%
+- Shipment Tracking Service (logistics, 2025): reduced manual handling time by 27%
+- Machine Downtime Service (manufacturing, 2025): raised completion rate by 39%
+- Delivery Routing Assistant (logistics, 2025): reduced manual handling time by 43%
+- Ad Reporting Dashboard (media, 2024): cut reporting delay by 29%
+- Booking Pipeline (hospitality, 2024): cut reporting delay by 48%

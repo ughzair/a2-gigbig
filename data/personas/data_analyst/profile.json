@@ -1,0 +1,22 @@
+{
+ "id": "data_analyst",
+ "name": "Omar Siddiqui (synthetic)",
+ "headline": "Data Analyst",
+ "skills": [
+  "SQL",
+  "Power BI",
+  "Tableau",
+  "pandas",
+  "dbt",
+  "Airflow",
+  "Excel",
+  "Looker Studio",
+  "BigQuery",
+  "A/B Testing",
+  "Forecasting",
+  "Python"
+ ],
+ "hourly_rate": 28,
+ "min_budget": 150,
+ "weekly_connects": 60
+}

@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "ai_engineer-pp000",
+  "project": "ai_engineer-p12",
+  "skill": "PyTorch",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. PyTorch handled this stage. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp001",
+  "project": "ai_engineer-p17",
+  "skill": "RAG",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used RAG for this part. The project raised completion rate by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp002",
+  "project": "ai_engineer-p07",
+  "skill": "NLP",
+  "text": "Your real estate NLP problem is close to a rent collection pipeline I delivered. I used NLP for this part. The project raised completion rate by 26%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp003",
+  "project": "ai_engineer-p06",
+  "skill": "LangChain",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on LangChain. The project reduced manual handling time by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp004",
+  "project": "ai_engineer-p04",
+  "skill": "Pinecone",
+  "text": "Your media Pinecone problem is close to a ad reporting portal I delivered. Pinecone handled this stage. The project reduced manual handling time by 20%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp005",
+  "project": "ai_engineer-p15",
+  "skill": "MLflow",
+  "text": "Your e-commerce MLflow problem is close to a product catalogue dashboard I delivered. MLflow handled this stage. The project cut reporting delay by 18%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp006",
+  "project": "ai_engineer-p08",
+  "skill": "Celery",
+  "text": "Your education Celery problem is close to a student support toolkit I delivered. I used Celery for this part. The project reduced manual handling time by 26%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp007",
+  "project": "ai_engineer-p03",
+  "skill": "Celery",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Celery. The project reduced manual handling time by 12%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp008",
+  "project": "ai_engineer-p18",
+  "skill": "LangChain",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on LangChain. The project cut reporting delay by 42%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp009",
+  "project": "ai_engineer-p17",
+  "skill": "Celery",
+  "text": "Your education Celery problem is close to a student support dashboard I delivered. We moved slow work into background queue workers with retries. The project raised completion rate by 23%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp010",
+  "project": "ai_engineer-p05",
+  "skill": "Pinecone",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Pinecone handled this stage. The project cut reporting delay by 31%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp011",
+  "project": "ai_engineer-p11",
+  "skill": "Computer Vision",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Computer Vision. The project cut reporting delay by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp012",
+  "project": "ai_engineer-p08",
+  "skill": "NLP",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on NLP. The project reduced manual handling time by 26%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp013",
+  "project": "ai_engineer-p14",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Python. The project cut reporting delay by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp014",
+  "project": "ai_engineer-p19",
+  "skill": "Docker",
+  "text": "Your media Docker problem is close to a ad reporting portal I delivered. Docker handled this stage. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp015",
+  "project": "ai_engineer-p19",
+  "skill": "Docker",
+  "text": "Your media Docker problem is close to a ad reporting portal I delivered. I used Docker for this part. The project reduced manual handling time by 27%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp016",
+  "project": "ai_engineer-p03",
+  "skill": "RAG",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We answered questions from the client's own documents with cited passages. The project reduced manual handling time by 12%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp017",
+  "project": "ai_engineer-p03",
+  "skill": "Pinecone",
+  "text": "Your agriculture Pinecone problem is close to a produce grading assistant I delivered. Pinecone handled this stage. The project reduced manual handling time by 12%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp018",
+  "project": "ai_engineer-p08",
+  "skill": "LangGraph",
+  "text": "Your education LangGraph problem is close to a student support toolkit I delivered. We modelled the assistant as a state machine with checkpoints. The project reduced manual handling time by 26%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp019",
+  "project": "ai_engineer-p18",
+  "skill": "AWS",
+  "text": "Your real estate AWS problem is close to a listing enquiry portal I delivered. AWS handled this stage. The project cut reporting delay by 42%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp020",
+  "project": "ai_engineer-p03",
+  "skill": "Pinecone",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Pinecone handled this stage. The project reduced manual handling time by 12%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp021",
+  "project": "ai_engineer-p06",
+  "skill": "Pinecone",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Pinecone. The project reduced manual handling time by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp022",
+  "project": "ai_engineer-p10",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Python. The project cut reporting delay by 29%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp023",
+  "project": "ai_engineer-p02",
+  "skill": "LangGraph",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. LangGraph handled this stage. The project raised completion rate by 38%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp024",
+  "project": "ai_engineer-p19",
+  "skill": "Computer Vision",
+  "text": "Your media Computer Vision problem is close to a ad reporting portal I delivered. Computer Vision handled this stage. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp025",
+  "project": "ai_engineer-p12",
+  "skill": "PyTorch",
+  "text": "Your logistics PyTorch problem is close to a warehouse stock pipeline I delivered. We wrote the training loop with tensors and autograd. The project raised completion rate by 38%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp026",
+  "project": "ai_engineer-p14",
+  "skill": "NLP",
+  "text": "Your hospitality NLP problem is close to a menu planning assistant I delivered. I used NLP for this part. The project cut reporting delay by 35%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp027",
+  "project": "ai_engineer-p02",
+  "skill": "Pinecone",
+  "text": "Your manufacturing Pinecone problem is close to a supplier order service I delivered. We stored embeddings in a managed vector index with metadata filters. The project raised completion rate by 38%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp028",
+  "project": "ai_engineer-p09",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Python. The project reduced manual handling time by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp029",
+  "project": "ai_engineer-p05",
+  "skill": "LangGraph",
+  "text": "Your healthcare LangGraph problem is close to a patient no-show service I delivered. I used LangGraph for this part. The project cut reporting delay by 31%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp030",
+  "project": "ai_engineer-p16",
+  "skill": "Celery",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Celery for this part. The project cut reporting delay by 14%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp031",
+  "project": "ai_engineer-p05",
+  "skill": "LangGraph",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We modelled the assistant as a state machine with checkpoints. The project cut reporting delay by 31%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp032",
+  "project": "ai_engineer-p17",
+  "skill": "Celery",
+  "text": "Your education Celery problem is close to a student support dashboard I delivered. The work relied on Celery. The project raised completion rate by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp033",
+  "project": "ai_engineer-p19",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Docker handled this stage. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp034",
+  "project": "ai_engineer-p07",
+  "skill": "FastAPI",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on FastAPI. The project raised completion rate by 26%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp035",
+  "project": "ai_engineer-p07",
+  "skill": "FastAPI",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We served the model behind a typed async HTTP API. The project raised completion rate by 26%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp036",
+  "project": "ai_engineer-p17",
+  "skill": "NLP",
+  "text": "Your education NLP problem is close to a student support dashboard I delivered. I used NLP for this part. The project raised completion rate by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp037",
+  "project": "ai_engineer-p17",
+  "skill": "RAG",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We answered questions from the client's own documents with cited passages. The project raised completion rate by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp038",
+  "project": "ai_engineer-p19",
+  "skill": "Computer Vision",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Computer Vision for this part. The project reduced manual handling time by 27%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp039",
+  "project": "ai_engineer-p18",
+  "skill": "scikit-learn",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We fit classical estimators with cross-validated grid search. The project cut reporting delay by 42%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp040",
+  "project": "ai_engineer-p11",
+  "skill": "Computer Vision",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We detected and counted objects in camera frames. The project cut reporting delay by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp041",
+  "project": "ai_engineer-p19",
+  "skill": "Docker",
+  "text": "Your media Docker problem is close to a ad reporting portal I delivered. I used Docker for this part. The project reduced manual handling time by 27%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp042",
+  "project": "ai_engineer-p12",
+  "skill": "RAG",
+  "text": "Your logistics RAG problem is close to a warehouse stock pipeline I delivered. The work relied on RAG. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp043",
+  "project": "ai_engineer-p01",
+  "skill": "MLflow",
+  "text": "Your e-commerce MLflow problem is close to a returns assistant I delivered. I used MLflow for this part. The project reduced manual handling time by 46%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp044",
+  "project": "ai_engineer-p06",
+  "skill": "LangChain",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We chained prompt templates, tools and output parsers around a model. The project reduced manual handling time by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp045",
+  "project": "ai_engineer-p14",
+  "skill": "NLP",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. NLP handled this stage. The project cut reporting delay by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp046",
+  "project": "ai_engineer-p15",
+  "skill": "Computer Vision",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Computer Vision for this part. The project cut reporting delay by 18%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp047",
+  "project": "ai_engineer-p15",
+  "skill": "MLflow",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. MLflow handled this stage. The project cut reporting delay by 18%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp048",
+  "project": "ai_engineer-p02",
+  "skill": "LangChain",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used LangChain for this part. The project raised completion rate by 38%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp049",
+  "project": "ai_engineer-p12",
+  "skill": "NLP",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on NLP. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp050",
+  "project": "ai_engineer-p17",
+  "skill": "Celery",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Celery. The project raised completion rate by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp051",
+  "project": "ai_engineer-p07",
+  "skill": "FastAPI",
+  "text": "Your real estate FastAPI problem is close to a rent collection pipeline I delivered. I used FastAPI for this part. The project raised completion rate by 26%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp052",
+  "project": "ai_engineer-p15",
+  "skill": "MLflow",
+  "text": "Your e-commerce MLflow problem is close to a product catalogue dashboard I delivered. The work relied on MLflow. The project cut reporting delay by 18%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp053",
+  "project": "ai_engineer-p02",
+  "skill": "Pinecone",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Pinecone handled this stage. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp054",
+  "project": "ai_engineer-p02",
+  "skill": "Pinecone",
+  "text": "Your manufacturing Pinecone problem is close to a supplier order service I delivered. We stored embeddings in a managed vector index with metadata filters. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp055",
+  "project": "ai_engineer-p18",
+  "skill": "AWS",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on AWS. The project cut reporting delay by 42%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp056",
+  "project": "ai_engineer-p05",
+  "skill": "LangGraph",
+  "text": "Your healthcare LangGraph problem is close to a patient no-show service I delivered. We modelled the assistant as a state machine with checkpoints. The project cut reporting delay by 31%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp057",
+  "project": "ai_engineer-p06",
+  "skill": "LangChain",
+  "text": "Your manufacturing LangChain problem is close to a machine downtime dashboard I delivered. The work relied on LangChain. The project reduced manual handling time by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp058",
+  "project": "ai_engineer-p18",
+  "skill": "LangChain",
+  "text": "Your real estate LangChain problem is close to a listing enquiry portal I delivered. LangChain handled this stage. The project cut reporting delay by 42%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp059",
+  "project": "ai_engineer-p02",
+  "skill": "LangGraph",
+  "text": "Your manufacturing LangGraph problem is close to a supplier order service I delivered. We modelled the assistant as a state machine with checkpoints. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp060",
+  "project": "ai_engineer-p17",
+  "skill": "Celery",
+  "text": "Your education Celery problem is close to a student support dashboard I delivered. I used Celery for this part. The project raised completion rate by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp061",
+  "project": "ai_engineer-p10",
+  "skill": "Python",
+  "text": "Your agriculture Python problem is close to a irrigation log assistant I delivered. The work relied on Python. The project cut reporting delay by 29%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp062",
+  "project": "ai_engineer-p02",
+  "skill": "LangChain",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. LangChain handled this stage. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp063",
+  "project": "ai_engineer-p05",
+  "skill": "Pinecone",
+  "text": "Your healthcare Pinecone problem is close to a patient no-show service I delivered. I used Pinecone for this part. The project cut reporting delay by 31%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp064",
+  "project": "ai_engineer-p08",
+  "skill": "NLP",
+  "text": "Your education NLP problem is close to a student support toolkit I delivered. NLP handled this stage. The project reduced manual handling time by 26%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp065",
+  "project": "ai_engineer-p12",
+  "skill": "RAG",
+  "text": "Your logistics RAG problem is close to a warehouse stock pipeline I delivered. The work relied on RAG. The project raised completion rate by 38%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp066",
+  "project": "ai_engineer-p08",
+  "skill": "Celery",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We moved slow work into background queue workers with retries. The project reduced manual handling time by 26%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp067",
+  "project": "ai_engineer-p09",
+  "skill": "FastAPI",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. FastAPI handled this stage. The project reduced manual handling time by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp068",
+  "project": "ai_engineer-p16",
+  "skill": "RAG",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used RAG for this part. The project cut reporting delay by 14%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp069",
+  "project": "ai_engineer-p08",
+  "skill": "LangGraph",
+  "text": "Your education LangGraph problem is close to a student support toolkit I delivered. We modelled the assistant as a state machine with checkpoints. The project reduced manual handling time by 26%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp070",
+  "project": "ai_engineer-p06",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Docker for this part. The project reduced manual handling time by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp071",
+  "project": "ai_engineer-p08",
+  "skill": "NLP",
+  "text": "Your education NLP problem is close to a student support toolkit I delivered. The work relied on NLP. The project reduced manual handling time by 26%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp072",
+  "project": "ai_engineer-p08",
+  "skill": "LangGraph",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used LangGraph for this part. The project reduced manual handling time by 26%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp073",
+  "project": "ai_engineer-p17",
+  "skill": "NLP",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. NLP handled this stage. The project raised completion rate by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp074",
+  "project": "ai_engineer-p12",
+  "skill": "RAG",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on RAG. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp075",
+  "project": "ai_engineer-p04",
+  "skill": "RAG",
+  "text": "Your media RAG problem is close to a ad reporting portal I delivered. I used RAG for this part. The project reduced manual handling time by 20%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp076",
+  "project": "ai_engineer-p15",
+  "skill": "MLflow",
+  "text": "Your e-commerce MLflow problem is close to a product catalogue dashboard I delivered. The work relied on MLflow. The project cut reporting delay by 18%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp077",
+  "project": "ai_engineer-p12",
+  "skill": "NLP",
+  "text": "Your logistics NLP problem is close to a warehouse stock pipeline I delivered. The work relied on NLP. The project raised completion rate by 38%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp078",
+  "project": "ai_engineer-p02",
+  "skill": "LangChain",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We chained prompt templates, tools and output parsers around a model. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp079",
+  "project": "ai_engineer-p17",
+  "skill": "Celery",
+  "text": "Your education Celery problem is close to a student support dashboard I delivered. The work relied on Celery. The project raised completion rate by 23%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp080",
+  "project": "ai_engineer-p17",
+  "skill": "RAG",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We answered questions from the client's own documents with cited passages. The project raised completion rate by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp081",
+  "project": "ai_engineer-p03",
+  "skill": "RAG",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. RAG handled this stage. The project reduced manual handling time by 12%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp082",
+  "project": "ai_engineer-p15",
+  "skill": "Computer Vision",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Computer Vision for this part. The project cut reporting delay by 18%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp083",
+  "project": "ai_engineer-p13",
+  "skill": "FastAPI",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. FastAPI handled this stage. The project raised completion rate by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp084",
+  "project": "ai_engineer-p14",
+  "skill": "Python",
+  "text": "Your hospitality Python problem is close to a menu planning assistant I delivered. The work relied on Python. The project cut reporting delay by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp085",
+  "project": "ai_engineer-p18",
+  "skill": "LangChain",
+  "text": "Your real estate LangChain problem is close to a listing enquiry portal I delivered. I used LangChain for this part. The project cut reporting delay by 42%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp086",
+  "project": "ai_engineer-p16",
+  "skill": "PyTorch",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. PyTorch handled this stage. The project cut reporting delay by 14%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp087",
+  "project": "ai_engineer-p19",
+  "skill": "Docker",
+  "text": "Your media Docker problem is close to a ad reporting portal I delivered. I used Docker for this part. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp088",
+  "project": "ai_engineer-p16",
+  "skill": "PyTorch",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on PyTorch. The project cut reporting delay by 14%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp089",
+  "project": "ai_engineer-p07",
+  "skill": "FastAPI",
+  "text": "Your real estate FastAPI problem is close to a rent collection pipeline I delivered. I used FastAPI for this part. The project raised completion rate by 26%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp090",
+  "project": "ai_engineer-p00",
+  "skill": "Docker",
+  "text": "Your healthcare Docker problem is close to a lab report portal I delivered. Docker handled this stage. The project raised completion rate by 15%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp091",
+  "project": "ai_engineer-p01",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Docker. The project reduced manual handling time by 46%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp092",
+  "project": "ai_engineer-p11",
+  "skill": "LangChain",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We chained prompt templates, tools and output parsers around a model. The project cut reporting delay by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp093",
+  "project": "ai_engineer-p16",
+  "skill": "Celery",
+  "text": "Your agriculture Celery problem is close to a crop yield pipeline I delivered. I used Celery for this part. The project cut reporting delay by 14%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp094",
+  "project": "ai_engineer-p03",
+  "skill": "Celery",
+  "text": "Your agriculture Celery problem is close to a produce grading assistant I delivered. I used Celery for this part. The project reduced manual handling time by 12%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp095",
+  "project": "ai_engineer-p03",
+  "skill": "Celery",
+  "text": "Your agriculture Celery problem is close to a produce grading assistant I delivered. We moved slow work into background queue workers with retries. The project reduced manual handling time by 12%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp096",
+  "project": "ai_engineer-p12",
+  "skill": "FastAPI",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on FastAPI. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp097",
+  "project": "ai_engineer-p14",
+  "skill": "NLP",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. NLP handled this stage. The project cut reporting delay by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp098",
+  "project": "ai_engineer-p06",
+  "skill": "Pinecone",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We stored embeddings in a managed vector index with metadata filters. The project reduced manual handling time by 35%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp099",
+  "project": "ai_engineer-p00",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Docker. The project raised completion rate by 15%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp100",
+  "project": "ai_engineer-p14",
+  "skill": "Python",
+  "text": "Your hospitality Python problem is close to a menu planning assistant I delivered. The work relied on Python. The project cut reporting delay by 35%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp101",
+  "project": "ai_engineer-p10",
+  "skill": "LangChain",
+  "text": "Your agriculture LangChain problem is close to a irrigation log assistant I delivered. The work relied on LangChain. The project cut reporting delay by 29%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp102",
+  "project": "ai_engineer-p07",
+  "skill": "NLP",
+  "text": "Your real estate NLP problem is close to a rent collection pipeline I delivered. I used NLP for this part. The project raised completion rate by 26%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp103",
+  "project": "ai_engineer-p10",
+  "skill": "MLflow",
+  "text": "Your agriculture MLflow problem is close to a irrigation log assistant I delivered. I used MLflow for this part. The project cut reporting delay by 29%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp104",
+  "project": "ai_engineer-p14",
+  "skill": "NLP",
+  "text": "Your hospitality NLP problem is close to a menu planning assistant I delivered. The work relied on NLP. The project cut reporting delay by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp105",
+  "project": "ai_engineer-p02",
+  "skill": "Pinecone",
+  "text": "Your manufacturing Pinecone problem is close to a supplier order service I delivered. We stored embeddings in a managed vector index with metadata filters. The project raised completion rate by 38%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp106",
+  "project": "ai_engineer-p14",
+  "skill": "NLP",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We classified and extracted fields from free-text messages. The project cut reporting delay by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp107",
+  "project": "ai_engineer-p13",
+  "skill": "LangGraph",
+  "text": "Your e-commerce LangGraph problem is close to a returns pipeline I delivered. LangGraph handled this stage. The project raised completion rate by 44%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp108",
+  "project": "ai_engineer-p18",
+  "skill": "LangChain",
+  "text": "Your real estate LangChain problem is close to a listing enquiry portal I delivered. I used LangChain for this part. The project cut reporting delay by 42%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp109",
+  "project": "ai_engineer-p05",
+  "skill": "Pinecone",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We stored embeddings in a managed vector index with metadata filters. The project cut reporting delay by 31%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp110",
+  "project": "ai_engineer-p16",
+  "skill": "Celery",
+  "text": "Your agriculture Celery problem is close to a crop yield pipeline I delivered. We moved slow work into background queue workers with retries. The project cut reporting delay by 14%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp111",
+  "project": "ai_engineer-p04",
+  "skill": "Pinecone",
+  "text": "Your media Pinecone problem is close to a ad reporting portal I delivered. I used Pinecone for this part. The project reduced manual handling time by 20%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp112",
+  "project": "ai_engineer-p01",
+  "skill": "scikit-learn",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used scikit-learn for this part. The project reduced manual handling time by 46%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp113",
+  "project": "ai_engineer-p18",
+  "skill": "scikit-learn",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on scikit-learn. The project cut reporting delay by 42%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp114",
+  "project": "ai_engineer-p04",
+  "skill": "Pinecone",
+  "text": "Your media Pinecone problem is close to a ad reporting portal I delivered. The work relied on Pinecone. The project reduced manual handling time by 20%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp115",
+  "project": "ai_engineer-p18",
+  "skill": "AWS",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on AWS. The project cut reporting delay by 42%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp116",
+  "project": "ai_engineer-p15",
+  "skill": "MLflow",
+  "text": "Your e-commerce MLflow problem is close to a product catalogue dashboard I delivered. MLflow handled this stage. The project cut reporting delay by 18%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp117",
+  "project": "ai_engineer-p02",
+  "skill": "LangChain",
+  "text": "Your manufacturing LangChain problem is close to a supplier order service I delivered. I used LangChain for this part. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp118",
+  "project": "ai_engineer-p00",
+  "skill": "Celery",
+  "text": "Your healthcare Celery problem is close to a lab report portal I delivered. We moved slow work into background queue workers with retries. The project raised completion rate by 15%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp119",
+  "project": "ai_engineer-p11",
+  "skill": "Computer Vision",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Computer Vision. The project cut reporting delay by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp120",
+  "project": "ai_engineer-p17",
+  "skill": "RAG",
+  "text": "Your education RAG problem is close to a student support dashboard I delivered. I used RAG for this part. The project raised completion rate by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp121",
+  "project": "ai_engineer-p11",
+  "skill": "Computer Vision",
+  "text": "Your agriculture Computer Vision problem is close to a produce grading service I delivered. The work relied on Computer Vision. The project cut reporting delay by 23%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp122",
+  "project": "ai_engineer-p03",
+  "skill": "RAG",
+  "text": "Your agriculture RAG problem is close to a produce grading assistant I delivered. RAG handled this stage. The project reduced manual handling time by 12%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp123",
+  "project": "ai_engineer-p06",
+  "skill": "Pinecone",
+  "text": "Your manufacturing Pinecone problem is close to a machine downtime dashboard I delivered. Pinecone handled this stage. The project reduced manual handling time by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp124",
+  "project": "ai_engineer-p09",
+  "skill": "FastAPI",
+  "text": "Your agriculture FastAPI problem is close to a irrigation log portal I delivered. The work relied on FastAPI. The project reduced manual handling time by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp125",
+  "project": "ai_engineer-p05",
+  "skill": "Pinecone",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Pinecone handled this stage. The project cut reporting delay by 31%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp126",
+  "project": "ai_engineer-p19",
+  "skill": "Computer Vision",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Computer Vision for this part. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp127",
+  "project": "ai_engineer-p11",
+  "skill": "LangChain",
+  "text": "Your agriculture LangChain problem is close to a produce grading service I delivered. The work relied on LangChain. The project cut reporting delay by 23%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp128",
+  "project": "ai_engineer-p06",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Docker for this part. The project reduced manual handling time by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp129",
+  "project": "ai_engineer-p00",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Docker. The project raised completion rate by 15%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp130",
+  "project": "ai_engineer-p19",
+  "skill": "Docker",
+  "text": "Your media Docker problem is close to a ad reporting portal I delivered. We packaged the service into containers that run the same everywhere. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp131",
+  "project": "ai_engineer-p13",
+  "skill": "Celery",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Celery for this part. The project raised completion rate by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp132",
+  "project": "ai_engineer-p10",
+  "skill": "LangChain",
+  "text": "Your agriculture LangChain problem is close to a irrigation log assistant I delivered. I used LangChain for this part. The project cut reporting delay by 29%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp133",
+  "project": "ai_engineer-p03",
+  "skill": "Celery",
+  "text": "Your agriculture Celery problem is close to a produce grading assistant I delivered. The work relied on Celery. The project reduced manual handling time by 12%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp134",
+  "project": "ai_engineer-p08",
+  "skill": "NLP",
+  "text": "Your education NLP problem is close to a student support toolkit I delivered. The work relied on NLP. The project reduced manual handling time by 26%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp135",
+  "project": "ai_engineer-p03",
+  "skill": "Celery",
+  "text": "Your agriculture Celery problem is close to a produce grading assistant I delivered. We moved slow work into background queue workers with retries. The project reduced manual handling time by 12%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp136",
+  "project": "ai_engineer-p09",
+  "skill": "Computer Vision",
+  "text": "Your agriculture Computer Vision problem is close to a irrigation log portal I delivered. The work relied on Computer Vision. The project reduced manual handling time by 44%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp137",
+  "project": "ai_engineer-p02",
+  "skill": "LangGraph",
+  "text": "Your manufacturing LangGraph problem is close to a supplier order service I delivered. The work relied on LangGraph. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp138",
+  "project": "ai_engineer-p19",
+  "skill": "Computer Vision",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Computer Vision. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp139",
+  "project": "ai_engineer-p11",
+  "skill": "Computer Vision",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Computer Vision. The project cut reporting delay by 23%.",
+  "outcome": "won"
+ },
+ {
+  "id": "ai_engineer-pp140",
+  "project": "ai_engineer-p10",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Python for this part. The project cut reporting delay by 29%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp141",
+  "project": "ai_engineer-p00",
+  "skill": "Docker",
+  "text": "Your healthcare Docker problem is close to a lab report portal I delivered. We packaged the service into containers that run the same everywhere. The project raised completion rate by 15%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp142",
+  "project": "ai_engineer-p08",
+  "skill": "NLP",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. NLP handled this stage. The project reduced manual handling time by 26%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp143",
+  "project": "ai_engineer-p14",
+  "skill": "NLP",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used NLP for this part. The project cut reporting delay by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp144",
+  "project": "ai_engineer-p03",
+  "skill": "RAG",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on RAG. The project reduced manual handling time by 12%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "ai_engineer-pp145",
+  "project": "ai_engineer-p19",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Docker handled this stage. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp146",
+  "project": "ai_engineer-p07",
+  "skill": "NLP",
+  "text": "Your real estate NLP problem is close to a rent collection pipeline I delivered. We classified and extracted fields from free-text messages. The project raised completion rate by 26%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp147",
+  "project": "ai_engineer-p12",
+  "skill": "FastAPI",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. FastAPI handled this stage. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp148",
+  "project": "ai_engineer-p07",
+  "skill": "FastAPI",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We served the model behind a typed async HTTP API. The project raised completion rate by 26%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "ai_engineer-pp149",
+  "project": "ai_engineer-p16",
+  "skill": "Celery",
+  "text": "Your agriculture Celery problem is close to a crop yield pipeline I delivered. The work relied on Celery. The project cut reporting delay by 14%.",
+  "outcome": "won"
+ }
+]

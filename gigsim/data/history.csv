@@ -1,0 +1,1501 @@
+skill,hours,price
+FastAPI,15,464
+Docker,40,1483
+React,40,967
+Shopify,40,583
+Redis,10,319
+Tailwind CSS,30,720
+Playwright,60,1697
+Python,60,1032
+Docker,40,1052
+Swift,15,387
+Celery,20,628
+Airflow,20,505
+dbt,20,770
+Excel,20,315
+SEO,20,326
+Redis,20,733
+Solidity,10,307
+Unity,10,179
+Tableau,30,958
+Video Editing,10,147
+AWS,40,1086
+Swift,10,337
+MLflow,60,2200
+Airflow,60,1846
+PyTorch,60,3148
+Solidity,30,958
+LangChain,20,596
+TypeScript,20,441
+Tailwind CSS,60,1242
+BigQuery,30,1019
+Django,30,743
+Redis,60,2137
+Computer Vision,30,1320
+Unity,15,461
+Tailwind CSS,30,679
+Shopify,15,326
+SEO,30,473
+Docker,10,259
+scikit-learn,30,731
+Python,15,396
+A/B Testing,10,242
+pandas,15,362
+TypeScript,60,1464
+Kotlin,10,142
+Computer Vision,30,832
+Playwright,15,498
+dbt,15,737
+React,15,319
+dbt,60,2131
+TypeScript,30,617
+SAP,30,715
+Excel,20,304
+Tailwind CSS,30,613
+AWS,15,439
+Stripe,40,1169
+Redis,60,2999
+Solidity,10,346
+Celery,30,830
+SQL,40,782
+RAG,10,234
+Next.js,60,1634
+SQL,40,1298
+AutoCAD,30,646
+Computer Vision,15,435
+Solidity,40,1434
+Stripe,20,482
+Tailwind CSS,10,279
+Airflow,20,741
+SEO,15,216
+NLP,30,1495
+RAG,30,999
+BigQuery,30,752
+Looker Studio,10,186
+LangChain,10,344
+Unity,30,822
+Power BI,60,2158
+Redis,20,440
+Tableau,20,755
+Node.js,30,633
+Power BI,30,734
+SQL,60,2341
+Video Editing,30,598
+React,10,218
+Forecasting,60,1596
+SQL,30,899
+Next.js,40,1348
+Forecasting,20,838
+Node.js,30,1192
+NLP,60,1882
+Power BI,60,2170
+Airflow,30,1106
+Celery,60,1721
+Looker Studio,30,824
+Power BI,20,758
+NLP,30,1084
+PyTorch,15,626
+PostgreSQL,20,483
+TypeScript,40,972
+dbt,60,1981
+TypeScript,30,1200
+Computer Vision,60,1859
+Tailwind CSS,40,814
+SQL,20,521
+Shopify,40,663
+AutoCAD,10,287
+dbt,15,518
+Unity,60,1322
+Tableau,10,356
+Stripe,20,634
+LangGraph,15,987
+Kotlin,60,1869
+Celery,10,251
+Shopify,30,427
+Playwright,20,740
+Swift,15,445
+Celery,40,880
+SQL,15,393
+Power BI,30,1122
+PostgreSQL,30,808
+BigQuery,15,424
+Tailwind CSS,30,780
+Computer Vision,60,2177
+NLP,40,1363
+GraphQL,10,366
+Unity,20,534
+Kotlin,15,350
+MLflow,10,285
+Python,20,610
+LangGraph,60,2930
+scikit-learn,10,362
+MLflow,20,543
+Computer Vision,20,670
+SQL,40,1054
+Video Editing,10,204
+Playwright,20,648
+Swift,15,446
+GraphQL,30,943
+pandas,20,604
+TypeScript,40,807
+LangGraph,30,1920
+Computer Vision,30,983
+LangChain,15,438
+Airflow,30,1360
+RAG,30,982
+TypeScript,10,231
+Looker Studio,20,571
+A/B Testing,30,1198
+Next.js,60,1706
+Next.js,30,623
+scikit-learn,30,1233
+SQL,60,2233
+scikit-learn,10,295
+MLflow,30,1063
+MLflow,60,972
+Kotlin,60,1036
+React,60,1709
+Pinecone,20,875
+Airflow,60,1877
+Excel,60,1144
+TypeScript,20,459
+PyTorch,15,717
+Tableau,30,933
+SQL,40,1374
+Forecasting,60,2722
+Docker,30,1114
+Excel,60,953
+dbt,30,1098
+AutoCAD,60,1696
+Celery,30,634
+Next.js,40,1014
+Django,10,365
+Celery,40,1121
+Unity,30,874
+Computer Vision,10,262
+LangGraph,15,784
+SAP,40,1090
+PostgreSQL,20,564
+Solidity,60,2320
+RAG,10,328
+NLP,60,3041
+TypeScript,30,951
+Docker,15,594
+Forecasting,20,733
+Celery,20,779
+React,60,1154
+MLflow,60,1461
+TypeScript,60,1657
+A/B Testing,40,1022
+AWS,30,918
+Kotlin,60,1472
+NLP,10,320
+React,10,222
+Pinecone,10,520
+Tailwind CSS,15,309
+NLP,20,569
+Looker Studio,15,412
+FastAPI,40,1180
+Python,10,189
+Looker Studio,60,1570
+Solidity,15,595
+Pinecone,10,428
+Node.js,60,1247
+NLP,30,1264
+Tailwind CSS,40,1020
+SEO,30,380
+React,10,326
+AWS,20,797
+Python,40,982
+Django,40,998
+A/B Testing,15,560
+AWS,20,786
+Playwright,20,676
+Solidity,10,415
+Tailwind CSS,20,443
+Tailwind CSS,15,311
+SEO,10,162
+MLflow,15,378
+Solidity,15,472
+Airflow,40,2002
+BigQuery,60,2028
+dbt,15,552
+Playwright,60,2619
+Tailwind CSS,60,1565
+A/B Testing,40,1029
+Playwright,20,801
+TypeScript,15,350
+GraphQL,10,221
+NLP,40,1039
+Pinecone,15,721
+AWS,40,1130
+Pinecone,60,2525
+Django,20,310
+BigQuery,20,1000
+SEO,30,414
+Tailwind CSS,15,456
+LangChain,20,508
+AWS,40,1353
+A/B Testing,30,852
+Docker,40,1274
+PyTorch,20,711
+Forecasting,30,1289
+Forecasting,40,1279
+AutoCAD,30,744
+NLP,60,2720
+MLflow,30,929
+Power BI,10,298
+Python,20,532
+Celery,15,402
+LangGraph,40,1759
+Power BI,60,2836
+Django,15,321
+Node.js,10,191
+BigQuery,20,514
+Kotlin,15,447
+Node.js,10,313
+Unity,15,342
+Video Editing,20,455
+LangGraph,40,2504
+Tailwind CSS,60,1265
+Power BI,40,1185
+Video Editing,40,531
+scikit-learn,20,681
+Tailwind CSS,60,1809
+Django,20,752
+Solidity,60,2456
+Celery,30,900
+Airflow,10,317
+AutoCAD,60,1380
+LangChain,30,925
+Docker,15,409
+Power BI,20,593
+Playwright,40,1228
+PyTorch,60,2702
+SAP,60,1646
+AutoCAD,15,350
+Shopify,30,465
+Redis,40,971
+BigQuery,30,678
+Docker,40,1423
+pandas,10,281
+Django,15,446
+Node.js,40,1127
+Shopify,10,184
+Unity,40,1014
+Computer Vision,60,1471
+FastAPI,30,848
+Shopify,40,785
+RAG,15,370
+Python,15,326
+LangGraph,15,1118
+Power BI,60,1481
+Solidity,15,546
+pandas,15,413
+Stripe,30,803
+Looker Studio,10,305
+Tailwind CSS,30,803
+Looker Studio,10,380
+SEO,40,474
+React,60,1347
+Stripe,40,1075
+TypeScript,20,432
+Redis,40,941
+Power BI,30,812
+A/B Testing,60,2016
+React,30,725
+Solidity,60,1584
+Playwright,60,1179
+Redis,15,327
+SEO,20,353
+Forecasting,40,1687
+Airflow,60,1834
+Tailwind CSS,20,495
+Solidity,30,876
+LangChain,40,1116
+Tailwind CSS,40,1079
+Solidity,40,1415
+Pinecone,10,410
+scikit-learn,20,575
+A/B Testing,40,1043
+NLP,10,416
+Video Editing,30,546
+Unity,20,369
+Computer Vision,20,572
+AutoCAD,30,879
+PostgreSQL,20,592
+NLP,20,688
+BigQuery,60,1674
+PyTorch,15,535
+BigQuery,20,788
+A/B Testing,15,346
+React,30,768
+Playwright,10,449
+pandas,60,1726
+Celery,30,914
+MLflow,60,1925
+PostgreSQL,30,638
+Video Editing,10,252
+Tableau,20,937
+Power BI,10,382
+TypeScript,30,1260
+React,60,1553
+Tailwind CSS,60,1370
+RAG,40,1268
+Forecasting,20,804
+Computer Vision,30,1289
+Celery,10,329
+FastAPI,10,329
+Video Editing,15,256
+AWS,30,1201
+AutoCAD,40,1169
+Swift,20,695
+Tailwind CSS,40,981
+Pinecone,30,1493
+Redis,30,903
+Unity,30,654
+Python,20,451
+SQL,30,920
+Stripe,10,184
+AWS,30,1134
+Solidity,30,1085
+Celery,30,1022
+Looker Studio,10,453
+Node.js,15,392
+RAG,10,310
+Kotlin,30,590
+Docker,10,284
+Airflow,60,2840
+Playwright,10,293
+LangChain,30,1134
+LangChain,30,925
+A/B Testing,40,831
+RAG,20,624
+Python,30,563
+Solidity,40,1847
+AutoCAD,30,649
+React,15,377
+Solidity,15,589
+Video Editing,15,292
+Redis,60,2038
+LangChain,20,510
+SQL,10,287
+BigQuery,30,807
+React,20,555
+Redis,15,642
+Shopify,30,693
+MLflow,30,989
+Docker,30,1413
+Redis,15,724
+Python,15,480
+Next.js,40,1338
+LangGraph,10,572
+SEO,40,571
+Node.js,60,1532
+React,20,552
+MLflow,40,1222
+Node.js,30,727
+SAP,30,884
+Video Editing,20,391
+Solidity,10,391
+Python,60,1070
+AWS,30,730
+Stripe,40,1176
+SAP,60,1715
+PyTorch,40,1247
+Celery,20,500
+Docker,20,803
+BigQuery,60,1179
+Python,40,994
+A/B Testing,60,2402
+A/B Testing,15,547
+Shopify,60,989
+PyTorch,40,1324
+Tableau,10,351
+SEO,30,526
+Solidity,40,2039
+Forecasting,20,855
+dbt,60,2254
+MLflow,20,555
+dbt,40,1704
+Looker Studio,30,860
+Shopify,30,559
+Node.js,40,1252
+LangGraph,30,1170
+AWS,15,477
+Kotlin,40,989
+SQL,40,1112
+Django,10,232
+Shopify,20,343
+Airflow,40,1292
+Pinecone,20,1013
+PostgreSQL,15,501
+SQL,40,1063
+TypeScript,15,369
+LangGraph,40,2702
+Docker,40,1203
+BigQuery,20,831
+Shopify,20,372
+BigQuery,10,468
+TypeScript,30,425
+pandas,15,359
+Unity,40,1093
+Next.js,20,425
+LangGraph,10,682
+Looker Studio,60,1329
+NLP,15,415
+BigQuery,60,1406
+BigQuery,60,2502
+Shopify,40,1204
+SQL,10,325
+Solidity,15,347
+Pinecone,20,1025
+Unity,60,1324
+Solidity,10,309
+Computer Vision,60,2844
+Next.js,40,1210
+React,30,914
+Node.js,40,1433
+Excel,30,490
+LangGraph,30,1733
+Power BI,30,832
+pandas,60,2352
+PostgreSQL,30,751
+PostgreSQL,60,1604
+Celery,40,1121
+Node.js,20,422
+Computer Vision,30,1366
+Excel,20,239
+PostgreSQL,40,935
+Airflow,15,859
+Next.js,15,272
+NLP,15,331
+AWS,10,362
+FastAPI,10,194
+SEO,10,196
+RAG,60,1731
+Solidity,15,531
+Tableau,60,1905
+RAG,40,1169
+dbt,20,1019
+LangGraph,10,599
+Shopify,10,312
+SQL,60,1588
+AutoCAD,15,361
+BigQuery,10,307
+Pinecone,30,957
+pandas,15,360
+Next.js,20,697
+Tailwind CSS,15,356
+Docker,10,246
+BigQuery,10,319
+Playwright,40,1456
+SAP,15,419
+Power BI,40,845
+Swift,30,708
+Playwright,60,1488
+Node.js,10,262
+Playwright,20,1002
+dbt,20,952
+BigQuery,40,1331
+Django,60,1674
+dbt,10,522
+Looker Studio,20,805
+Python,40,1001
+GraphQL,15,575
+FastAPI,30,597
+Shopify,40,949
+Docker,10,349
+A/B Testing,60,1567
+dbt,15,611
+Next.js,60,1274
+RAG,40,1558
+PyTorch,60,2007
+Solidity,20,864
+Celery,20,585
+A/B Testing,15,347
+Tableau,30,691
+RAG,10,318
+AWS,20,404
+Python,60,1705
+Node.js,10,390
+FastAPI,20,466
+Python,60,1289
+BigQuery,20,608
+Django,30,675
+Tailwind CSS,60,1534
+Pinecone,60,2780
+Power BI,15,544
+Docker,15,431
+Redis,30,824
+Playwright,30,881
+SQL,30,746
+pandas,15,524
+NLP,20,575
+Video Editing,15,351
+A/B Testing,10,305
+NLP,15,324
+Next.js,40,897
+Tailwind CSS,15,381
+React,30,637
+Unity,20,391
+Computer Vision,40,1062
+Forecasting,60,2618
+TypeScript,10,322
+Forecasting,15,644
+Tailwind CSS,60,1612
+SEO,40,489
+Excel,30,446
+LangChain,40,1416
+Playwright,20,640
+dbt,30,1330
+A/B Testing,40,959
+Computer Vision,40,1183
+LangChain,40,1082
+PyTorch,20,858
+dbt,40,1649
+Video Editing,40,698
+FastAPI,10,229
+Computer Vision,15,535
+LangChain,30,839
+SEO,60,955
+pandas,15,579
+scikit-learn,40,1457
+React,60,2026
+pandas,10,258
+Next.js,30,818
+BigQuery,15,480
+LangChain,60,1359
+Computer Vision,20,693
+Python,40,1118
+Looker Studio,10,490
+Redis,10,332
+dbt,30,1482
+A/B Testing,40,1213
+A/B Testing,40,1464
+BigQuery,60,2090
+LangGraph,10,476
+Excel,60,837
+GraphQL,60,1406
+Django,40,1314
+Celery,10,354
+Excel,10,94
+SAP,40,1188
+NLP,15,525
+BigQuery,15,529
+React,40,988
+dbt,60,2099
+RAG,40,1533
+Shopify,60,993
+Looker Studio,10,326
+LangGraph,10,475
+Playwright,40,922
+Celery,15,546
+Python,10,249
+SEO,30,551
+RAG,30,793
+scikit-learn,30,967
+A/B Testing,30,816
+Video Editing,20,462
+Kotlin,20,488
+Python,60,1198
+BigQuery,40,1119
+Forecasting,40,1692
+Solidity,10,385
+AWS,60,1786
+Kotlin,20,344
+Airflow,60,3249
+SAP,30,749
+React,40,866
+PyTorch,15,655
+Tableau,10,320
+A/B Testing,15,438
+Forecasting,10,409
+A/B Testing,40,1080
+React,15,313
+SQL,20,686
+Swift,15,634
+scikit-learn,15,388
+Celery,30,833
+A/B Testing,20,343
+TypeScript,30,1043
+MLflow,10,334
+Django,40,987
+Celery,10,423
+Redis,20,952
+Node.js,10,133
+TypeScript,20,489
+A/B Testing,10,350
+Python,20,448
+AutoCAD,10,359
+NLP,40,1105
+LangGraph,40,1586
+Redis,10,241
+A/B Testing,20,502
+Kotlin,60,1751
+Shopify,10,206
+Forecasting,10,354
+Docker,10,399
+scikit-learn,60,1653
+Celery,15,403
+Shopify,60,1512
+Celery,20,624
+AutoCAD,30,585
+Solidity,60,1792
+pandas,40,1164
+Shopify,15,315
+Tailwind CSS,60,1238
+Shopify,60,1157
+Docker,20,557
+pandas,30,943
+Stripe,10,240
+A/B Testing,60,1568
+Django,60,1242
+Swift,10,328
+Power BI,10,382
+Pinecone,20,802
+Tableau,40,889
+Solidity,15,618
+NLP,20,830
+Video Editing,60,996
+Redis,30,715
+Tailwind CSS,30,553
+Python,60,1462
+Power BI,15,488
+SAP,20,920
+TypeScript,40,1516
+Tailwind CSS,60,1354
+Airflow,15,480
+Stripe,10,354
+Tableau,60,2153
+SAP,10,207
+React,40,1344
+Computer Vision,10,373
+Node.js,15,351
+Tableau,10,445
+Django,40,1091
+Airflow,30,1610
+GraphQL,20,383
+Pinecone,30,1746
+Computer Vision,40,1352
+scikit-learn,10,350
+MLflow,10,300
+SEO,10,161
+GraphQL,10,227
+PostgreSQL,20,638
+LangGraph,60,3975
+Redis,10,397
+RAG,10,311
+GraphQL,60,1565
+React,20,537
+Forecasting,40,1392
+AWS,40,1364
+Power BI,15,468
+PostgreSQL,10,278
+Airflow,15,394
+Tailwind CSS,15,296
+FastAPI,40,1192
+Docker,30,1028
+Celery,15,447
+A/B Testing,10,222
+PyTorch,30,1289
+RAG,20,587
+MLflow,10,447
+LangChain,20,697
+Shopify,60,1237
+MLflow,60,1484
+PyTorch,10,574
+Tailwind CSS,20,597
+pandas,15,455
+RAG,10,363
+RAG,15,401
+FastAPI,40,955
+PyTorch,20,984
+pandas,10,278
+SEO,30,679
+Kotlin,30,761
+Python,40,727
+Tableau,30,1184
+Excel,10,173
+LangGraph,40,2348
+PyTorch,10,526
+Forecasting,30,1371
+SEO,30,622
+Celery,60,2430
+Redis,30,887
+NLP,30,1364
+TypeScript,60,1291
+Docker,60,2163
+Solidity,20,907
+Next.js,10,302
+AutoCAD,40,819
+LangChain,15,614
+Power BI,15,640
+Redis,20,539
+Airflow,10,367
+Celery,60,2380
+Unity,20,483
+AWS,40,1118
+GraphQL,15,397
+Stripe,40,1154
+Unity,60,1173
+Django,20,512
+AWS,30,1183
+Power BI,15,527
+TypeScript,10,260
+Tableau,20,521
+pandas,60,2132
+LangGraph,40,2178
+SAP,15,357
+TypeScript,20,430
+LangChain,20,616
+Pinecone,15,904
+Tailwind CSS,10,345
+SEO,15,351
+scikit-learn,40,1314
+Airflow,40,1808
+Kotlin,40,1336
+Excel,10,104
+Kotlin,30,779
+Video Editing,10,322
+Redis,15,581
+PostgreSQL,20,624
+Swift,10,208
+Unity,40,880
+Power BI,60,2112
+PyTorch,30,1252
+PostgreSQL,40,1492
+Tailwind CSS,60,1380
+GraphQL,10,331
+Playwright,60,1628
+React,30,629
+GraphQL,10,174
+MLflow,15,497
+pandas,40,834
+NLP,15,493
+MLflow,30,1007
+Excel,15,250
+AutoCAD,15,253
+Looker Studio,60,1858
+Computer Vision,30,1597
+scikit-learn,30,1118
+Tailwind CSS,20,609
+FastAPI,10,330
+SEO,40,503
+Airflow,60,2434
+Next.js,30,789
+scikit-learn,10,293
+Stripe,40,1538
+Power BI,60,1559
+PyTorch,15,552
+Excel,30,497
+Next.js,40,847
+AutoCAD,15,356
+Power BI,15,358
+SAP,60,1486
+Looker Studio,30,1216
+dbt,30,1639
+LangChain,10,445
+AWS,30,1161
+Forecasting,60,2121
+SEO,15,204
+Power BI,30,972
+Node.js,15,254
+Looker Studio,20,815
+TypeScript,10,316
+RAG,10,254
+NLP,40,1420
+Power BI,30,907
+FastAPI,60,2015
+Python,40,666
+Shopify,20,392
+pandas,20,561
+React,10,217
+BigQuery,20,710
+Docker,15,605
+A/B Testing,30,524
+RAG,40,1418
+Docker,40,1178
+PostgreSQL,10,304
+Celery,60,1584
+Pinecone,15,478
+PostgreSQL,20,557
+React,30,839
+RAG,60,1726
+Redis,60,1895
+Python,20,420
+GraphQL,20,444
+Shopify,30,660
+Django,20,433
+Stripe,60,1810
+RAG,30,757
+NLP,40,1907
+Shopify,40,860
+Tailwind CSS,30,614
+LangChain,30,991
+Redis,10,365
+LangGraph,60,3851
+React,30,953
+Playwright,20,691
+LangGraph,20,949
+Next.js,10,217
+BigQuery,40,1595
+SAP,10,324
+LangChain,40,1082
+Node.js,15,488
+BigQuery,30,976
+PyTorch,40,1254
+BigQuery,20,795
+Next.js,20,607
+Swift,30,1018
+Playwright,10,226
+Airflow,30,1590
+pandas,10,217
+Computer Vision,10,333
+SQL,60,2266
+Excel,60,957
+scikit-learn,10,310
+Playwright,20,480
+PostgreSQL,15,542
+SEO,60,1067
+NLP,60,1938
+TypeScript,15,370
+Unity,15,437
+Pinecone,30,1068
+RAG,60,2278
+SQL,15,406
+Shopify,40,691
+MLflow,15,482
+BigQuery,60,1464
+AutoCAD,10,278
+LangGraph,60,3663
+Looker Studio,30,1157
+Django,30,699
+Looker Studio,15,541
+Power BI,40,1635
+TypeScript,30,615
+Python,15,358
+TypeScript,15,292
+pandas,30,841
+RAG,30,941
+Pinecone,20,841
+Unity,60,1126
+MLflow,60,1232
+LangChain,15,437
+AWS,40,1415
+Tailwind CSS,15,390
+Solidity,20,704
+FastAPI,15,263
+SAP,60,1399
+MLflow,60,1908
+Redis,30,706
+scikit-learn,40,1006
+RAG,20,951
+Tailwind CSS,20,299
+AWS,40,1354
+RAG,30,1033
+PostgreSQL,40,1334
+MLflow,15,523
+Video Editing,60,1280
+Excel,20,316
+scikit-learn,10,174
+Stripe,15,321
+AWS,30,901
+Looker Studio,60,2045
+SAP,15,459
+Swift,30,891
+Next.js,30,764
+NLP,20,737
+Next.js,40,1116
+FastAPI,30,900
+Python,15,381
+pandas,30,911
+React,60,1529
+NLP,40,1339
+Video Editing,60,1036
+A/B Testing,40,1080
+React,10,297
+Stripe,15,412
+LangChain,60,2283
+Swift,30,558
+BigQuery,15,499
+Python,10,209
+Next.js,30,958
+AutoCAD,40,830
+Swift,20,386
+Computer Vision,15,866
+LangChain,30,939
+LangChain,40,1345
+scikit-learn,15,385
+Redis,30,967
+Excel,30,311
+Playwright,10,300
+Stripe,20,346
+PyTorch,10,365
+scikit-learn,15,460
+Airflow,40,1790
+scikit-learn,30,963
+GraphQL,40,994
+Pinecone,20,819
+Next.js,30,690
+Shopify,40,620
+NLP,60,2241
+Next.js,40,809
+Celery,20,631
+LangChain,10,370
+Unity,40,887
+Playwright,20,789
+React,30,559
+Excel,60,741
+Airflow,20,1178
+Shopify,20,544
+Pinecone,10,386
+Redis,15,426
+AutoCAD,60,1264
+AWS,30,879
+Redis,60,2075
+Kotlin,60,1175
+SQL,60,1606
+PostgreSQL,10,308
+Stripe,60,1874
+SQL,40,1362
+Power BI,40,1445
+Tailwind CSS,20,388
+SQL,20,692
+TypeScript,15,357
+Computer Vision,60,1955
+Solidity,10,343
+pandas,40,1562
+A/B Testing,15,469
+A/B Testing,10,314
+dbt,10,341
+LangChain,40,1231
+LangChain,30,902
+SEO,10,143
+Looker Studio,10,367
+GraphQL,15,435
+Stripe,30,677
+Airflow,20,966
+Next.js,15,407
+SAP,30,718
+RAG,30,927
+Looker Studio,15,301
+scikit-learn,60,2354
+MLflow,60,1894
+FastAPI,30,596
+Computer Vision,60,1424
+NLP,30,1000
+Redis,20,448
+RAG,60,2474
+Redis,40,1597
+Airflow,30,1469
+PyTorch,30,1039
+Redis,40,840
+AWS,60,1968
+Next.js,20,409
+NLP,40,1711
+scikit-learn,20,515
+Looker Studio,10,477
+SEO,30,395
+Forecasting,40,1696
+Pinecone,10,328
+Video Editing,15,283
+Swift,15,455
+Unity,40,1143
+NLP,30,1373
+FastAPI,40,807
+SEO,60,694
+RAG,40,1342
+LangChain,10,405
+SQL,10,344
+RAG,20,649
+Redis,20,570
+AWS,60,1908
+Solidity,40,1801
+Docker,30,572
+Unity,10,232
+Python,10,264
+AutoCAD,40,583
+BigQuery,10,224
+AutoCAD,10,266
+Playwright,10,372
+SEO,10,104
+dbt,60,2480
+Solidity,30,1299
+TypeScript,30,761
+Looker Studio,40,1345
+Forecasting,30,957
+Pinecone,60,4068
+Looker Studio,40,1927
+Pinecone,10,451
+Airflow,10,493
+Shopify,30,529
+Looker Studio,15,359
+AutoCAD,60,1516
+BigQuery,40,1048
+Next.js,30,952
+TypeScript,40,779
+FastAPI,60,1845
+Stripe,15,462
+SAP,60,1984
+Docker,15,399
+Unity,20,409
+Unity,40,957
+Django,60,1253
+Stripe,20,662
+NLP,10,352
+dbt,20,845
+SEO,15,300
+React,20,382
+Tableau,15,492
+Video Editing,20,376
+Forecasting,60,2215
+Solidity,10,343
+dbt,10,366
+Tableau,10,307
+Python,60,1496
+Airflow,30,1568
+Node.js,60,1984
+Power BI,15,456
+scikit-learn,30,876
+pandas,10,391
+NLP,20,987
+Next.js,30,954
+SEO,60,942
+scikit-learn,40,1110
+LangChain,15,442
+Tableau,10,590
+Stripe,40,797
+TypeScript,60,1384
+TypeScript,30,927
+Tailwind CSS,30,602
+SQL,10,298
+A/B Testing,20,550
+Python,60,1714
+Node.js,15,290
+Solidity,10,657
+Shopify,30,613
+SQL,15,453
+Computer Vision,10,334
+Docker,20,1070
+Unity,40,1079
+pandas,10,247
+Swift,10,238
+Stripe,30,897
+Tailwind CSS,15,313
+pandas,10,310
+AutoCAD,40,1117
+PostgreSQL,60,1679
+React,20,731
+AWS,10,243
+Excel,20,372
+Swift,30,772
+AWS,60,2678
+Tableau,10,343
+Stripe,40,1004
+Next.js,60,1426
+Looker Studio,60,2246
+RAG,60,2024
+GraphQL,20,563
+Forecasting,20,838
+SQL,20,558
+pandas,60,1641
+Swift,10,205
+NLP,60,1862
+AWS,30,997
+Django,15,446
+Tableau,60,1829
+scikit-learn,40,1268
+Celery,30,822
+SEO,20,347
+Unity,60,1338
+Solidity,60,1950
+scikit-learn,60,1498
+Airflow,40,2154
+Stripe,10,263
+Forecasting,40,1614
+Solidity,20,765
+Django,15,433
+Next.js,60,2241
+FastAPI,10,212
+React,15,458
+Looker Studio,60,1463
+LangChain,20,860
+Unity,15,524
+Pinecone,20,917
+Computer Vision,30,817
+FastAPI,10,245
+Tableau,30,684
+React,15,324
+Shopify,20,412
+Python,30,757
+Next.js,60,1490
+React,60,1422
+FastAPI,20,608
+PostgreSQL,40,1345
+SEO,60,1080
+PyTorch,15,701
+AutoCAD,20,551
+Video Editing,20,387
+MLflow,30,789
+RAG,30,1011
+Forecasting,15,491
+Forecasting,15,739
+AutoCAD,30,517
+Tailwind CSS,15,354
+Forecasting,10,427
+Shopify,10,152
+Looker Studio,10,324
+Unity,30,644
+RAG,40,1288
+Tableau,60,2231
+Solidity,10,424
+NLP,20,725
+PyTorch,40,2164
+SQL,10,261
+Shopify,60,983
+BigQuery,10,311
+AWS,30,875
+dbt,20,684
+SQL,30,1054
+MLflow,10,268
+PostgreSQL,60,1760
+Node.js,20,467
+SAP,20,589
+Solidity,15,513
+Stripe,15,352
+Tailwind CSS,20,426
+pandas,20,589
+Unity,20,586
+FastAPI,60,1661
+Celery,40,1534
+React,60,1477
+PostgreSQL,20,505
+PostgreSQL,40,1524
+A/B Testing,20,651
+pandas,20,579
+PyTorch,60,3643
+Computer Vision,10,437
+Pinecone,10,488
+dbt,15,661
+Next.js,60,1327
+Looker Studio,10,482
+Airflow,10,323
+Unity,10,193
+Pinecone,10,569
+RAG,20,756
+MLflow,30,928
+Unity,30,607
+Computer Vision,60,2569
+SQL,30,1061
+AutoCAD,60,1497
+LangGraph,60,3832
+SAP,40,975
+Solidity,40,1518
+scikit-learn,10,325
+Power BI,30,1009
+RAG,60,2363
+Forecasting,10,318
+AWS,10,393
+Excel,60,924
+Looker Studio,30,884
+NLP,10,591
+Swift,10,351
+SQL,20,584
+Computer Vision,30,1008
+Celery,20,524
+Tailwind CSS,40,804
+Stripe,10,280
+Playwright,40,1233
+RAG,20,599
+Redis,60,1689
+Tableau,20,665
+PyTorch,60,3385
+GraphQL,20,415
+FastAPI,40,1000
+Unity,60,1675
+Tableau,20,634
+Video Editing,10,256
+LangChain,60,2285
+GraphQL,30,715
+GraphQL,40,945
+Power BI,20,660
+SQL,15,518
+SEO,40,714
+Celery,60,1675
+Kotlin,15,378
+RAG,15,490
+FastAPI,20,483
+pandas,30,1135
+A/B Testing,60,1537
+Stripe,15,446
+Unity,30,943
+Solidity,20,637
+Kotlin,40,1135
+Stripe,20,459
+LangGraph,10,548
+React,10,337
+Docker,30,976
+LangChain,40,1055
+Video Editing,20,358
+Python,40,754
+TypeScript,40,653
+Python,30,798
+Pinecone,60,2488
+React,15,565
+Airflow,10,594
+Tailwind CSS,10,264
+Stripe,60,1512
+Playwright,30,1312
+Python,30,743
+A/B Testing,20,620
+dbt,40,1313
+BigQuery,10,357
+TypeScript,10,273
+Docker,40,1373
+GraphQL,15,477
+LangChain,60,2583
+scikit-learn,60,1640
+Redis,60,2091
+Docker,60,1439
+dbt,15,918
+Computer Vision,15,450
+A/B Testing,30,810
+pandas,10,426
+dbt,15,598
+dbt,40,1553
+Django,20,393
+Next.js,10,214
+Celery,30,737
+Kotlin,60,1752
+Node.js,60,1546
+Playwright,40,917
+SAP,15,529
+Forecasting,40,990
+SAP,10,302
+Docker,15,411
+A/B Testing,40,1309
+SEO,20,355
+Tailwind CSS,15,280
+pandas,40,953
+NLP,30,1955
+Forecasting,30,1048
+scikit-learn,20,725
+TypeScript,15,528
+Airflow,30,608
+Docker,20,697
+Tableau,10,399
+BigQuery,20,547
+TypeScript,30,584
+dbt,30,808
+RAG,20,636
+NLP,15,534
+TypeScript,60,1979
+Playwright,40,1586
+TypeScript,60,1133
+Swift,10,375
+LangChain,60,1372
+Stripe,30,724
+Solidity,10,460
+LangChain,10,383
+RAG,10,173
+Node.js,20,543
+SAP,20,439
+Redis,20,526
+NLP,60,3798
+Shopify,30,922
+Celery,10,204
+Django,15,254
+RAG,60,2047
+LangGraph,60,3011
+Kotlin,10,289
+Stripe,10,296
+RAG,40,1402
+Python,60,1561
+PyTorch,15,488
+LangChain,10,296
+Swift,40,1082
+Airflow,15,551
+Shopify,40,752
+Looker Studio,10,281
+Stripe,40,1020
+LangGraph,30,1500
+SAP,40,1233
+Forecasting,20,732
+AutoCAD,10,200
+Stripe,10,256
+React,40,681
+dbt,40,1581
+Power BI,40,1309
+SAP,40,891
+Looker Studio,60,2726
+Docker,15,420
+Forecasting,40,1587
+dbt,10,388
+A/B Testing,20,593
+Swift,60,1692
+Power BI,30,1260
+Power BI,20,691
+Pinecone,20,629
+Celery,60,2176
+Forecasting,15,623
+LangChain,30,1007
+Docker,10,361
+pandas,15,502
+scikit-learn,40,891
+AWS,40,1429
+MLflow,20,543
+Docker,15,449
+Shopify,20,550
+AWS,15,603
+FastAPI,30,566
+Playwright,40,1258
+A/B Testing,30,863
+Redis,40,1139
+Swift,10,299
+A/B Testing,15,453
+SEO,10,151
+SAP,15,423
+Kotlin,20,604
+Looker Studio,40,1229
+PyTorch,40,1545
+scikit-learn,15,455
+Kotlin,30,526
+Redis,15,296
+Node.js,10,258
+Playwright,15,518
+PyTorch,30,1291
+FastAPI,40,826
+Power BI,15,448
+A/B Testing,15,274
+SQL,20,346
+Celery,60,2692
+Looker Studio,40,1163
+Django,60,1995
+Video Editing,60,2052
+Pinecone,30,916
+Tableau,20,652
+LangGraph,20,1180
+AWS,30,869
+NLP,60,2021
+SEO,20,262
+PostgreSQL,15,360
+Shopify,40,920
+A/B Testing,15,472
+SEO,60,895
+Stripe,30,786
+Airflow,30,1444
+Video Editing,20,326
+Unity,15,422
+Swift,20,512
+TypeScript,60,1033
+FastAPI,60,1849
+Shopify,30,490
+Node.js,30,716
+LangChain,40,1429
+Shopify,40,766
+AutoCAD,30,789
+Celery,30,859
+A/B Testing,15,578
+PyTorch,40,1857
+Tableau,60,2444
+Shopify,60,1332
+FastAPI,30,581
+Excel,30,507
+SEO,20,437
+Unity,40,850
+Redis,20,704
+Forecasting,20,649
+RAG,40,1060
+BigQuery,10,270
+Redis,20,487
+SEO,15,240
+AutoCAD,60,1161
+Kotlin,20,429
+NLP,10,399
+Pinecone,30,1449
+SQL,40,1102
+Tailwind CSS,60,1028
+TypeScript,20,534
+Excel,20,262
+SAP,60,1151
+RAG,60,2290
+PostgreSQL,10,299
+Airflow,30,1440
+FastAPI,30,621
+Tableau,30,1319
+PyTorch,15,643
+Tableau,40,1322
+Power BI,60,1975
+Solidity,10,363
+Video Editing,20,432
+RAG,30,1130
+TypeScript,40,1163
+SEO,15,275
+Forecasting,15,414
+Unity,15,360
+LangChain,30,789
+dbt,10,274
+RAG,10,518
+Pinecone,20,786
+Redis,20,686
+Excel,10,140
+pandas,10,344
+Playwright,30,921
+Tailwind CSS,10,213
+AWS,15,512
+Solidity,30,984
+Python,15,291
+BigQuery,20,588
+LangGraph,60,3239
+AWS,15,315
+TypeScript,40,1202
+Swift,10,221
+Computer Vision,15,479
+Solidity,15,555
+RAG,20,581
+Video Editing,15,275
+scikit-learn,15,476
+A/B Testing,30,1100
+pandas,60,1710
+Excel,15,214
+scikit-learn,30,758
+Unity,60,1493
+SAP,20,723
+AWS,60,2044
+PyTorch,40,1810
+GraphQL,40,659
+LangGraph,30,2548
+NLP,10,506
+BigQuery,10,398
+Unity,20,465
+BigQuery,40,2086
+SQL,15,455
+Forecasting,40,1753
+BigQuery,30,940
+Docker,30,784
+GraphQL,15,501
+FastAPI,40,931
+NLP,10,288
+pandas,40,1049
+React,10,264
+Pinecone,15,645
+Celery,30,1050
+Forecasting,30,1379
+LangChain,30,1303
+React,20,325
+SEO,20,344
+Kotlin,40,920
+Python,10,328
+PyTorch,30,1389
+TypeScript,60,1018
+Shopify,10,167
+React,10,257
+dbt,10,400
+SAP,30,743
+SAP,30,709
+AWS,60,1755
+Forecasting,60,2680
+Airflow,40,1417
+FastAPI,20,480
+AWS,15,396

@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "data_analyst-pp000",
+  "project": "data_analyst-p17",
+  "skill": "Looker Studio",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Looker Studio handled this stage. The project reduced manual handling time by 25%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp001",
+  "project": "data_analyst-p06",
+  "skill": "Excel",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Excel handled this stage. The project raised completion rate by 39%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp002",
+  "project": "data_analyst-p18",
+  "skill": "Forecasting",
+  "text": "Your logistics Forecasting problem is close to a delivery routing pipeline I delivered. The work relied on Forecasting. The project raised completion rate by 16%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp003",
+  "project": "data_analyst-p18",
+  "skill": "BigQuery",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used BigQuery for this part. The project raised completion rate by 16%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp004",
+  "project": "data_analyst-p07",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Python. The project reduced manual handling time by 43%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp005",
+  "project": "data_analyst-p05",
+  "skill": "BigQuery",
+  "text": "Your logistics BigQuery problem is close to a shipment tracking service I delivered. We queried billions of rows in Google's serverless warehouse. The project reduced manual handling time by 27%.",
+  "outcome": "won"
+ },
+ {
+  "id": "data_analyst-pp006",
+  "project": "data_analyst-p08",
+  "skill": "Looker Studio",
+  "text": "Your media Looker Studio problem is close to a ad reporting dashboard I delivered. Looker Studio handled this stage. The project cut reporting delay by 29%.",
+  "outcome": "won"
+ },
+ {
+  "id": "data_analyst-pp007",
+  "project": "data_analyst-p08",
+  "skill": "pandas",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. pandas handled this stage. The project cut reporting delay by 29%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp008",
+  "project": "data_analyst-p05",
+  "skill": "Excel",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Excel. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp009",
+  "project": "data_analyst-p09",
+  "skill": "dbt",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used dbt for this part. The project cut reporting delay by 48%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp010",
+  "project": "data_analyst-p14",
+  "skill": "BigQuery",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. BigQuery handled this stage. The project reduced manual handling time by 13%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp011",
+  "project": "data_analyst-p00",
+  "skill": "Looker Studio",
+  "text": "Your education Looker Studio problem is close to a student support assistant I delivered. I used Looker Studio for this part. The project reduced manual handling time by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp012",
+  "project": "data_analyst-p05",
+  "skill": "Power BI",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Power BI. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp013",
+  "project": "data_analyst-p17",
+  "skill": "Airflow",
+  "text": "Your e-commerce Airflow problem is close to a cart recovery portal I delivered. We scheduled the daily pipeline as a dependency graph of tasks. The project reduced manual handling time by 25%.",
+  "outcome": "won"
+ },
+ {
+  "id": "data_analyst-pp014",
+  "project": "data_analyst-p04",
+  "skill": "Forecasting",
+  "text": "Your fintech Forecasting problem is close to a loan screening dashboard I delivered. I used Forecasting for this part. The project raised completion rate by 38%.",
+  "outcome": "won"
+ },
+ {
+  "id": "data_analyst-pp015",
+  "project": "data_analyst-p16",
+  "skill": "dbt",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used dbt for this part. The project reduced manual handling time by 26%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp016",
+  "project": "data_analyst-p00",
+  "skill": "Power BI",
+  "text": "Your education Power BI problem is close to a student support assistant I delivered. We published Microsoft dashboards with DAX measures. The project reduced manual handling time by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp017",
+  "project": "data_analyst-p03",
+  "skill": "Looker Studio",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We connected free Google reporting to the marketing sources. The project raised completion rate by 14%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp018",
+  "project": "data_analyst-p11",
+  "skill": "Excel",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Excel. The project cut reporting delay by 41%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp019",
+  "project": "data_analyst-p00",
+  "skill": "pandas",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used pandas for this part. The project reduced manual handling time by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp020",
+  "project": "data_analyst-p06",
+  "skill": "Excel",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Excel for this part. The project raised completion rate by 39%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp021",
+  "project": "data_analyst-p14",
+  "skill": "BigQuery",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We queried billions of rows in Google's serverless warehouse. The project reduced manual handling time by 13%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp022",
+  "project": "data_analyst-p02",
+  "skill": "Forecasting",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We predicted next quarter's demand from seasonal history. The project reduced manual handling time by 43%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp023",
+  "project": "data_analyst-p06",
+  "skill": "pandas",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. pandas handled this stage. The project raised completion rate by 39%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp024",
+  "project": "data_analyst-p12",
+  "skill": "Forecasting",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Forecasting handled this stage. The project raised completion rate by 32%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp025",
+  "project": "data_analyst-p07",
+  "skill": "A/B Testing",
+  "text": "Your logistics A/B Testing problem is close to a delivery routing assistant I delivered. The work relied on A/B Testing. The project reduced manual handling time by 43%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp026",
+  "project": "data_analyst-p14",
+  "skill": "Power BI",
+  "text": "Your e-commerce Power BI problem is close to a product catalogue pipeline I delivered. We published Microsoft dashboards with DAX measures. The project reduced manual handling time by 13%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp027",
+  "project": "data_analyst-p05",
+  "skill": "Excel",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We automated the finance spreadsheet with formulas and pivot tables. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp028",
+  "project": "data_analyst-p16",
+  "skill": "Airflow",
+  "text": "Your healthcare Airflow problem is close to a lab report portal I delivered. The work relied on Airflow. The project reduced manual handling time by 26%.",
+  "outcome": "won"
+ },
+ {
+  "id": "data_analyst-pp029",
+  "project": "data_analyst-p04",
+  "skill": "dbt",
+  "text": "Your fintech dbt problem is close to a loan screening dashboard I delivered. dbt handled this stage. The project raised completion rate by 38%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp030",
+  "project": "data_analyst-p07",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Python handled this stage. The project reduced manual handling time by 43%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp031",
+  "project": "data_analyst-p08",
+  "skill": "pandas",
+  "text": "Your media pandas problem is close to a ad reporting dashboard I delivered. The work relied on pandas. The project cut reporting delay by 29%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp032",
+  "project": "data_analyst-p12",
+  "skill": "Python",
+  "text": "Your agriculture Python problem is close to a crop yield dashboard I delivered. I used Python for this part. The project raised completion rate by 32%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp033",
+  "project": "data_analyst-p04",
+  "skill": "Looker Studio",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We connected free Google reporting to the marketing sources. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp034",
+  "project": "data_analyst-p00",
+  "skill": "Looker Studio",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We connected free Google reporting to the marketing sources. The project reduced manual handling time by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp035",
+  "project": "data_analyst-p03",
+  "skill": "A/B Testing",
+  "text": "Your logistics A/B Testing problem is close to a delivery routing portal I delivered. I used A/B Testing for this part. The project raised completion rate by 14%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp036",
+  "project": "data_analyst-p01",
+  "skill": "Tableau",
+  "text": "Your manufacturing Tableau problem is close to a defect inspection assistant I delivered. Tableau handled this stage. The project raised completion rate by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp037",
+  "project": "data_analyst-p09",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Python handled this stage. The project cut reporting delay by 48%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp038",
+  "project": "data_analyst-p18",
+  "skill": "SQL",
+  "text": "Your logistics SQL problem is close to a delivery routing pipeline I delivered. I used SQL for this part. The project raised completion rate by 16%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp039",
+  "project": "data_analyst-p01",
+  "skill": "dbt",
+  "text": "Your manufacturing dbt problem is close to a defect inspection assistant I delivered. The work relied on dbt. The project raised completion rate by 22%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp040",
+  "project": "data_analyst-p13",
+  "skill": "Excel",
+  "text": "Your real estate Excel problem is close to a property valuation pipeline I delivered. We automated the finance spreadsheet with formulas and pivot tables. The project cut reporting delay by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp041",
+  "project": "data_analyst-p15",
+  "skill": "Forecasting",
+  "text": "Your agriculture Forecasting problem is close to a produce grading pipeline I delivered. We predicted next quarter's demand from seasonal history. The project cut reporting delay by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp042",
+  "project": "data_analyst-p17",
+  "skill": "Airflow",
+  "text": "Your e-commerce Airflow problem is close to a cart recovery portal I delivered. I used Airflow for this part. The project reduced manual handling time by 25%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp043",
+  "project": "data_analyst-p14",
+  "skill": "BigQuery",
+  "text": "Your e-commerce BigQuery problem is close to a product catalogue pipeline I delivered. I used BigQuery for this part. The project reduced manual handling time by 13%.",
+  "outcome": "won"
+ },
+ {
+  "id": "data_analyst-pp044",
+  "project": "data_analyst-p00",
+  "skill": "Power BI",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Power BI for this part. The project reduced manual handling time by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp045",
+  "project": "data_analyst-p12",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We scripting the whole pipeline in the Django-and-notebook ecosystem language. The project raised completion rate by 32%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp046",
+  "project": "data_analyst-p01",
+  "skill": "BigQuery",
+  "text": "Your manufacturing BigQuery problem is close to a defect inspection assistant I delivered. We queried billions of rows in Google's serverless warehouse. The project raised completion rate by 22%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp047",
+  "project": "data_analyst-p04",
+  "skill": "Looker Studio",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We connected free Google reporting to the marketing sources. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp048",
+  "project": "data_analyst-p17",
+  "skill": "Airflow",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Airflow for this part. The project reduced manual handling time by 25%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp049",
+  "project": "data_analyst-p08",
+  "skill": "Looker Studio",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Looker Studio handled this stage. The project cut reporting delay by 29%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp050",
+  "project": "data_analyst-p02",
+  "skill": "Power BI",
+  "text": "Your real estate Power BI problem is close to a property valuation toolkit I delivered. Power BI handled this stage. The project reduced manual handling time by 43%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp051",
+  "project": "data_analyst-p08",
+  "skill": "Tableau",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Tableau for this part. The project cut reporting delay by 29%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp052",
+  "project": "data_analyst-p01",
+  "skill": "BigQuery",
+  "text": "Your manufacturing BigQuery problem is close to a defect inspection assistant I delivered. The work relied on BigQuery. The project raised completion rate by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp053",
+  "project": "data_analyst-p06",
+  "skill": "Excel",
+  "text": "Your manufacturing Excel problem is close to a machine downtime service I delivered. I used Excel for this part. The project raised completion rate by 39%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp054",
+  "project": "data_analyst-p00",
+  "skill": "pandas",
+  "text": "Your education pandas problem is close to a student support assistant I delivered. We cleaned and reshaped messy tabular files in dataframes. The project reduced manual handling time by 23%.",
+  "outcome": "won"
+ },
+ {
+  "id": "data_analyst-pp055",
+  "project": "data_analyst-p05",
+  "skill": "BigQuery",
+  "text": "Your logistics BigQuery problem is close to a shipment tracking service I delivered. We queried billions of rows in Google's serverless warehouse. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp056",
+  "project": "data_analyst-p08",
+  "skill": "Tableau",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Tableau. The project cut reporting delay by 29%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp057",
+  "project": "data_analyst-p14",
+  "skill": "A/B Testing",
+  "text": "Your e-commerce A/B Testing problem is close to a product catalogue pipeline I delivered. The work relied on A/B Testing. The project reduced manual handling time by 13%.",
+  "outcome": "won"
+ },
+ {
+  "id": "data_analyst-pp058",
+  "project": "data_analyst-p18",
+  "skill": "SQL",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on SQL. The project raised completion rate by 16%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp059",
+  "project": "data_analyst-p01",
+  "skill": "dbt",
+  "text": "Your manufacturing dbt problem is close to a defect inspection assistant I delivered. dbt handled this stage. The project raised completion rate by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp060",
+  "project": "data_analyst-p01",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Python for this part. The project raised completion rate by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp061",
+  "project": "data_analyst-p15",
+  "skill": "Forecasting",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Forecasting handled this stage. The project cut reporting delay by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp062",
+  "project": "data_analyst-p13",
+  "skill": "Tableau",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Tableau. The project cut reporting delay by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp063",
+  "project": "data_analyst-p12",
+  "skill": "Power BI",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Power BI. The project raised completion rate by 32%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp064",
+  "project": "data_analyst-p11",
+  "skill": "Excel",
+  "text": "Your agriculture Excel problem is close to a produce grading assistant I delivered. Excel handled this stage. The project cut reporting delay by 41%.",
+  "outcome": "won"
+ },
+ {
+  "id": "data_analyst-pp065",
+  "project": "data_analyst-p02",
+  "skill": "Airflow",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Airflow. The project reduced manual handling time by 43%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp066",
+  "project": "data_analyst-p15",
+  "skill": "BigQuery",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on BigQuery. The project cut reporting delay by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp067",
+  "project": "data_analyst-p16",
+  "skill": "Airflow",
+  "text": "Your healthcare Airflow problem is close to a lab report portal I delivered. Airflow handled this stage. The project reduced manual handling time by 26%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp068",
+  "project": "data_analyst-p05",
+  "skill": "Power BI",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Power BI. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp069",
+  "project": "data_analyst-p09",
+  "skill": "Python",
+  "text": "Your hospitality Python problem is close to a booking pipeline I delivered. Python handled this stage. The project cut reporting delay by 48%.",
+  "outcome": "won"
+ },
+ {
+  "id": "data_analyst-pp070",
+  "project": "data_analyst-p12",
+  "skill": "Power BI",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Power BI. The project raised completion rate by 32%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp071",
+  "project": "data_analyst-p10",
+  "skill": "BigQuery",
+  "text": "Your education BigQuery problem is close to a quiz grading assistant I delivered. We queried billions of rows in Google's serverless warehouse. The project raised completion rate by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp072",
+  "project": "data_analyst-p17",
+  "skill": "Airflow",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Airflow handled this stage. The project reduced manual handling time by 25%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp073",
+  "project": "data_analyst-p05",
+  "skill": "Excel",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We automated the finance spreadsheet with formulas and pivot tables. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp074",
+  "project": "data_analyst-p11",
+  "skill": "BigQuery",
+  "text": "Your agriculture BigQuery problem is close to a produce grading assistant I delivered. We queried billions of rows in Google's serverless warehouse. The project cut reporting delay by 41%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp075",
+  "project": "data_analyst-p17",
+  "skill": "Airflow",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Airflow for this part. The project reduced manual handling time by 25%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp076",
+  "project": "data_analyst-p17",
+  "skill": "Airflow",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Airflow for this part. The project reduced manual handling time by 25%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp077",
+  "project": "data_analyst-p18",
+  "skill": "SQL",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on SQL. The project raised completion rate by 16%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp078",
+  "project": "data_analyst-p00",
+  "skill": "Power BI",
+  "text": "Your education Power BI problem is close to a student support assistant I delivered. We published Microsoft dashboards with DAX measures. The project reduced manual handling time by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp079",
+  "project": "data_analyst-p13",
+  "skill": "SQL",
+  "text": "Your real estate SQL problem is close to a property valuation pipeline I delivered. We wrote window functions and joins over the warehouse tables. The project cut reporting delay by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp080",
+  "project": "data_analyst-p04",
+  "skill": "Looker Studio",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Looker Studio handled this stage. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp081",
+  "project": "data_analyst-p16",
+  "skill": "Tableau",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Tableau handled this stage. The project reduced manual handling time by 26%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp082",
+  "project": "data_analyst-p09",
+  "skill": "Forecasting",
+  "text": "Your hospitality Forecasting problem is close to a booking pipeline I delivered. We predicted next quarter's demand from seasonal history. The project cut reporting delay by 48%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp083",
+  "project": "data_analyst-p05",
+  "skill": "BigQuery",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We queried billions of rows in Google's serverless warehouse. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp084",
+  "project": "data_analyst-p12",
+  "skill": "Forecasting",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Forecasting for this part. The project raised completion rate by 32%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp085",
+  "project": "data_analyst-p01",
+  "skill": "BigQuery",
+  "text": "Your manufacturing BigQuery problem is close to a defect inspection assistant I delivered. BigQuery handled this stage. The project raised completion rate by 22%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp086",
+  "project": "data_analyst-p03",
+  "skill": "Excel",
+  "text": "Your logistics Excel problem is close to a delivery routing portal I delivered. We automated the finance spreadsheet with formulas and pivot tables. The project raised completion rate by 14%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp087",
+  "project": "data_analyst-p19",
+  "skill": "Looker Studio",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Looker Studio. The project raised completion rate by 40%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp088",
+  "project": "data_analyst-p02",
+  "skill": "Airflow",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Airflow handled this stage. The project reduced manual handling time by 43%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp089",
+  "project": "data_analyst-p12",
+  "skill": "Forecasting",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Forecasting. The project raised completion rate by 32%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp090",
+  "project": "data_analyst-p09",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Python for this part. The project cut reporting delay by 48%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp091",
+  "project": "data_analyst-p02",
+  "skill": "Power BI",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Power BI handled this stage. The project reduced manual handling time by 43%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp092",
+  "project": "data_analyst-p00",
+  "skill": "Power BI",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Power BI. The project reduced manual handling time by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp093",
+  "project": "data_analyst-p04",
+  "skill": "pandas",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on pandas. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp094",
+  "project": "data_analyst-p17",
+  "skill": "Looker Studio",
+  "text": "Your e-commerce Looker Studio problem is close to a cart recovery portal I delivered. The work relied on Looker Studio. The project reduced manual handling time by 25%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp095",
+  "project": "data_analyst-p03",
+  "skill": "A/B Testing",
+  "text": "Your logistics A/B Testing problem is close to a delivery routing portal I delivered. We ran controlled experiments and reported significance. The project raised completion rate by 14%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp096",
+  "project": "data_analyst-p00",
+  "skill": "pandas",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We cleaned and reshaped messy tabular files in dataframes. The project reduced manual handling time by 23%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp097",
+  "project": "data_analyst-p07",
+  "skill": "A/B Testing",
+  "text": "Your logistics A/B Testing problem is close to a delivery routing assistant I delivered. I used A/B Testing for this part. The project reduced manual handling time by 43%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp098",
+  "project": "data_analyst-p03",
+  "skill": "Excel",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Excel. The project raised completion rate by 14%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp099",
+  "project": "data_analyst-p19",
+  "skill": "Looker Studio",
+  "text": "Your education Looker Studio problem is close to a student support pipeline I delivered. I used Looker Studio for this part. The project raised completion rate by 40%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp100",
+  "project": "data_analyst-p05",
+  "skill": "BigQuery",
+  "text": "Your logistics BigQuery problem is close to a shipment tracking service I delivered. We queried billions of rows in Google's serverless warehouse. The project reduced manual handling time by 27%.",
+  "outcome": "won"
+ },
+ {
+  "id": "data_analyst-pp101",
+  "project": "data_analyst-p14",
+  "skill": "A/B Testing",
+  "text": "Your e-commerce A/B Testing problem is close to a product catalogue pipeline I delivered. A/B Testing handled this stage. The project reduced manual handling time by 13%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp102",
+  "project": "data_analyst-p07",
+  "skill": "Python",
+  "text": "Your logistics Python problem is close to a delivery routing assistant I delivered. We scripting the whole pipeline in the Django-and-notebook ecosystem language. The project reduced manual handling time by 43%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp103",
+  "project": "data_analyst-p13",
+  "skill": "SQL",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on SQL. The project cut reporting delay by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp104",
+  "project": "data_analyst-p03",
+  "skill": "BigQuery",
+  "text": "Your logistics BigQuery problem is close to a delivery routing portal I delivered. I used BigQuery for this part. The project raised completion rate by 14%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp105",
+  "project": "data_analyst-p01",
+  "skill": "Python",
+  "text": "Your manufacturing Python problem is close to a defect inspection assistant I delivered. We scripting the whole pipeline in the Django-and-notebook ecosystem language. The project raised completion rate by 22%.",
+  "outcome": "won"
+ },
+ {
+  "id": "data_analyst-pp106",
+  "project": "data_analyst-p11",
+  "skill": "BigQuery",
+  "text": "Your agriculture BigQuery problem is close to a produce grading assistant I delivered. We queried billions of rows in Google's serverless warehouse. The project cut reporting delay by 41%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp107",
+  "project": "data_analyst-p19",
+  "skill": "Power BI",
+  "text": "Your education Power BI problem is close to a student support pipeline I delivered. I used Power BI for this part. The project raised completion rate by 40%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp108",
+  "project": "data_analyst-p02",
+  "skill": "Forecasting",
+  "text": "Your real estate Forecasting problem is close to a property valuation toolkit I delivered. The work relied on Forecasting. The project reduced manual handling time by 43%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp109",
+  "project": "data_analyst-p12",
+  "skill": "Forecasting",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Forecasting handled this stage. The project raised completion rate by 32%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp110",
+  "project": "data_analyst-p01",
+  "skill": "dbt",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. dbt handled this stage. The project raised completion rate by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp111",
+  "project": "data_analyst-p11",
+  "skill": "BigQuery",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We queried billions of rows in Google's serverless warehouse. The project cut reporting delay by 41%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp112",
+  "project": "data_analyst-p18",
+  "skill": "SQL",
+  "text": "Your logistics SQL problem is close to a delivery routing pipeline I delivered. SQL handled this stage. The project raised completion rate by 16%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp113",
+  "project": "data_analyst-p01",
+  "skill": "dbt",
+  "text": "Your manufacturing dbt problem is close to a defect inspection assistant I delivered. I used dbt for this part. The project raised completion rate by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp114",
+  "project": "data_analyst-p04",
+  "skill": "Looker Studio",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Looker Studio for this part. The project raised completion rate by 38%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp115",
+  "project": "data_analyst-p15",
+  "skill": "Forecasting",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Forecasting for this part. The project cut reporting delay by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp116",
+  "project": "data_analyst-p16",
+  "skill": "dbt",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. dbt handled this stage. The project reduced manual handling time by 26%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp117",
+  "project": "data_analyst-p14",
+  "skill": "Power BI",
+  "text": "Your e-commerce Power BI problem is close to a product catalogue pipeline I delivered. The work relied on Power BI. The project reduced manual handling time by 13%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp118",
+  "project": "data_analyst-p01",
+  "skill": "Tableau",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We built interactive workbooks that managers filter themselves. The project raised completion rate by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp119",
+  "project": "data_analyst-p01",
+  "skill": "dbt",
+  "text": "Your manufacturing dbt problem is close to a defect inspection assistant I delivered. dbt handled this stage. The project raised completion rate by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp120",
+  "project": "data_analyst-p17",
+  "skill": "Looker Studio",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Looker Studio for this part. The project reduced manual handling time by 25%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp121",
+  "project": "data_analyst-p00",
+  "skill": "pandas",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on pandas. The project reduced manual handling time by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp122",
+  "project": "data_analyst-p05",
+  "skill": "Looker Studio",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Looker Studio handled this stage. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp123",
+  "project": "data_analyst-p05",
+  "skill": "Excel",
+  "text": "Your logistics Excel problem is close to a shipment tracking service I delivered. Excel handled this stage. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp124",
+  "project": "data_analyst-p15",
+  "skill": "Forecasting",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Forecasting handled this stage. The project cut reporting delay by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp125",
+  "project": "data_analyst-p05",
+  "skill": "Excel",
+  "text": "Your logistics Excel problem is close to a shipment tracking service I delivered. We automated the finance spreadsheet with formulas and pivot tables. The project reduced manual handling time by 27%.",
+  "outcome": "won"
+ },
+ {
+  "id": "data_analyst-pp126",
+  "project": "data_analyst-p10",
+  "skill": "Looker Studio",
+  "text": "Your education Looker Studio problem is close to a quiz grading assistant I delivered. Looker Studio handled this stage. The project raised completion rate by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp127",
+  "project": "data_analyst-p15",
+  "skill": "BigQuery",
+  "text": "Your agriculture BigQuery problem is close to a produce grading pipeline I delivered. We queried billions of rows in Google's serverless warehouse. The project cut reporting delay by 44%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp128",
+  "project": "data_analyst-p16",
+  "skill": "Airflow",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Airflow. The project reduced manual handling time by 26%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp129",
+  "project": "data_analyst-p12",
+  "skill": "Forecasting",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We predicted next quarter's demand from seasonal history. The project raised completion rate by 32%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp130",
+  "project": "data_analyst-p12",
+  "skill": "Power BI",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Power BI for this part. The project raised completion rate by 32%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp131",
+  "project": "data_analyst-p15",
+  "skill": "Forecasting",
+  "text": "Your agriculture Forecasting problem is close to a produce grading pipeline I delivered. I used Forecasting for this part. The project cut reporting delay by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp132",
+  "project": "data_analyst-p00",
+  "skill": "pandas",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on pandas. The project reduced manual handling time by 23%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp133",
+  "project": "data_analyst-p03",
+  "skill": "Excel",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Excel for this part. The project raised completion rate by 14%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp134",
+  "project": "data_analyst-p19",
+  "skill": "Power BI",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Power BI. The project raised completion rate by 40%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp135",
+  "project": "data_analyst-p10",
+  "skill": "Tableau",
+  "text": "Your education Tableau problem is close to a quiz grading assistant I delivered. We built interactive workbooks that managers filter themselves. The project raised completion rate by 22%.",
+  "outcome": "won"
+ },
+ {
+  "id": "data_analyst-pp136",
+  "project": "data_analyst-p12",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Python for this part. The project raised completion rate by 32%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp137",
+  "project": "data_analyst-p19",
+  "skill": "Looker Studio",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Looker Studio for this part. The project raised completion rate by 40%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp138",
+  "project": "data_analyst-p10",
+  "skill": "dbt",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. dbt handled this stage. The project raised completion rate by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp139",
+  "project": "data_analyst-p19",
+  "skill": "Looker Studio",
+  "text": "Your education Looker Studio problem is close to a student support pipeline I delivered. The work relied on Looker Studio. The project raised completion rate by 40%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp140",
+  "project": "data_analyst-p06",
+  "skill": "Excel",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Excel handled this stage. The project raised completion rate by 39%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp141",
+  "project": "data_analyst-p03",
+  "skill": "A/B Testing",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We ran controlled experiments and reported significance. The project raised completion rate by 14%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp142",
+  "project": "data_analyst-p04",
+  "skill": "Forecasting",
+  "text": "Your fintech Forecasting problem is close to a loan screening dashboard I delivered. I used Forecasting for this part. The project raised completion rate by 38%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp143",
+  "project": "data_analyst-p15",
+  "skill": "Forecasting",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Forecasting. The project cut reporting delay by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp144",
+  "project": "data_analyst-p15",
+  "skill": "BigQuery",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on BigQuery. The project cut reporting delay by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp145",
+  "project": "data_analyst-p09",
+  "skill": "Forecasting",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Forecasting handled this stage. The project cut reporting delay by 48%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp146",
+  "project": "data_analyst-p11",
+  "skill": "BigQuery",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on BigQuery. The project cut reporting delay by 41%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp147",
+  "project": "data_analyst-p16",
+  "skill": "Tableau",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We built interactive workbooks that managers filter themselves. The project reduced manual handling time by 26%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "data_analyst-pp148",
+  "project": "data_analyst-p05",
+  "skill": "Excel",
+  "text": "Your logistics Excel problem is close to a shipment tracking service I delivered. The work relied on Excel. The project reduced manual handling time by 27%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "data_analyst-pp149",
+  "project": "data_analyst-p05",
+  "skill": "Looker Studio",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Looker Studio handled this stage. The project reduced manual handling time by 27%.",
+  "outcome": "ignored"
+ }
+]

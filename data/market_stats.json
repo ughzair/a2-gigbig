@@ -1,0 +1,358 @@
+{
+ "source": "kaggle asaniczka/all-jobs-on-upwork-200k-plus",
+ "unique_postings": 733128,
+ "skills": {
+  "Python": {
+   "n_hourly": 2459,
+   "hourly_p25": 17.5,
+   "hourly_median": 25.5,
+   "hourly_p75": 37.5,
+   "n_fixed": 2895,
+   "fixed_median": 70.0
+  },
+  "PyTorch": {
+   "n_hourly": 20,
+   "hourly_p25": 27.5,
+   "hourly_median": 37.5,
+   "hourly_p75": 51.0,
+   "n_fixed": 26,
+   "fixed_median": 100.0
+  },
+  "LangChain": {
+   "n_hourly": 80,
+   "hourly_p25": 17.5,
+   "hourly_median": 30.0,
+   "hourly_p75": 40.0,
+   "n_fixed": 63,
+   "fixed_median": 100.0
+  },
+  "LangGraph": {
+   "n_hourly": 2,
+   "hourly_p25": 11.0,
+   "hourly_median": 11.0,
+   "hourly_p75": 11.0,
+   "n_fixed": 3,
+   "fixed_median": 200.0
+  },
+  "RAG": {
+   "n_hourly": 116,
+   "hourly_p25": 22.5,
+   "hourly_median": 32.5,
+   "hourly_p75": 50.0,
+   "n_fixed": 93,
+   "fixed_median": 150.0
+  },
+  "Pinecone": {
+   "n_hourly": 13,
+   "hourly_p25": 25.0,
+   "hourly_median": 37.5,
+   "hourly_p75": 37.5,
+   "n_fixed": 6,
+   "fixed_median": 200.0
+  },
+  "FastAPI": {
+   "n_hourly": 91,
+   "hourly_p25": 17.5,
+   "hourly_median": 25.5,
+   "hourly_p75": 35.0,
+   "n_fixed": 70,
+   "fixed_median": 60.0
+  },
+  "Computer Vision": {
+   "n_hourly": 113,
+   "hourly_p25": 28.0,
+   "hourly_median": 35.0,
+   "hourly_p75": 50.5,
+   "n_fixed": 112,
+   "fixed_median": 150.0
+  },
+  "NLP": {
+   "n_hourly": 110,
+   "hourly_p25": 22.5,
+   "hourly_median": 35.0,
+   "hourly_p75": 51.0,
+   "n_fixed": 100,
+   "fixed_median": 100.0
+  },
+  "MLflow": {
+   "n_hourly": 1,
+   "hourly_p25": 27.5,
+   "hourly_median": 27.5,
+   "hourly_p75": 27.5,
+   "n_fixed": 2,
+   "fixed_median": 50.0
+  },
+  "Docker": {
+   "n_hourly": 205,
+   "hourly_p25": 22.5,
+   "hourly_median": 32.5,
+   "hourly_p75": 40.0,
+   "n_fixed": 239,
+   "fixed_median": 50.0
+  },
+  "Celery": {
+   "n_hourly": 12,
+   "hourly_p25": 22.5,
+   "hourly_median": 41.5,
+   "hourly_p75": 47.5,
+   "n_fixed": 9,
+   "fixed_median": 70.0
+  },
+  "AWS": {
+   "n_hourly": 1330,
+   "hourly_p25": 20.0,
+   "hourly_median": 32.5,
+   "hourly_p75": 45.0,
+   "n_fixed": 1210,
+   "fixed_median": 100.0
+  },
+  "React": {
+   "n_hourly": 3165,
+   "hourly_p25": 17.5,
+   "hourly_median": 25.0,
+   "hourly_p75": 35.0,
+   "n_fixed": 3241,
+   "fixed_median": 100.0
+  },
+  "Next.js": {
+   "n_hourly": 577,
+   "hourly_p25": 17.5,
+   "hourly_median": 25.0,
+   "hourly_p75": 37.5,
+   "n_fixed": 545,
+   "fixed_median": 100.0
+  },
+  "TypeScript": {
+   "n_hourly": 432,
+   "hourly_p25": 18.5,
+   "hourly_median": 25.5,
+   "hourly_p75": 36.0,
+   "n_fixed": 312,
+   "fixed_median": 150.0
+  },
+  "Node.js": {
+   "n_hourly": 521,
+   "hourly_p25": 17.5,
+   "hourly_median": 25.5,
+   "hourly_p75": 37.5,
+   "n_fixed": 482,
+   "fixed_median": 100.0
+  },
+  "PostgreSQL": {
+   "n_hourly": 121,
+   "hourly_p25": 20.0,
+   "hourly_median": 30.0,
+   "hourly_p75": 42.5,
+   "n_fixed": 123,
+   "fixed_median": 300.0
+  },
+  "Django": {
+   "n_hourly": 515,
+   "hourly_p25": 15.0,
+   "hourly_median": 25.0,
+   "hourly_p75": 37.5,
+   "n_fixed": 507,
+   "fixed_median": 50.0
+  },
+  "Stripe": {
+   "n_hourly": 368,
+   "hourly_p25": 20.0,
+   "hourly_median": 27.0,
+   "hourly_p75": 40.0,
+   "n_fixed": 413,
+   "fixed_median": 100.0
+  },
+  "Tailwind CSS": {
+   "n_hourly": 97,
+   "hourly_p25": 15.0,
+   "hourly_median": 22.5,
+   "hourly_p75": 37.5,
+   "n_fixed": 88,
+   "fixed_median": 80.0
+  },
+  "GraphQL": {
+   "n_hourly": 80,
+   "hourly_p25": 18.5,
+   "hourly_median": 26.0,
+   "hourly_p75": 37.5,
+   "n_fixed": 70,
+   "fixed_median": 1200.0
+  },
+  "Redis": {
+   "n_hourly": 22,
+   "hourly_p25": 25.5,
+   "hourly_median": 32.5,
+   "hourly_p75": 40.0,
+   "n_fixed": 21,
+   "fixed_median": 100.0
+  },
+  "Playwright": {
+   "n_hourly": 31,
+   "hourly_p25": 11.0,
+   "hourly_median": 17.0,
+   "hourly_p75": 25.0,
+   "n_fixed": 31,
+   "fixed_median": 100.0
+  },
+  "Shopify": {
+   "n_hourly": 7012,
+   "hourly_p25": 12.5,
+   "hourly_median": 20.0,
+   "hourly_p75": 30.0,
+   "n_fixed": 6166,
+   "fixed_median": 100.0
+  },
+  "SQL": {
+   "n_hourly": 516,
+   "hourly_p25": 20.0,
+   "hourly_median": 30.0,
+   "hourly_p75": 45.0,
+   "n_fixed": 406,
+   "fixed_median": 80.0
+  },
+  "Power BI": {
+   "n_hourly": 493,
+   "hourly_p25": 20.0,
+   "hourly_median": 32.5,
+   "hourly_p75": 40.0,
+   "n_fixed": 308,
+   "fixed_median": 55.0
+  },
+  "Tableau": {
+   "n_hourly": 164,
+   "hourly_p25": 22.5,
+   "hourly_median": 35.0,
+   "hourly_p75": 55.0,
+   "n_fixed": 123,
+   "fixed_median": 70.0
+  },
+  "pandas": {
+   "n_hourly": 14,
+   "hourly_p25": 15.0,
+   "hourly_median": 20.0,
+   "hourly_p75": 25.0,
+   "n_fixed": 13,
+   "fixed_median": 50.0
+  },
+  "dbt": {
+   "n_hourly": 19,
+   "hourly_p25": 12.5,
+   "hourly_median": 21.0,
+   "hourly_p75": 35.0,
+   "n_fixed": 23,
+   "fixed_median": 200.0
+  },
+  "Airflow": {
+   "n_hourly": 21,
+   "hourly_p25": 25.0,
+   "hourly_median": 35.0,
+   "hourly_p75": 50.0,
+   "n_fixed": 22,
+   "fixed_median": 100.0
+  },
+  "Excel": {
+   "n_hourly": 2300,
+   "hourly_p25": 10.0,
+   "hourly_median": 15.0,
+   "hourly_p75": 31.5,
+   "n_fixed": 2252,
+   "fixed_median": 50.0
+  },
+  "Looker Studio": {
+   "n_hourly": 167,
+   "hourly_p25": 20.0,
+   "hourly_median": 32.5,
+   "hourly_p75": 45.0,
+   "n_fixed": 98,
+   "fixed_median": 100.0
+  },
+  "BigQuery": {
+   "n_hourly": 81,
+   "hourly_p25": 22.5,
+   "hourly_median": 32.5,
+   "hourly_p75": 47.5,
+   "n_fixed": 46,
+   "fixed_median": 150.0
+  },
+  "A/B Testing": {
+   "n_hourly": 44,
+   "hourly_p25": 21.5,
+   "hourly_median": 32.5,
+   "hourly_p75": 50.0,
+   "n_fixed": 14,
+   "fixed_median": 150.0
+  },
+  "Forecasting": {
+   "n_hourly": 90,
+   "hourly_p25": 27.5,
+   "hourly_median": 37.5,
+   "hourly_p75": 57.5,
+   "n_fixed": 58,
+   "fixed_median": 100.0
+  },
+  "Unity": {
+   "n_hourly": 452,
+   "hourly_p25": 19.0,
+   "hourly_median": 25.0,
+   "hourly_p75": 35.0,
+   "n_fixed": 740,
+   "fixed_median": 100.0
+  },
+  "Solidity": {
+   "n_hourly": 133,
+   "hourly_p25": 27.5,
+   "hourly_median": 37.5,
+   "hourly_p75": 45.0,
+   "n_fixed": 87,
+   "fixed_median": 500.0
+  },
+  "Swift": {
+   "n_hourly": 186,
+   "hourly_p25": 19.0,
+   "hourly_median": 26.0,
+   "hourly_p75": 35.0,
+   "n_fixed": 222,
+   "fixed_median": 100.0
+  },
+  "Kotlin": {
+   "n_hourly": 116,
+   "hourly_p25": 15.0,
+   "hourly_median": 25.0,
+   "hourly_p75": 37.5,
+   "n_fixed": 193,
+   "fixed_median": 100.0
+  },
+  "Video Editing": {
+   "n_hourly": 1332,
+   "hourly_p25": 12.5,
+   "hourly_median": 20.0,
+   "hourly_p75": 25.0,
+   "n_fixed": 1242,
+   "fixed_median": 50.0
+  },
+  "SEO": {
+   "n_hourly": 5184,
+   "hourly_p25": 9.0,
+   "hourly_median": 16.5,
+   "hourly_p75": 30.0,
+   "n_fixed": 5881,
+   "fixed_median": 100.0
+  },
+  "AutoCAD": {
+   "n_hourly": 224,
+   "hourly_p25": 17.5,
+   "hourly_median": 22.5,
+   "hourly_p75": 25.0,
+   "n_fixed": 261,
+   "fixed_median": 40.0
+  },
+  "SAP": {
+   "n_hourly": 246,
+   "hourly_p25": 16.5,
+   "hourly_median": 29.5,
+   "hourly_p75": 44.0,
+   "n_fixed": 115,
+   "fixed_median": 300.0
+  }
+ }
+}

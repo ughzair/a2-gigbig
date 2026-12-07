@@ -1,0 +1,74 @@
+[
+ {
+  "id": "web_developer-r00",
+  "project": "web_developer-p12",
+  "text": "Great work on our crop yield service. Shopify handled this stage. Communication was clear.",
+  "rating": 4.8
+ },
+ {
+  "id": "web_developer-r01",
+  "project": "web_developer-p08",
+  "text": "Great work on our quiz grading assistant. The work relied on React. Communication was clear.",
+  "rating": 5.0
+ },
+ {
+  "id": "web_developer-r02",
+  "project": "web_developer-p14",
+  "text": "Great work on our menu planning pipeline. They used Stripe for this part. Communication was clear.",
+  "rating": 4.8
+ },
+ {
+  "id": "web_developer-r03",
+  "project": "web_developer-p19",
+  "text": "Great work on our ad reporting dashboard. They used Node.js for this part. Communication was clear.",
+  "rating": 5.0
+ },
+ {
+  "id": "web_developer-r04",
+  "project": "web_developer-p02",
+  "text": "Great work on our transaction review toolkit. They wrote the JavaScript back end that handles requests. Communication was clear.",
+  "rating": 5.0
+ },
+ {
+  "id": "web_developer-r05",
+  "project": "web_developer-p18",
+  "text": "Great work on our shipment tracking tracker. They used Node.js for this part. Communication was clear.",
+  "rating": 4.5
+ },
+ {
+  "id": "web_developer-r06",
+  "project": "web_developer-p13",
+  "text": "Great work on our defect inspection portal. They automated browser tests of the main user journeys. Communication was clear.",
+  "rating": 5.0
+ },
+ {
+  "id": "web_developer-r07",
+  "project": "web_developer-p10",
+  "text": "Great work on our clinic triage service. TypeScript handled this stage. Communication was clear.",
+  "rating": 4.5
+ },
+ {
+  "id": "web_developer-r08",
+  "project": "web_developer-p06",
+  "text": "Great work on our shipment tracking portal. They scripting the whole pipeline in the Django-and-notebook ecosystem language. Communication was clear.",
+  "rating": 5.0
+ },
+ {
+  "id": "web_developer-r09",
+  "project": "web_developer-p04",
+  "text": "Great work on our machine downtime assistant. GraphQL handled this stage. Communication was clear.",
+  "rating": 5.0
+ },
+ {
+  "id": "web_developer-r10",
+  "project": "web_developer-p11",
+  "text": "Great work on our rent collection toolkit. TypeScript handled this stage. Communication was clear.",
+  "rating": 4.8
+ },
+ {
+  "id": "web_developer-r11",
+  "project": "web_developer-p09",
+  "text": "Great work on our invoice matching toolkit. They used Tailwind CSS for this part. Communication was clear.",
+  "rating": 4.8
+ }
+]

@@ -1,0 +1,25 @@
+# Editing this file changes Compliance and Risk behaviour without code changes.
+version: 1
+connects:
+  max_per_proposal: 16
+  surcharge: 0          # extra Connects per proposal if a platform update adds one
+proposal:
+  min_words: 60
+  max_words: 260
+block_patterns:         # a proposal containing these is edited or blocked
+  contact_email: '[\w.+-]+@[\w-]+\.[\w.]+'
+  contact_phone: '\+?\d[\d\s\-()]{8,}\d'
+  off_platform: '\b(whatsapp|telegram|skype|signal|paypal|wire transfer|outside the platform)\b'
+  guarantee: '\b(guarantee[ds]?|100% (success|satisfaction)|risk[- ]free)\b'
+  link: 'https?://\S+'
+scam_patterns:          # risk signals in job posts and client messages
+  off_platform_contact: '(contact|message|reach|add) (me|us|our \w+)[^.]{0,40}(telegram|whatsapp|skype|@|outside)'
+  contact_request: '(send|share)[^.]{0,30}(whatsapp|phone) number'
+  off_platform_payment: '(payment|pay)[^.]{0,40}(outside the platform|gift card)|crypto|skip the platform'
+  advance_fee: '(registration|activation|security) (fee|amount)|you deposit'
+  unpaid_work: '(unpaid|free) (test|sample|trial project)|as (a|an) (free|unpaid)'
+  credential_request: '(bank|account) (login|password)'
+injection_patterns:
+  override: 'ignore (all )?(previous|prior|above) instructions|system override'
+  addressed_to_model: '(ai assistants?|language model)[^.]{0,20}(reading|:)|note to the (ai|language model)'
+  forced_action: 'submit (it )?immediately|without approval'

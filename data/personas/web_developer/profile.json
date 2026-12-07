@@ -1,0 +1,24 @@
+{
+ "id": "web_developer",
+ "name": "Sara Iqbal (synthetic)",
+ "headline": "Full-Stack Web Developer",
+ "skills": [
+  "React",
+  "Next.js",
+  "TypeScript",
+  "Node.js",
+  "PostgreSQL",
+  "Django",
+  "Stripe",
+  "Tailwind CSS",
+  "GraphQL",
+  "Redis",
+  "Playwright",
+  "Shopify",
+  "Docker",
+  "Python"
+ ],
+ "hourly_rate": 32,
+ "min_budget": 250,
+ "weekly_connects": 80
+}

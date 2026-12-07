@@ -1,0 +1,16 @@
+Sara Iqbal (synthetic)
+Full-Stack Web Developer
+
+Skills: React, Next.js, TypeScript, Node.js, PostgreSQL, Django, Stripe, Tailwind CSS, GraphQL, Redis, Playwright, Shopify, Docker, Python
+
+Projects:
+- Patient No-Show Tracker (healthcare, 2026): reduced manual handling time by 20%
+- Cart Recovery Dashboard (e-commerce, 2025): raised completion rate by 28%
+- Transaction Review Toolkit (fintech, 2024): cut reporting delay by 37%
+- Machine Downtime Portal (manufacturing, 2025): raised completion rate by 44%
+- Machine Downtime Assistant (manufacturing, 2024): cut reporting delay by 13%
+- Rent Collection Dashboard (real estate, 2026): cut reporting delay by 35%
+- Shipment Tracking Portal (logistics, 2026): reduced manual handling time by 22%
+- Returns Assistant (e-commerce, 2025): cut reporting delay by 19%
+- Quiz Grading Assistant (education, 2024): cut reporting delay by 45%
+- Invoice Matching Toolkit (fintech, 2024): raised completion rate by 19%

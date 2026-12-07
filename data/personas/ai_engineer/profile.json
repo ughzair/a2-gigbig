@@ -1,0 +1,24 @@
+{
+ "id": "ai_engineer",
+ "name": "Ayaan Rahman (synthetic)",
+ "headline": "AI/ML Engineer",
+ "skills": [
+  "Python",
+  "PyTorch",
+  "scikit-learn",
+  "LangChain",
+  "LangGraph",
+  "RAG",
+  "Pinecone",
+  "FastAPI",
+  "Computer Vision",
+  "NLP",
+  "MLflow",
+  "Docker",
+  "Celery",
+  "AWS"
+ ],
+ "hourly_rate": 40,
+ "min_budget": 300,
+ "weekly_connects": 80
+}

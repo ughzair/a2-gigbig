@@ -1,0 +1,74 @@
+[
+ {
+  "id": "ai_engineer-r00",
+  "project": "ai_engineer-p04",
+  "text": "Great work on our ad reporting portal. They answered questions from the client's own documents with cited passages. Communication was clear.",
+  "rating": 5.0
+ },
+ {
+  "id": "ai_engineer-r01",
+  "project": "ai_engineer-p16",
+  "text": "Great work on our crop yield pipeline. The work relied on Celery. Communication was clear.",
+  "rating": 4.5
+ },
+ {
+  "id": "ai_engineer-r02",
+  "project": "ai_engineer-p01",
+  "text": "Great work on our returns assistant. MLflow handled this stage. Communication was clear.",
+  "rating": 4.5
+ },
+ {
+  "id": "ai_engineer-r03",
+  "project": "ai_engineer-p10",
+  "text": "Great work on our irrigation log assistant. They tracked every experiment run and promoted models through a registry. Communication was clear.",
+  "rating": 4.5
+ },
+ {
+  "id": "ai_engineer-r04",
+  "project": "ai_engineer-p18",
+  "text": "Great work on our listing enquiry portal. They deployed on Lambda, S3 and managed compute. Communication was clear.",
+  "rating": 4.5
+ },
+ {
+  "id": "ai_engineer-r05",
+  "project": "ai_engineer-p06",
+  "text": "Great work on our machine downtime dashboard. They packaged the service into containers that run the same everywhere. Communication was clear.",
+  "rating": 4.8
+ },
+ {
+  "id": "ai_engineer-r06",
+  "project": "ai_engineer-p12",
+  "text": "Great work on our warehouse stock pipeline. PyTorch handled this stage. Communication was clear.",
+  "rating": 4.5
+ },
+ {
+  "id": "ai_engineer-r07",
+  "project": "ai_engineer-p11",
+  "text": "Great work on our produce grading service. The work relied on LangChain. Communication was clear.",
+  "rating": 4.5
+ },
+ {
+  "id": "ai_engineer-r08",
+  "project": "ai_engineer-p00",
+  "text": "Great work on our lab report portal. They moved slow work into background queue workers with retries. Communication was clear.",
+  "rating": 4.8
+ },
+ {
+  "id": "ai_engineer-r09",
+  "project": "ai_engineer-p17",
+  "text": "Great work on our student support dashboard. They used NLP for this part. Communication was clear.",
+  "rating": 5.0
+ },
+ {
+  "id": "ai_engineer-r10",
+  "project": "ai_engineer-p14",
+  "text": "Great work on our menu planning assistant. They used NLP for this part. Communication was clear.",
+  "rating": 5.0
+ },
+ {
+  "id": "ai_engineer-r11",
+  "project": "ai_engineer-p02",
+  "text": "Great work on our supplier order service. The work relied on LangChain. Communication was clear.",
+  "rating": 5.0
+ }
+]

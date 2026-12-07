@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "web_developer-pp000",
+  "project": "web_developer-p05",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Docker handled this stage. The project cut reporting delay by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp001",
+  "project": "web_developer-p15",
+  "skill": "Next.js",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Next.js for this part. The project cut reporting delay by 33%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp002",
+  "project": "web_developer-p06",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Python handled this stage. The project reduced manual handling time by 22%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp003",
+  "project": "web_developer-p06",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Python for this part. The project reduced manual handling time by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp004",
+  "project": "web_developer-p14",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Stripe for this part. The project cut reporting delay by 46%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp005",
+  "project": "web_developer-p11",
+  "skill": "PostgreSQL",
+  "text": "Your real estate PostgreSQL problem is close to a rent collection toolkit I delivered. The work relied on PostgreSQL. The project reduced manual handling time by 47%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp006",
+  "project": "web_developer-p19",
+  "skill": "Node.js",
+  "text": "Your media Node.js problem is close to a ad reporting dashboard I delivered. The work relied on Node.js. The project cut reporting delay by 20%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp007",
+  "project": "web_developer-p05",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Docker for this part. The project cut reporting delay by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp008",
+  "project": "web_developer-p00",
+  "skill": "Shopify",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We customised a hosted store theme and checkout. The project reduced manual handling time by 20%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp009",
+  "project": "web_developer-p10",
+  "skill": "TypeScript",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. TypeScript handled this stage. The project raised completion rate by 34%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp010",
+  "project": "web_developer-p09",
+  "skill": "PostgreSQL",
+  "text": "Your fintech PostgreSQL problem is close to a invoice matching toolkit I delivered. I used PostgreSQL for this part. The project raised completion rate by 19%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp011",
+  "project": "web_developer-p09",
+  "skill": "PostgreSQL",
+  "text": "Your fintech PostgreSQL problem is close to a invoice matching toolkit I delivered. I used PostgreSQL for this part. The project raised completion rate by 19%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp012",
+  "project": "web_developer-p01",
+  "skill": "Stripe",
+  "text": "Your e-commerce Stripe problem is close to a cart recovery dashboard I delivered. The work relied on Stripe. The project raised completion rate by 28%.",
+  "outcome": "won"
+ },
+ {
+  "id": "web_developer-pp013",
+  "project": "web_developer-p14",
+  "skill": "Stripe",
+  "text": "Your hospitality Stripe problem is close to a menu planning pipeline I delivered. I used Stripe for this part. The project cut reporting delay by 46%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp014",
+  "project": "web_developer-p11",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Docker for this part. The project reduced manual handling time by 47%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp015",
+  "project": "web_developer-p11",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Docker for this part. The project reduced manual handling time by 47%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp016",
+  "project": "web_developer-p06",
+  "skill": "Tailwind CSS",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Tailwind CSS handled this stage. The project reduced manual handling time by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp017",
+  "project": "web_developer-p05",
+  "skill": "React",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. React handled this stage. The project cut reporting delay by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp018",
+  "project": "web_developer-p08",
+  "skill": "Tailwind CSS",
+  "text": "Your education Tailwind CSS problem is close to a quiz grading assistant I delivered. We styled responsive layouts with utility classes. The project cut reporting delay by 45%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp019",
+  "project": "web_developer-p14",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Stripe for this part. The project cut reporting delay by 46%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp020",
+  "project": "web_developer-p15",
+  "skill": "Stripe",
+  "text": "Your hospitality Stripe problem is close to a guest feedback toolkit I delivered. I used Stripe for this part. The project cut reporting delay by 33%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp021",
+  "project": "web_developer-p05",
+  "skill": "React",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used React for this part. The project cut reporting delay by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp022",
+  "project": "web_developer-p11",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Docker. The project reduced manual handling time by 47%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp023",
+  "project": "web_developer-p14",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We added subscription billing, checkout and webhook handling. The project cut reporting delay by 46%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp024",
+  "project": "web_developer-p06",
+  "skill": "Django",
+  "text": "Your logistics Django problem is close to a shipment tracking portal I delivered. Django handled this stage. The project reduced manual handling time by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp025",
+  "project": "web_developer-p14",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Stripe. The project cut reporting delay by 46%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp026",
+  "project": "web_developer-p19",
+  "skill": "Node.js",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Node.js handled this stage. The project cut reporting delay by 20%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp027",
+  "project": "web_developer-p17",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Stripe. The project reduced manual handling time by 25%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp028",
+  "project": "web_developer-p04",
+  "skill": "Playwright",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Playwright handled this stage. The project cut reporting delay by 13%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp029",
+  "project": "web_developer-p12",
+  "skill": "PostgreSQL",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. PostgreSQL handled this stage. The project raised completion rate by 40%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp030",
+  "project": "web_developer-p11",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Docker for this part. The project reduced manual handling time by 47%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp031",
+  "project": "web_developer-p09",
+  "skill": "PostgreSQL",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. PostgreSQL handled this stage. The project raised completion rate by 19%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp032",
+  "project": "web_developer-p03",
+  "skill": "GraphQL",
+  "text": "Your manufacturing GraphQL problem is close to a machine downtime portal I delivered. I used GraphQL for this part. The project raised completion rate by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp033",
+  "project": "web_developer-p06",
+  "skill": "Django",
+  "text": "Your logistics Django problem is close to a shipment tracking portal I delivered. The work relied on Django. The project reduced manual handling time by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp034",
+  "project": "web_developer-p01",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Stripe for this part. The project raised completion rate by 28%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp035",
+  "project": "web_developer-p02",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We scripting the whole pipeline in the Django-and-notebook ecosystem language. The project cut reporting delay by 37%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp036",
+  "project": "web_developer-p05",
+  "skill": "React",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. React handled this stage. The project cut reporting delay by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp037",
+  "project": "web_developer-p13",
+  "skill": "GraphQL",
+  "text": "Your manufacturing GraphQL problem is close to a defect inspection portal I delivered. I used GraphQL for this part. The project raised completion rate by 48%.",
+  "outcome": "won"
+ },
+ {
+  "id": "web_developer-pp038",
+  "project": "web_developer-p05",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Docker. The project cut reporting delay by 35%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp039",
+  "project": "web_developer-p03",
+  "skill": "TypeScript",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. TypeScript handled this stage. The project raised completion rate by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp040",
+  "project": "web_developer-p02",
+  "skill": "Shopify",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Shopify handled this stage. The project cut reporting delay by 37%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp041",
+  "project": "web_developer-p19",
+  "skill": "React",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We built the interface from reusable components with hooks. The project cut reporting delay by 20%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp042",
+  "project": "web_developer-p14",
+  "skill": "Stripe",
+  "text": "Your hospitality Stripe problem is close to a menu planning pipeline I delivered. The work relied on Stripe. The project cut reporting delay by 46%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp043",
+  "project": "web_developer-p14",
+  "skill": "Node.js",
+  "text": "Your hospitality Node.js problem is close to a menu planning pipeline I delivered. We wrote the JavaScript back end that handles requests. The project cut reporting delay by 46%.",
+  "outcome": "won"
+ },
+ {
+  "id": "web_developer-pp044",
+  "project": "web_developer-p14",
+  "skill": "Node.js",
+  "text": "Your hospitality Node.js problem is close to a menu planning pipeline I delivered. I used Node.js for this part. The project cut reporting delay by 46%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp045",
+  "project": "web_developer-p12",
+  "skill": "Django",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Django. The project raised completion rate by 40%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp046",
+  "project": "web_developer-p13",
+  "skill": "GraphQL",
+  "text": "Your manufacturing GraphQL problem is close to a defect inspection portal I delivered. We exposed one typed query endpoint so clients ask only for needed fields. The project raised completion rate by 48%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp047",
+  "project": "web_developer-p17",
+  "skill": "Next.js",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Next.js. The project reduced manual handling time by 25%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp048",
+  "project": "web_developer-p10",
+  "skill": "Tailwind CSS",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We styled responsive layouts with utility classes. The project raised completion rate by 34%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp049",
+  "project": "web_developer-p09",
+  "skill": "PostgreSQL",
+  "text": "Your fintech PostgreSQL problem is close to a invoice matching toolkit I delivered. PostgreSQL handled this stage. The project raised completion rate by 19%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp050",
+  "project": "web_developer-p07",
+  "skill": "React",
+  "text": "Your e-commerce React problem is close to a returns assistant I delivered. I used React for this part. The project cut reporting delay by 19%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp051",
+  "project": "web_developer-p06",
+  "skill": "Tailwind CSS",
+  "text": "Your logistics Tailwind CSS problem is close to a shipment tracking portal I delivered. I used Tailwind CSS for this part. The project reduced manual handling time by 22%.",
+  "outcome": "won"
+ },
+ {
+  "id": "web_developer-pp052",
+  "project": "web_developer-p16",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Stripe handled this stage. The project raised completion rate by 16%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp053",
+  "project": "web_developer-p07",
+  "skill": "Django",
+  "text": "Your e-commerce Django problem is close to a returns assistant I delivered. I used Django for this part. The project cut reporting delay by 19%.",
+  "outcome": "won"
+ },
+ {
+  "id": "web_developer-pp054",
+  "project": "web_developer-p02",
+  "skill": "Python",
+  "text": "Your fintech Python problem is close to a transaction review toolkit I delivered. I used Python for this part. The project cut reporting delay by 37%.",
+  "outcome": "won"
+ },
+ {
+  "id": "web_developer-pp055",
+  "project": "web_developer-p16",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Stripe for this part. The project raised completion rate by 16%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp056",
+  "project": "web_developer-p10",
+  "skill": "TypeScript",
+  "text": "Your healthcare TypeScript problem is close to a clinic triage service I delivered. We typed the whole front end to catch contract errors at build time. The project raised completion rate by 34%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp057",
+  "project": "web_developer-p17",
+  "skill": "Node.js",
+  "text": "Your real estate Node.js problem is close to a listing enquiry service I delivered. The work relied on Node.js. The project reduced manual handling time by 25%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp058",
+  "project": "web_developer-p13",
+  "skill": "GraphQL",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. GraphQL handled this stage. The project raised completion rate by 48%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp059",
+  "project": "web_developer-p10",
+  "skill": "Tailwind CSS",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We styled responsive layouts with utility classes. The project raised completion rate by 34%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp060",
+  "project": "web_developer-p03",
+  "skill": "GraphQL",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used GraphQL for this part. The project raised completion rate by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp061",
+  "project": "web_developer-p06",
+  "skill": "Django",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Django. The project reduced manual handling time by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp062",
+  "project": "web_developer-p09",
+  "skill": "Tailwind CSS",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Tailwind CSS handled this stage. The project raised completion rate by 19%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp063",
+  "project": "web_developer-p14",
+  "skill": "Stripe",
+  "text": "Your hospitality Stripe problem is close to a menu planning pipeline I delivered. The work relied on Stripe. The project cut reporting delay by 46%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp064",
+  "project": "web_developer-p10",
+  "skill": "TypeScript",
+  "text": "Your healthcare TypeScript problem is close to a clinic triage service I delivered. I used TypeScript for this part. The project raised completion rate by 34%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp065",
+  "project": "web_developer-p11",
+  "skill": "TypeScript",
+  "text": "Your real estate TypeScript problem is close to a rent collection toolkit I delivered. TypeScript handled this stage. The project reduced manual handling time by 47%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp066",
+  "project": "web_developer-p13",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Stripe handled this stage. The project raised completion rate by 48%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp067",
+  "project": "web_developer-p07",
+  "skill": "Redis",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Redis handled this stage. The project cut reporting delay by 19%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp068",
+  "project": "web_developer-p17",
+  "skill": "Next.js",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Next.js for this part. The project reduced manual handling time by 25%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp069",
+  "project": "web_developer-p17",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We added subscription billing, checkout and webhook handling. The project reduced manual handling time by 25%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp070",
+  "project": "web_developer-p04",
+  "skill": "Playwright",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Playwright. The project cut reporting delay by 13%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp071",
+  "project": "web_developer-p18",
+  "skill": "TypeScript",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We typed the whole front end to catch contract errors at build time. The project reduced manual handling time by 17%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp072",
+  "project": "web_developer-p13",
+  "skill": "Stripe",
+  "text": "Your manufacturing Stripe problem is close to a defect inspection portal I delivered. Stripe handled this stage. The project raised completion rate by 48%.",
+  "outcome": "won"
+ },
+ {
+  "id": "web_developer-pp073",
+  "project": "web_developer-p04",
+  "skill": "Playwright",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We automated browser tests of the main user journeys. The project cut reporting delay by 13%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp074",
+  "project": "web_developer-p15",
+  "skill": "Django",
+  "text": "Your hospitality Django problem is close to a guest feedback toolkit I delivered. The work relied on Django. The project cut reporting delay by 33%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp075",
+  "project": "web_developer-p06",
+  "skill": "Tailwind CSS",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Tailwind CSS. The project reduced manual handling time by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp076",
+  "project": "web_developer-p14",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Stripe. The project cut reporting delay by 46%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp077",
+  "project": "web_developer-p14",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We added subscription billing, checkout and webhook handling. The project cut reporting delay by 46%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp078",
+  "project": "web_developer-p10",
+  "skill": "TypeScript",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used TypeScript for this part. The project raised completion rate by 34%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp079",
+  "project": "web_developer-p19",
+  "skill": "Node.js",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We wrote the JavaScript back end that handles requests. The project cut reporting delay by 20%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp080",
+  "project": "web_developer-p09",
+  "skill": "Docker",
+  "text": "Your fintech Docker problem is close to a invoice matching toolkit I delivered. I used Docker for this part. The project raised completion rate by 19%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp081",
+  "project": "web_developer-p09",
+  "skill": "PostgreSQL",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on PostgreSQL. The project raised completion rate by 19%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp082",
+  "project": "web_developer-p18",
+  "skill": "Node.js",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We wrote the JavaScript back end that handles requests. The project reduced manual handling time by 17%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp083",
+  "project": "web_developer-p11",
+  "skill": "PostgreSQL",
+  "text": "Your real estate PostgreSQL problem is close to a rent collection toolkit I delivered. PostgreSQL handled this stage. The project reduced manual handling time by 47%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp084",
+  "project": "web_developer-p18",
+  "skill": "Shopify",
+  "text": "Your logistics Shopify problem is close to a shipment tracking tracker I delivered. Shopify handled this stage. The project reduced manual handling time by 17%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp085",
+  "project": "web_developer-p09",
+  "skill": "Tailwind CSS",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Tailwind CSS handled this stage. The project raised completion rate by 19%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp086",
+  "project": "web_developer-p03",
+  "skill": "GraphQL",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on GraphQL. The project raised completion rate by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp087",
+  "project": "web_developer-p08",
+  "skill": "Tailwind CSS",
+  "text": "Your education Tailwind CSS problem is close to a quiz grading assistant I delivered. I used Tailwind CSS for this part. The project cut reporting delay by 45%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp088",
+  "project": "web_developer-p00",
+  "skill": "Shopify",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Shopify. The project reduced manual handling time by 20%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp089",
+  "project": "web_developer-p03",
+  "skill": "Docker",
+  "text": "Your manufacturing Docker problem is close to a machine downtime portal I delivered. The work relied on Docker. The project raised completion rate by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp090",
+  "project": "web_developer-p09",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Docker handled this stage. The project raised completion rate by 19%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp091",
+  "project": "web_developer-p02",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Python. The project cut reporting delay by 37%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp092",
+  "project": "web_developer-p13",
+  "skill": "GraphQL",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used GraphQL for this part. The project raised completion rate by 48%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp093",
+  "project": "web_developer-p17",
+  "skill": "Next.js",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Next.js handled this stage. The project reduced manual handling time by 25%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp094",
+  "project": "web_developer-p19",
+  "skill": "React",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on React. The project cut reporting delay by 20%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp095",
+  "project": "web_developer-p05",
+  "skill": "Docker",
+  "text": "Your real estate Docker problem is close to a rent collection dashboard I delivered. Docker handled this stage. The project cut reporting delay by 35%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp096",
+  "project": "web_developer-p11",
+  "skill": "TypeScript",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on TypeScript. The project reduced manual handling time by 47%.",
+  "outcome": "won"
+ },
+ {
+  "id": "web_developer-pp097",
+  "project": "web_developer-p18",
+  "skill": "TypeScript",
+  "text": "Your logistics TypeScript problem is close to a shipment tracking tracker I delivered. The work relied on TypeScript. The project reduced manual handling time by 17%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp098",
+  "project": "web_developer-p13",
+  "skill": "Playwright",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Playwright. The project raised completion rate by 48%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp099",
+  "project": "web_developer-p15",
+  "skill": "Django",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Django for this part. The project cut reporting delay by 33%.",
+  "outcome": "won"
+ },
+ {
+  "id": "web_developer-pp100",
+  "project": "web_developer-p07",
+  "skill": "Redis",
+  "text": "Your e-commerce Redis problem is close to a returns assistant I delivered. Redis handled this stage. The project cut reporting delay by 19%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp101",
+  "project": "web_developer-p11",
+  "skill": "Docker",
+  "text": "Your real estate Docker problem is close to a rent collection toolkit I delivered. Docker handled this stage. The project reduced manual handling time by 47%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp102",
+  "project": "web_developer-p17",
+  "skill": "Python",
+  "text": "Your real estate Python problem is close to a listing enquiry service I delivered. The work relied on Python. The project reduced manual handling time by 25%.",
+  "outcome": "won"
+ },
+ {
+  "id": "web_developer-pp103",
+  "project": "web_developer-p13",
+  "skill": "Playwright",
+  "text": "Your manufacturing Playwright problem is close to a defect inspection portal I delivered. I used Playwright for this part. The project raised completion rate by 48%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp104",
+  "project": "web_developer-p01",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Stripe handled this stage. The project raised completion rate by 28%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp105",
+  "project": "web_developer-p01",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We added subscription billing, checkout and webhook handling. The project raised completion rate by 28%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp106",
+  "project": "web_developer-p01",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Python handled this stage. The project raised completion rate by 28%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp107",
+  "project": "web_developer-p05",
+  "skill": "Docker",
+  "text": "Your real estate Docker problem is close to a rent collection dashboard I delivered. The work relied on Docker. The project cut reporting delay by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp108",
+  "project": "web_developer-p14",
+  "skill": "Stripe",
+  "text": "Your hospitality Stripe problem is close to a menu planning pipeline I delivered. The work relied on Stripe. The project cut reporting delay by 46%.",
+  "outcome": "won"
+ },
+ {
+  "id": "web_developer-pp109",
+  "project": "web_developer-p02",
+  "skill": "Node.js",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Node.js for this part. The project cut reporting delay by 37%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp110",
+  "project": "web_developer-p01",
+  "skill": "Python",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We scripting the whole pipeline in the Django-and-notebook ecosystem language. The project raised completion rate by 28%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp111",
+  "project": "web_developer-p09",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Docker handled this stage. The project raised completion rate by 19%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp112",
+  "project": "web_developer-p07",
+  "skill": "Redis",
+  "text": "Your e-commerce Redis problem is close to a returns assistant I delivered. I used Redis for this part. The project cut reporting delay by 19%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp113",
+  "project": "web_developer-p14",
+  "skill": "Node.js",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Node.js handled this stage. The project cut reporting delay by 46%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp114",
+  "project": "web_developer-p16",
+  "skill": "TypeScript",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used TypeScript for this part. The project raised completion rate by 16%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp115",
+  "project": "web_developer-p01",
+  "skill": "Stripe",
+  "text": "Your e-commerce Stripe problem is close to a cart recovery dashboard I delivered. I used Stripe for this part. The project raised completion rate by 28%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp116",
+  "project": "web_developer-p06",
+  "skill": "Django",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Django. The project reduced manual handling time by 22%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp117",
+  "project": "web_developer-p16",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Stripe for this part. The project raised completion rate by 16%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp118",
+  "project": "web_developer-p14",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We added subscription billing, checkout and webhook handling. The project cut reporting delay by 46%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp119",
+  "project": "web_developer-p12",
+  "skill": "PostgreSQL",
+  "text": "Your agriculture PostgreSQL problem is close to a crop yield service I delivered. The work relied on PostgreSQL. The project raised completion rate by 40%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp120",
+  "project": "web_developer-p04",
+  "skill": "GraphQL",
+  "text": "Your manufacturing GraphQL problem is close to a machine downtime assistant I delivered. We exposed one typed query endpoint so clients ask only for needed fields. The project cut reporting delay by 13%.",
+  "outcome": "won"
+ },
+ {
+  "id": "web_developer-pp121",
+  "project": "web_developer-p17",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We added subscription billing, checkout and webhook handling. The project reduced manual handling time by 25%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp122",
+  "project": "web_developer-p00",
+  "skill": "Shopify",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Shopify for this part. The project reduced manual handling time by 20%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp123",
+  "project": "web_developer-p08",
+  "skill": "Tailwind CSS",
+  "text": "Your education Tailwind CSS problem is close to a quiz grading assistant I delivered. We styled responsive layouts with utility classes. The project cut reporting delay by 45%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp124",
+  "project": "web_developer-p10",
+  "skill": "Tailwind CSS",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We styled responsive layouts with utility classes. The project raised completion rate by 34%.",
+  "outcome": "won"
+ },
+ {
+  "id": "web_developer-pp125",
+  "project": "web_developer-p18",
+  "skill": "Django",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Django. The project reduced manual handling time by 17%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp126",
+  "project": "web_developer-p19",
+  "skill": "Node.js",
+  "text": "Your media Node.js problem is close to a ad reporting dashboard I delivered. Node.js handled this stage. The project cut reporting delay by 20%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp127",
+  "project": "web_developer-p16",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Stripe handled this stage. The project raised completion rate by 16%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp128",
+  "project": "web_developer-p09",
+  "skill": "PostgreSQL",
+  "text": "Your fintech PostgreSQL problem is close to a invoice matching toolkit I delivered. PostgreSQL handled this stage. The project raised completion rate by 19%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp129",
+  "project": "web_developer-p18",
+  "skill": "TypeScript",
+  "text": "Your logistics TypeScript problem is close to a shipment tracking tracker I delivered. We typed the whole front end to catch contract errors at build time. The project reduced manual handling time by 17%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp130",
+  "project": "web_developer-p18",
+  "skill": "Node.js",
+  "text": "Your logistics Node.js problem is close to a shipment tracking tracker I delivered. I used Node.js for this part. The project reduced manual handling time by 17%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp131",
+  "project": "web_developer-p16",
+  "skill": "TypeScript",
+  "text": "Your logistics TypeScript problem is close to a shipment tracking pipeline I delivered. The work relied on TypeScript. The project raised completion rate by 16%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp132",
+  "project": "web_developer-p18",
+  "skill": "Node.js",
+  "text": "Your logistics Node.js problem is close to a shipment tracking tracker I delivered. The work relied on Node.js. The project reduced manual handling time by 17%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp133",
+  "project": "web_developer-p17",
+  "skill": "Stripe",
+  "text": "Your real estate Stripe problem is close to a listing enquiry service I delivered. The work relied on Stripe. The project reduced manual handling time by 25%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp134",
+  "project": "web_developer-p03",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Docker for this part. The project raised completion rate by 44%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp135",
+  "project": "web_developer-p05",
+  "skill": "Docker",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We packaged the service into containers that run the same everywhere. The project cut reporting delay by 35%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp136",
+  "project": "web_developer-p01",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Stripe for this part. The project raised completion rate by 28%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp137",
+  "project": "web_developer-p00",
+  "skill": "Shopify",
+  "text": "Your healthcare Shopify problem is close to a patient no-show tracker I delivered. Shopify handled this stage. The project reduced manual handling time by 20%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp138",
+  "project": "web_developer-p15",
+  "skill": "Tailwind CSS",
+  "text": "Your hospitality Tailwind CSS problem is close to a guest feedback toolkit I delivered. The work relied on Tailwind CSS. The project cut reporting delay by 33%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp139",
+  "project": "web_developer-p02",
+  "skill": "Shopify",
+  "text": "Your fintech Shopify problem is close to a transaction review toolkit I delivered. The work relied on Shopify. The project cut reporting delay by 37%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp140",
+  "project": "web_developer-p17",
+  "skill": "Next.js",
+  "text": "Your real estate Next.js problem is close to a listing enquiry service I delivered. I used Next.js for this part. The project reduced manual handling time by 25%.",
+  "outcome": "won"
+ },
+ {
+  "id": "web_developer-pp141",
+  "project": "web_developer-p04",
+  "skill": "Playwright",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. The work relied on Playwright. The project cut reporting delay by 13%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp142",
+  "project": "web_developer-p06",
+  "skill": "Django",
+  "text": "Your logistics Django problem is close to a shipment tracking portal I delivered. I used Django for this part. The project reduced manual handling time by 22%.",
+  "outcome": "won"
+ },
+ {
+  "id": "web_developer-pp143",
+  "project": "web_developer-p11",
+  "skill": "Stripe",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Stripe handled this stage. The project reduced manual handling time by 47%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp144",
+  "project": "web_developer-p15",
+  "skill": "Django",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. I used Django for this part. The project cut reporting delay by 33%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp145",
+  "project": "web_developer-p03",
+  "skill": "Docker",
+  "text": "Your manufacturing Docker problem is close to a machine downtime portal I delivered. I used Docker for this part. The project raised completion rate by 44%.",
+  "outcome": "won"
+ },
+ {
+  "id": "web_developer-pp146",
+  "project": "web_developer-p00",
+  "skill": "Shopify",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. Shopify handled this stage. The project reduced manual handling time by 20%.",
+  "outcome": "replied"
+ },
+ {
+  "id": "web_developer-pp147",
+  "project": "web_developer-p13",
+  "skill": "Playwright",
+  "text": "Dear client, I am very interested in your job and I am a hard worker. We automated browser tests of the main user journeys. The project raised completion rate by 48%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp148",
+  "project": "web_developer-p14",
+  "skill": "Stripe",
+  "text": "Your hospitality Stripe problem is close to a menu planning pipeline I delivered. We added subscription billing, checkout and webhook handling. The project cut reporting delay by 46%.",
+  "outcome": "ignored"
+ },
+ {
+  "id": "web_developer-pp149",
+  "project": "web_developer-p05",
+  "skill": "React",
+  "text": "Your real estate React problem is close to a rent collection dashboard I delivered. React handled this stage. The project cut reporting delay by 35%.",
+  "outcome": "ignored"
+ }
+]

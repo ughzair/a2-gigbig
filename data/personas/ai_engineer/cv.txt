@@ -1,0 +1,16 @@
+Ayaan Rahman (synthetic)
+AI/ML Engineer
+
+Skills: Python, PyTorch, scikit-learn, LangChain, LangGraph, RAG, Pinecone, FastAPI, Computer Vision, NLP, MLflow, Docker, Celery, AWS
+
+Projects:
+- Lab Report Portal (healthcare, 2024): raised completion rate by 15%
+- Returns Assistant (e-commerce, 2024): reduced manual handling time by 46%
+- Supplier Order Service (manufacturing, 2025): raised completion rate by 38%
+- Produce Grading Assistant (agriculture, 2025): reduced manual handling time by 12%
+- Ad Reporting Portal (media, 2025): reduced manual handling time by 20%
+- Patient No-Show Service (healthcare, 2026): cut reporting delay by 31%
+- Machine Downtime Dashboard (manufacturing, 2025): reduced manual handling time by 35%
+- Rent Collection Pipeline (real estate, 2024): raised completion rate by 26%
+- Student Support Toolkit (education, 2025): reduced manual handling time by 26%
+- Irrigation Log Portal (agriculture, 2024): reduced manual handling time by 44%
