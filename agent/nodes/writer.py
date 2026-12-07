@@ -35,8 +35,8 @@ def template(job: dict, skills: list[str], evidence: list[dict]) -> dict:
                         + f" [{item['id']}].")
     close = ("I would start by confirming the data you have and the first deliverable you want "
              "to see. I can write a short plan before any work begins.")
-    answers = [f"My closest example is {evidence[0]['title']} [{evidence[0]['id']}]."
-               if evidence else "I do not have a matching portfolio example for this."
+    answers = [f"My closest example is {own[0]['title']} [{own[0]['id']}]."
+               if own else "I do not have a matching portfolio example for this."
                for _ in job.get("screening_questions", [])]
     letter = "\n\n".join(p for p in [opening, " ".join(body), close] if p)
     return {"cover_letter": letter, "screening_answers": answers}

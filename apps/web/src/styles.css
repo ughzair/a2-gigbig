@@ -1,0 +1,41 @@
+:root { --bg: #f6f7f5; --card: #fff; --ink: #17211d; --muted: #5d6b64; --line: #dbe1dd; --accent: #14684a; --bad: #a32b2b; --warn: #8a5a00; }
+@media (prefers-color-scheme: dark) { :root { --bg: #101513; --card: #18201c; --ink: #e8eeea; --muted: #9fb0a7; --line: #2c3832; --accent: #4cc394; --bad: #ff8a8a; --warn: #e8b45a; } }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; background: var(--bg); color: var(--ink); }
+header { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; padding: .75rem 1rem; border-bottom: 1px solid var(--line); background: var(--card); }
+nav { display: flex; flex-wrap: wrap; gap: .25rem; margin-right: auto; }
+nav a { padding: .35rem .6rem; border-radius: 6px; text-decoration: none; color: var(--ink); }
+nav a.active { background: var(--accent); color: var(--card); }
+.brand { font-size: 1.2rem; color: var(--accent); }
+main { max-width: 68rem; margin: 0 auto; padding: 1rem; }
+main.narrow { max-width: 26rem; }
+footer { text-align: center; padding: 1rem; font-size: .85rem; }
+a { color: var(--accent); }
+h1 { font-size: 1.5rem; } h2 { font-size: 1.1rem; margin: .25rem 0 .5rem; text-transform: none; } h3 { font-size: 1rem; }
+.card { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1rem; margin: .75rem 0; }
+.list { list-style: none; padding: 0; } .list > li { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; }
+.toolbar, .actions { display: flex; flex-wrap: wrap; gap: .75rem; align-items: end; } .toolbar h1 { margin-right: auto; }
+.actions { margin-top: .75rem; } .grow { flex: 1; }
+label { display: flex; flex-direction: column; gap: .25rem; margin-bottom: .5rem; font-size: .9rem; }
+input, select, textarea { font: inherit; padding: .5rem; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--ink); width: 100%; }
+button, .button { font: inherit; padding: .5rem .9rem; border: 1px solid var(--accent); border-radius: 6px; background: var(--accent); color: var(--card); cursor: pointer; text-decoration: none; }
+button.secondary { background: transparent; color: var(--accent); }
+button.danger { background: transparent; border-color: var(--bad); color: var(--bad); }
+button.link { background: none; border: 0; color: var(--accent); text-decoration: underline; padding: 0; }
+button:disabled { opacity: .5; cursor: default; }
+:focus-visible { outline: 3px solid var(--warn); outline-offset: 2px; }
+.badge { display: inline-block; border: 1px solid var(--line); border-radius: 99px; padding: 0 .6rem; margin: 0 .35rem .25rem 0; font-size: .8rem; }
+.badge.good { color: var(--accent); border-color: currentColor; } .badge.warn { color: var(--warn); border-color: currentColor; } .badge.bad { color: var(--bad); border-color: currentColor; }
+.muted { color: var(--muted); } .error { color: var(--bad); }
+.banner { background: var(--bad); color: #fff; padding: .6rem 1rem; text-align: center; }
+.letter { white-space: pre-wrap; margin: .5rem 0 .25rem; }
+.cite { position: relative; color: var(--accent); cursor: help; font-size: .85em; }
+.tip { display: none; position: absolute; left: 0; top: 1.6em; z-index: 5; width: min(20rem, 75vw); background: var(--card); color: var(--ink); border: 1px solid var(--accent); border-radius: 8px; padding: .6rem; font-size: .85rem; }
+.cite:hover .tip, .cite:focus .tip { display: block; }
+.para { margin-bottom: .75rem; } pre { overflow: auto; font-size: .8rem; }
+.scroll { overflow-x: auto; } table { border-collapse: collapse; width: 100%; } th, td { text-align: left; border-bottom: 1px solid var(--line); padding: .4rem; vertical-align: top; }
+.board { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(11rem, 1fr); gap: .75rem; overflow-x: auto; }
+.board h2 { text-transform: capitalize; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .75rem; } .stats strong { display: block; font-size: 1.6rem; }
+.bubble { border-left: 3px solid var(--line); padding-left: .6rem; } .bubble.client { border-color: var(--accent); }
+.timeline li { margin-bottom: .35rem; overflow-wrap: anywhere; }
