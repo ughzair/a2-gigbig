@@ -12,6 +12,7 @@ KEEP = ("id", "persona", "type", "project", "title", "text", "date", "industry",
 
 
 def load_persona(persona: str) -> list[dict]:
+    persona = persona.partition("@")[0]  # "persona@user" shares the base corpus
     path = ROOT / "data" / "personas" / persona / "items.jsonl"
     if not path.exists():
         return []

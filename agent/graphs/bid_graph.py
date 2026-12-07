@@ -63,7 +63,8 @@ async def risk_assessor(state: BidState):
 
 async def fit_matcher(state: BidState):
     calls: list = []
-    report, evidence = await matcher.match(state["job"], state["persona"],
+    report, evidence = await matcher.match(state["job"],
+                                           f"{state['persona']}@{state['user_id']}",
                                            ToolGateway("fit_matcher", calls))
     return {"fit_report": report.model_dump(), "evidence": evidence,
             **_log("fit_matcher", f"fit {report.score}", calls)}
@@ -83,11 +84,19 @@ async def price(state: BidState):
     market = await tools.call("marketplace", "get_market_stats",
                               {"skills": state["job_spec"]["required_skills"]})
     quote = pricing.quote(state["job"], state["profile"], market, state["fit_report"]["score"])
+    balance = await tools.call("marketplace", "get_connects_balance",
+                               {"account_id": account(state)})
+    budget = state["profile"].get("weekly_connects", balance["connects"])
+    over = quote.connects > balance["connects"] or balance["spent"] + quote.connects > budget
+    if over:
+        quote.worth_connects = False
     update = {"price_quote": quote.model_dump(),
               **_log("pricing", f"${quote.amount:.0f}, {quote.connects} Connects", calls)}
     if not quote.worth_connects:
         update |= {"status": "watch", "decision": {
-            "action": "watch", "reasons": ["Connects cost is not worth the expected value."]}}
+            "action": "watch", "reasons": [
+                "This bid would exceed your Connects budget." if over else
+                "Connects cost is not worth the expected value."]}}
     return update
 
 

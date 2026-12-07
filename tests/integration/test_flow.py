@@ -97,3 +97,35 @@ def test_client_reply_needs_approval(world):
         r = client.post(f"/api/messages/{t['proposal_id']}/decision", headers=auth,
                         json={"action": "approve"})
         assert r.json()["status"] == "sent"
+
+
+def test_uploads_are_private_and_connects_budget_is_enforced(world):
+    from mcp_servers.portfolio import tools
+
+    with TestClient(app) as client:
+        a, b = sign_up(client), sign_up(client, "b@test.io")
+        r = client.post("/api/portfolio", headers=a,
+                        files={"file": ("secret-project.md", b"I used Unity for a game.")})
+        assert r.status_code == 200
+        me_a, me_b = (client.get("/api/me", headers=h).json() for h in (a, b))
+        assert "Unity" in tools.skills(f"ai_engineer@{me_a['id']}")
+        assert "Unity" not in tools.skills(f"ai_engineer@{me_b['id']}")
+        settings = me_b["settings"]
+        settings["profile"]["weekly_connects"] = 0
+        client.put("/api/settings", headers=b, json=settings)
+        assert waiting_jobs(client, b) == []
+
+
+def test_deleted_evidence_removes_its_claim(world, monkeypatch):
+    from mcp_servers.portfolio import tools
+
+    def gone(persona, item_id):
+        raise ValueError("unknown portfolio item")
+
+    with TestClient(app) as client:
+        auth = sign_up(client)
+        job = waiting_jobs(client, auth)[0]["job_id"]
+        url = f"/api/jobs/{job}/paragraphs/1"
+        assert "[" in client.post(url, headers=auth).json()["text"]
+        monkeypatch.setattr(tools, "item", gone)
+        assert "[" not in client.post(url, headers=auth).json()["text"]

@@ -1,0 +1,14 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "n": 15,
+ "claims_per_proposal": 3.53,
+ "unsupported_before": 2.07,
+ "unsupported_after": 0.0,
+ "judge_score": 2.53,
+ "judged": 15,
+ "reply_rate": 0.267,
+ "p50_s": 2.21,
+ "p95_s": 2.54,
+ "tokens_per_proposal": 1067,
+ "usd": 0.0
+}

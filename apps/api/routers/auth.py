@@ -52,17 +52,14 @@ async def settings(body: Settings, user=Depends(security.current_user)):
 
 @router.post("/portfolio", response_model=Status)
 async def upload(file: UploadFile, user=Depends(security.current_user)):
-    """Store an upload; the Portfolio server indexes it incrementally on its next call.
-
-    Uploads are shared by users of the same persona profile in this version.
-    """
+    """Store an upload for this user only; it is indexed on the next portfolio call."""
     name = Path(file.filename or "upload.md").name
     if Path(name).suffix.lower() not in (".md", ".pdf", ".py", ".ts", ".txt", ".sql"):
         raise HTTPException(415, "upload Markdown, PDF, text or code")
     data = await file.read()
     if len(data) > 2_000_000:
         raise HTTPException(413, "file is larger than 2 MB")
-    folder = Path(os.getenv("UPLOAD_DIR", "logs/uploads")) / user["persona"]
+    folder = Path(os.getenv("UPLOAD_DIR", "logs/uploads")) / service.portfolio_key(user)
     folder.mkdir(parents=True, exist_ok=True)
     (folder / name).write_bytes(data)
     return Status(status=f"indexed {name}")

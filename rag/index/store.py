@@ -23,7 +23,7 @@ class Index:
         self.persona = persona
         url = os.getenv("QDRANT_URL")
         self.client = QdrantClient(url=url) if url else QdrantClient(":memory:")
-        self.collection = f"pf_{persona}_{uuid.uuid4().hex[:6]}"
+        self.collection = f"pf_{persona.replace('@', '_')}_{uuid.uuid4().hex[:6]}"
         self.items: dict[str, dict] = {}
         self.chunks: list[tuple[str, str]] = []  # (item id, chunk text)
         self.item_skills: dict[str, list[str]] = {}

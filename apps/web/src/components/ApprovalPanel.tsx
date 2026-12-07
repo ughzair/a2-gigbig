@@ -39,7 +39,7 @@ export default function ApprovalPanel({ jobId, data, onDone }: {
       }));
       const parts = letter.split("\n\n");
       parts[index] = out.text;
-      setLetter(parts.join("\n\n"));
+      setLetter(parts.filter(Boolean).join("\n\n"));
       setEditing(true);
     } catch (e) {
       setNote((e as Error).message);

@@ -13,7 +13,7 @@ from agent.graphs.bid_graph import build_bid_graph
 from agent.graphs.conversation_graph import build_conversation_graph
 from agent.guardrails import mask
 from agent.marketplace_port import MarketplaceUnavailable
-from agent.mcp_client import ToolGateway
+from agent.mcp_client import ToolError, ToolGateway
 from agent.memory import store as memory
 from agent.nodes.scout import fingerprint, scout
 from agent.persistence import persistence
@@ -30,6 +30,10 @@ def user_settings(user: dict) -> dict:
 
 def account(user: dict) -> str:
     return f"{user['persona']}:{user['id']}"
+
+
+def portfolio_key(user: dict) -> str:
+    return f"{user['persona']}@{user['id']}"
 
 
 def thread_id(user_id: str, job_id: str) -> str:
@@ -91,9 +95,11 @@ async def run_job(user: dict, job: dict) -> str:
         data = _summary(job, state, {"trace_id": trace_id,
                                      "seconds": round(time.perf_counter() - started, 2),
                                      "llm_calls": llm.USAGE[used:]})
-        auto = user_settings(user).get("autonomy") == "auto_skip"
-        if status == "skipped" and auto:
-            data["auto_skipped"] = True
+        # Only with auto_skip may a low-fit job leave the inbox by itself. Scams always do.
+        risky = state.get("risk_report", {}).get("score", 0) >= config()["thresholds"][
+            "maximum_risk_score"]
+        if status == "skipped" and not risky and user_settings(user).get("autonomy") == "ask":
+            status = "watch"
         db.save_job(uid, jid, status, data)
         return status
 
@@ -135,9 +141,17 @@ async def regenerate_paragraph(user: dict, job_id: str, index: int) -> str:
     row = db.one(db.jobs, user_id=user["id"], job_id=job_id)
     data = json.loads(row["data"])
     paragraphs = data["draft"]["cover_letter"].split("\n\n")
-    new = writer.rewrite_paragraph(data["job"], paragraphs[index], data["evidence"])
-    checked, _ = verifier.verify_draft(job_id, {"cover_letter": new}, data["evidence"])
-    return checked.cover_letter or paragraphs[index]
+    # Read the evidence again: an item deleted since drafting can no longer support a claim.
+    tools, evidence = ToolGateway("api"), []
+    for item in data["evidence"]:
+        try:
+            evidence.append(await tools.call("portfolio", "get_case_study", {
+                "persona": portfolio_key(user), "id": item["id"]}))
+        except ToolError:
+            continue
+    new = writer.rewrite_paragraph(data["job"], paragraphs[index], evidence)
+    checked, _ = verifier.verify_draft(job_id, {"cover_letter": new}, evidence)
+    return checked.cover_letter
 
 
 async def scan(user: dict, limit: int = 8) -> list[str]:

@@ -209,7 +209,7 @@
      "auth"
     ],
     "summary": "Upload",
-    "description": "Store an upload; the Portfolio server indexes it incrementally on its next call.\n\nUploads are shared by users of the same persona profile in this version.",
+    "description": "Store an upload for this user only; it is indexed on the next portfolio call.",
     "operationId": "upload_api_portfolio_post",
     "parameters": [
      {

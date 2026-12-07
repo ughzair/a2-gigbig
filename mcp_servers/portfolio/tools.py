@@ -16,6 +16,13 @@ def default_persona() -> str:
 _loaded_dirs: set[str] = set()
 
 
+def resolve(persona: str) -> str:
+    """'persona@user' gets a private index only if that user uploaded something."""
+    base, _, user = persona.partition("@")
+    private = Path(os.getenv("UPLOAD_DIR", "logs/uploads")) / persona
+    return persona if user and private.is_dir() else base
+
+
 def ensure(persona: str) -> None:
     """Load the user's own folder (PORTFOLIO_DIR) and uploads into the index once."""
     for root in filter(None, [os.getenv("PORTFOLIO_DIR"),
@@ -38,6 +45,7 @@ def _public(item: dict, skills: list[str]) -> dict:
 def search(persona: str, requirement: str, k: int, types: list[str], industry: str) -> list[dict]:
     from agent.settings import config
 
+    persona = resolve(persona)
     ensure(persona)
     index = get_index(persona)
     query = Query(requirement, [requirement], industry=industry)
@@ -48,6 +56,7 @@ def search(persona: str, requirement: str, k: int, types: list[str], industry: s
 
 
 def item(persona: str, item_id: str) -> dict:
+    persona = resolve(persona)
     ensure(persona)
     index = get_index(persona)
     if item_id not in index.items:
@@ -56,6 +65,7 @@ def item(persona: str, item_id: str) -> dict:
 
 
 def skills(persona: str) -> list[str]:
+    persona = resolve(persona)
     ensure(persona)
     index = get_index(persona)
     return sorted({s for i, found in index.item_skills.items()
