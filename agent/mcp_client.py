@@ -82,7 +82,8 @@ class ToolGateway:
             async with create_connected_server_and_client_session(
                     module.mcp._mcp_server,
                     read_timeout_seconds=timedelta(seconds=self.timeout)) as session:
-                return _parse(await session.call_tool(tool, arguments))
+                result = await session.call_tool(tool, arguments)
+            return _parse(result)  # outside the session, so ToolError is not wrapped
         from mcp import ClientSession
         from mcp.client.streamable_http import streamablehttp_client
 
@@ -91,7 +92,8 @@ class ToolGateway:
         async with streamablehttp_client(os.getenv(env, default), headers=headers) as (r, w, _):
             async with ClientSession(r, w) as session:
                 await session.initialize()
-                return _parse(await session.call_tool(tool, arguments))
+                result = await session.call_tool(tool, arguments)
+        return _parse(result)
 
 
 def _parse(result) -> dict:

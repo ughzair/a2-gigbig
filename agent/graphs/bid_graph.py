@@ -10,9 +10,19 @@ from langgraph.types import Command, RetryPolicy, Send, interrupt
 from agent.handoffs import ProposalDraft
 from agent.marketplace_port import MarketplaceUnavailable
 from agent.mcp_client import ToolGateway
-from agent.memory import promotion_rules, store as memory
-from agent.nodes import (analyst, compliance, critic, decision, matcher, pricing, risk,
-                         verifier, writer)
+from agent.memory import promotion_rules
+from agent.memory import store as memory
+from agent.nodes import (
+    analyst,
+    compliance,
+    critic,
+    decision,
+    matcher,
+    pricing,
+    risk,
+    verifier,
+    writer,
+)
 from agent.settings import config
 from agent.state import BidState
 from mcp_servers.common import approval_token

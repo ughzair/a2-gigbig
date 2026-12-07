@@ -1,15 +1,31 @@
-.PHONY: install api test lint eval
-install:
-	python -m pip install -e ".[dev]"
+.PHONY: install dev test eval seed demo lint
+PY ?= python
 
-api:
-	uvicorn apps.api.main:app --reload --port 8000
+install:
+	$(PY) -m pip install -e ".[dev]"
+	npm --prefix apps/web ci
+
+dev:
+	npm --prefix apps/web run build
+	$(PY) scripts/run_local.py
 
 test:
-	pytest -q
+	$(PY) -m pytest -q
 
 lint:
-	ruff check .
+	$(PY) -m ruff check .
+	$(PY) scripts/check_rules.py
 
 eval:
-	python -m evals.runners.run_demo_eval
+	$(PY) -m evals.runners.rag_eval
+	$(PY) -m evals.runners.ablation
+	$(PY) -m evals.runners.decision_eval --check
+	$(PY) -m evals.runners.gigsim_outcomes
+	$(PY) -m evals.runners.safety_eval
+
+seed:
+	$(PY) scripts/build_market_stats.py
+	$(PY) -m gigsim.generate
+
+demo:
+	$(PY) scripts/smoke.py 1

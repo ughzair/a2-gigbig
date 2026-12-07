@@ -1,23 +1,47 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
 [project]
-name = "gigbid-student-project"
-version = "0.1.0"
-description = "Student scaffold for the AI-4016 GigBid assignment"
+name = "gigbid"
+version = "1.0.0"
+description = "GigBid: a multi-agent freelancer copilot, with a standalone Portfolio MCP server"
+readme = "mcp_servers/portfolio/README.md"
 requires-python = ">=3.11"
 dependencies = [
-  "fastapi",
-  "uvicorn[standard]",
-  "pydantic",
-  "pyyaml",
-  "langgraph",
-  "langchain",
-  "langchain-mcp-adapters",
-  "mcp",
-  "httpx",
-  "python-dotenv",
+  "arq==0.28.0", "cryptography==51.0.1", "fastapi==0.165.2", "fastembed==0.9.1",
+  "httpx==0.29.0", "langchain-mcp-adapters==0.3.2", "langchain-openai==1.8.8",
+  "langgraph==1.2.25", "langgraph-checkpoint-postgres==3.2.1",
+  "langgraph-checkpoint-sqlite==3.1.3", "langgraph-supervisor==0.0.31", "mcp==1.30.0",
+  "networkx>=3.4", "numpy>=2.1", "psycopg[binary,pool]==3.3.9", "pydantic==2.14.4",
+  "pyjwt==2.15.1", "pypdf==7.3.0", "python-dotenv==1.2.4", "python-multipart==0.0.34",
+  "pyyaml", "qdrant-client==1.20.0", "rank-bm25==0.2.2", "redis==5.3.1",
+  "reportlab==5.1.3", "sqlalchemy==2.1.10", "uvicorn==0.56.0",
 ]
 
 [project.optional-dependencies]
-dev = ["pytest", "pytest-asyncio", "ruff", "mypy"]
+dev = ["pytest==9.2.0", "pytest-asyncio==1.5.0", "ruff==0.17.6"]
+
+[project.scripts]
+gigbid-portfolio-mcp = "mcp_servers.portfolio.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["agent", "rag", "mcp_servers", "gigsim"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"data/personas" = "data/personas"
+"data/policy_pack" = "data/policy_pack"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests", "mcp_servers"]
+pythonpath = ["."]
 
 [tool.ruff]
 line-length = 100
+extend-exclude = ["apps/web"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["B008", "B905", "B006"]  # FastAPI Depends; zip; literal defaults in tool schemas

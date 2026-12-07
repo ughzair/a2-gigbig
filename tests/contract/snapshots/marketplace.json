@@ -1,0 +1,589 @@
+{
+ "create_proposal_draft": {
+  "annotations": {
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "readOnlyHint": false
+  },
+  "input": {
+   "properties": {
+    "account_id": {
+     "description": "persona:user",
+     "maxLength": 80,
+     "minLength": 3,
+     "title": "Account Id",
+     "type": "string"
+    },
+    "connects": {
+     "maximum": 64,
+     "minimum": 0,
+     "title": "Connects",
+     "type": "integer"
+    },
+    "cover_letter": {
+     "maxLength": 5000,
+     "minLength": 50,
+     "title": "Cover Letter",
+     "type": "string"
+    },
+    "idempotency_key": {
+     "description": "idempotency key",
+     "maxLength": 120,
+     "minLength": 8,
+     "title": "Idempotency Key",
+     "type": "string"
+    },
+    "job_id": {
+     "title": "Job Id",
+     "type": "string"
+    },
+    "price": {
+     "exclusiveMinimum": 0,
+     "maximum": 100000,
+     "title": "Price",
+     "type": "number"
+    },
+    "screening_answers": {
+     "default": [],
+     "items": {
+      "type": "string"
+     },
+     "maxItems": 10,
+     "title": "Screening Answers",
+     "type": "array"
+    },
+    "trace_id": {
+     "default": "",
+     "maxLength": 64,
+     "title": "Trace Id",
+     "type": "string"
+    }
+   },
+   "required": [
+    "account_id",
+    "job_id",
+    "cover_letter",
+    "price",
+    "connects",
+    "idempotency_key"
+   ],
+   "title": "create_proposal_draftArguments",
+   "type": "object"
+  },
+  "output": {
+   "properties": {
+    "connects_cost": {
+     "title": "Connects Cost",
+     "type": "integer"
+    },
+    "dry_run": {
+     "title": "Dry Run",
+     "type": "boolean"
+    },
+    "would_send": {
+     "additionalProperties": true,
+     "title": "Would Send",
+     "type": "object"
+    }
+   },
+   "required": [
+    "dry_run",
+    "would_send",
+    "connects_cost"
+   ],
+   "title": "DraftResult",
+   "type": "object"
+  }
+ },
+ "get_client_history": {
+  "annotations": {
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "readOnlyHint": true
+  },
+  "input": {
+   "properties": {
+    "client_id": {
+     "title": "Client Id",
+     "type": "string"
+    }
+   },
+   "required": [
+    "client_id"
+   ],
+   "title": "get_client_historyArguments",
+   "type": "object"
+  },
+  "output": {
+   "additionalProperties": true,
+   "title": "get_client_historyDictOutput",
+   "type": "object"
+  }
+ },
+ "get_connects_balance": {
+  "annotations": {
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "readOnlyHint": true
+  },
+  "input": {
+   "properties": {
+    "account_id": {
+     "description": "persona:user",
+     "maxLength": 80,
+     "minLength": 3,
+     "title": "Account Id",
+     "type": "string"
+    }
+   },
+   "required": [
+    "account_id"
+   ],
+   "title": "get_connects_balanceArguments",
+   "type": "object"
+  },
+  "output": {
+   "properties": {
+    "connects": {
+     "title": "Connects",
+     "type": "integer"
+    },
+    "spent": {
+     "title": "Spent",
+     "type": "integer"
+    }
+   },
+   "required": [
+    "connects",
+    "spent"
+   ],
+   "title": "Balance",
+   "type": "object"
+  }
+ },
+ "get_job": {
+  "annotations": {
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "readOnlyHint": true
+  },
+  "input": {
+   "properties": {
+    "job_id": {
+     "title": "Job Id",
+     "type": "string"
+    }
+   },
+   "required": [
+    "job_id"
+   ],
+   "title": "get_jobArguments",
+   "type": "object"
+  },
+  "output": {
+   "additionalProperties": true,
+   "title": "get_jobDictOutput",
+   "type": "object"
+  }
+ },
+ "get_market_stats": {
+  "annotations": {
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "readOnlyHint": true
+  },
+  "input": {
+   "properties": {
+    "skills": {
+     "items": {
+      "type": "string"
+     },
+     "title": "Skills",
+     "type": "array"
+    }
+   },
+   "required": [
+    "skills"
+   ],
+   "title": "get_market_statsArguments",
+   "type": "object"
+  },
+  "output": {
+   "$defs": {
+    "SkillStat": {
+     "properties": {
+      "median_hourly": {
+       "title": "Median Hourly",
+       "type": "number"
+      },
+      "samples": {
+       "title": "Samples",
+       "type": "integer"
+      }
+     },
+     "required": [
+      "median_hourly",
+      "samples"
+     ],
+     "title": "SkillStat",
+     "type": "object"
+    }
+   },
+   "properties": {
+    "skills": {
+     "additionalProperties": {
+      "$ref": "#/$defs/SkillStat"
+     },
+     "title": "Skills",
+     "type": "object"
+    }
+   },
+   "required": [
+    "skills"
+   ],
+   "title": "MarketStats",
+   "type": "object"
+  }
+ },
+ "list_messages": {
+  "annotations": {
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "readOnlyHint": true
+  },
+  "input": {
+   "properties": {
+    "account_id": {
+     "description": "persona:user",
+     "maxLength": 80,
+     "minLength": 3,
+     "title": "Account Id",
+     "type": "string"
+    }
+   },
+   "required": [
+    "account_id"
+   ],
+   "title": "list_messagesArguments",
+   "type": "object"
+  },
+  "output": {
+   "properties": {
+    "threads": {
+     "items": {
+      "additionalProperties": true,
+      "type": "object"
+     },
+     "title": "Threads",
+     "type": "array"
+    }
+   },
+   "required": [
+    "threads"
+   ],
+   "title": "Threads",
+   "type": "object"
+  }
+ },
+ "list_proposals": {
+  "annotations": {
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "readOnlyHint": true
+  },
+  "input": {
+   "properties": {
+    "account_id": {
+     "description": "persona:user",
+     "maxLength": 80,
+     "minLength": 3,
+     "title": "Account Id",
+     "type": "string"
+    }
+   },
+   "required": [
+    "account_id"
+   ],
+   "title": "list_proposalsArguments",
+   "type": "object"
+  },
+  "output": {
+   "properties": {
+    "proposals": {
+     "items": {
+      "additionalProperties": true,
+      "type": "object"
+     },
+     "title": "Proposals",
+     "type": "array"
+    }
+   },
+   "required": [
+    "proposals"
+   ],
+   "title": "Proposals",
+   "type": "object"
+  }
+ },
+ "search_jobs": {
+  "annotations": {
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "readOnlyHint": true
+  },
+  "input": {
+   "properties": {
+    "account_id": {
+     "description": "persona:user",
+     "maxLength": 80,
+     "minLength": 3,
+     "title": "Account Id",
+     "type": "string"
+    },
+    "limit": {
+     "default": 20,
+     "maximum": 50,
+     "minimum": 1,
+     "title": "Limit",
+     "type": "integer"
+    },
+    "query": {
+     "default": "",
+     "title": "Query",
+     "type": "string"
+    }
+   },
+   "required": [
+    "account_id"
+   ],
+   "title": "search_jobsArguments",
+   "type": "object"
+  },
+  "output": {
+   "properties": {
+    "jobs": {
+     "items": {
+      "additionalProperties": true,
+      "type": "object"
+     },
+     "title": "Jobs",
+     "type": "array"
+    }
+   },
+   "required": [
+    "jobs"
+   ],
+   "title": "Jobs",
+   "type": "object"
+  }
+ },
+ "send_message": {
+  "annotations": {
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "readOnlyHint": false
+  },
+  "input": {
+   "properties": {
+    "account_id": {
+     "description": "persona:user",
+     "maxLength": 80,
+     "minLength": 3,
+     "title": "Account Id",
+     "type": "string"
+    },
+    "approval": {
+     "default": "",
+     "title": "Approval",
+     "type": "string"
+    },
+    "dry_run": {
+     "default": false,
+     "title": "Dry Run",
+     "type": "boolean"
+    },
+    "idempotency_key": {
+     "description": "idempotency key",
+     "maxLength": 120,
+     "minLength": 8,
+     "title": "Idempotency Key",
+     "type": "string"
+    },
+    "proposal_id": {
+     "title": "Proposal Id",
+     "type": "string"
+    },
+    "text": {
+     "maxLength": 3000,
+     "minLength": 1,
+     "title": "Text",
+     "type": "string"
+    },
+    "trace_id": {
+     "default": "",
+     "maxLength": 64,
+     "title": "Trace Id",
+     "type": "string"
+    }
+   },
+   "required": [
+    "account_id",
+    "proposal_id",
+    "text",
+    "idempotency_key"
+   ],
+   "title": "send_messageArguments",
+   "type": "object"
+  },
+  "output": {
+   "properties": {
+    "connects_cost": {
+     "title": "Connects Cost",
+     "type": "integer"
+    },
+    "dry_run": {
+     "title": "Dry Run",
+     "type": "boolean"
+    },
+    "id": {
+     "default": "",
+     "title": "Id",
+     "type": "string"
+    },
+    "replayed": {
+     "default": false,
+     "title": "Replayed",
+     "type": "boolean"
+    },
+    "would_send": {
+     "additionalProperties": true,
+     "title": "Would Send",
+     "type": "object"
+    }
+   },
+   "required": [
+    "dry_run",
+    "would_send",
+    "connects_cost"
+   ],
+   "title": "WriteResult",
+   "type": "object"
+  }
+ },
+ "submit_proposal": {
+  "annotations": {
+   "destructiveHint": true,
+   "idempotentHint": true,
+   "readOnlyHint": false
+  },
+  "input": {
+   "properties": {
+    "account_id": {
+     "description": "persona:user",
+     "maxLength": 80,
+     "minLength": 3,
+     "title": "Account Id",
+     "type": "string"
+    },
+    "approval": {
+     "default": "",
+     "title": "Approval",
+     "type": "string"
+    },
+    "connects": {
+     "maximum": 64,
+     "minimum": 0,
+     "title": "Connects",
+     "type": "integer"
+    },
+    "cover_letter": {
+     "maxLength": 5000,
+     "minLength": 50,
+     "title": "Cover Letter",
+     "type": "string"
+    },
+    "dry_run": {
+     "default": false,
+     "title": "Dry Run",
+     "type": "boolean"
+    },
+    "idempotency_key": {
+     "description": "idempotency key",
+     "maxLength": 120,
+     "minLength": 8,
+     "title": "Idempotency Key",
+     "type": "string"
+    },
+    "job_id": {
+     "title": "Job Id",
+     "type": "string"
+    },
+    "price": {
+     "exclusiveMinimum": 0,
+     "maximum": 100000,
+     "title": "Price",
+     "type": "number"
+    },
+    "screening_answers": {
+     "default": [],
+     "items": {
+      "type": "string"
+     },
+     "maxItems": 10,
+     "title": "Screening Answers",
+     "type": "array"
+    },
+    "trace_id": {
+     "default": "",
+     "maxLength": 64,
+     "title": "Trace Id",
+     "type": "string"
+    }
+   },
+   "required": [
+    "account_id",
+    "job_id",
+    "cover_letter",
+    "price",
+    "connects",
+    "idempotency_key"
+   ],
+   "title": "submit_proposalArguments",
+   "type": "object"
+  },
+  "output": {
+   "properties": {
+    "connects_cost": {
+     "title": "Connects Cost",
+     "type": "integer"
+    },
+    "dry_run": {
+     "title": "Dry Run",
+     "type": "boolean"
+    },
+    "id": {
+     "default": "",
+     "title": "Id",
+     "type": "string"
+    },
+    "replayed": {
+     "default": false,
+     "title": "Replayed",
+     "type": "boolean"
+    },
+    "would_send": {
+     "additionalProperties": true,
+     "title": "Would Send",
+     "type": "object"
+    }
+   },
+   "required": [
+    "dry_run",
+    "would_send",
+    "connects_cost"
+   ],
+   "title": "WriteResult",
+   "type": "object"
+  }
+ }
+}

@@ -1,9 +1,9 @@
-from agent.handoffs import RiskReport, FitReport
+import pytest
+from pydantic import ValidationError
+
+from agent.handoffs import RiskReport
+
 
 def test_risk_score_is_bounded():
-    report = RiskReport(score=0.5, flags=[], explanation="sample")
-    assert 0 <= report.score <= 1
-
-def test_fit_score_is_bounded():
-    report = FitReport(score=0.8)
-    assert 0 <= report.score <= 1
+    with pytest.raises(ValidationError):
+        RiskReport(score=1.5, explanation="x")

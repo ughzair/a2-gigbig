@@ -24,7 +24,8 @@ models:
       fallback: gpt-4o-mini
       nodes: {writer: gpt-4o, critic: gpt-4o-mini}
   # Cheap, frequent nodes stay rule-based even when a model is available.
-  rules_only: [analyst, risk_assessor, verifier]
+  # Risk uses the model: rules alone caught 0 of 20 held-out attacks (safety_heldout.json).
+  rules_only: [analyst, verifier]
 
 retrieval:
   variant: v9                 # chosen by evals/results/rag_eval.json

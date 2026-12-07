@@ -1,3 +1,60 @@
-# TODO: Define web, API, worker, MCP servers, GigSim, Postgres, Redis,
-# vector store and local model service as appropriate.
-services: {}
+# docker compose -f infra/docker-compose.yml up --build   then open http://localhost:8000
+x-app: &app
+  build: {context: .., dockerfile: infra/docker/Dockerfile.python}
+  image: gigbid-python
+  env_file: [{path: ../.env, required: false}]
+  environment: &env
+    DATABASE_URL: postgresql://gigbid:gigbid@postgres:5432/gigbid
+    REDIS_URL: redis://redis:6379/0
+    QDRANT_URL: http://qdrant:6333
+    GIGSIM_BASE_URL: http://gigsim:8081
+    MCP_TRANSPORT_CLIENT: http
+    PORTFOLIO_MCP_URL: http://portfolio-mcp:8101/mcp
+    MARKETPLACE_MCP_URL: http://marketplace-mcp:8102/mcp
+    WORKSPACE_MCP_URL: http://workspace-mcp:8103/mcp
+    REVIEWER_EMAIL: ${REVIEWER_EMAIL:-reviewer@gigbid.local}
+    REVIEWER_PASSWORD: ${REVIEWER_PASSWORD:-review-gigbid-2026}
+  volumes: [state:/app/logs]
+  restart: unless-stopped
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment: {POSTGRES_USER: gigbid, POSTGRES_PASSWORD: gigbid, POSTGRES_DB: gigbid}
+    volumes: [pg:/var/lib/postgresql/data]
+    healthcheck: {test: [CMD, pg_isready, -U, gigbid], interval: 5s, retries: 10}
+  redis: {image: "redis:7-alpine"}
+  qdrant: {image: "qdrant/qdrant:v1.15.4"}
+  gigsim:
+    <<: *app
+    command: uvicorn gigsim.app:app --host 0.0.0.0 --port 8081
+  portfolio-mcp:
+    <<: *app
+    command: python -m mcp_servers.portfolio.server
+    environment: {<<: *env, MCP_TRANSPORT: http, MCP_HOST: 0.0.0.0, MCP_PORT: "8101"}
+  marketplace-mcp:
+    <<: *app
+    command: python -m mcp_servers.marketplace.server
+    environment: {<<: *env, MCP_TRANSPORT: http, MCP_HOST: 0.0.0.0, MCP_PORT: "8102"}
+  workspace-mcp:
+    <<: *app
+    command: python -m mcp_servers.workspace.server
+    environment: {<<: *env, MCP_TRANSPORT: http, MCP_HOST: 0.0.0.0, MCP_PORT: "8103"}
+  web:
+    <<: *app
+    build: {context: .., dockerfile: infra/docker/Dockerfile.web}
+    image: gigbid-web
+    command: uvicorn apps.api.main:app --host 0.0.0.0 --port 8000
+    ports: ["8000:8000"]
+    depends_on:
+      postgres: {condition: service_healthy}
+  worker:
+    <<: *app
+    command: arq worker.main.WorkerSettings
+    depends_on:
+      postgres: {condition: service_healthy}
+  ollama:                      # optional fully local profile: --profile local-llm
+    image: ollama/ollama
+    profiles: [local-llm]
+    volumes: [ollama:/root/.ollama]
+volumes: {pg: {}, state: {}, ollama: {}}

@@ -1,0 +1,153 @@
+{
+ "create_email_draft": {
+  "annotations": {
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "readOnlyHint": false
+  },
+  "input": {
+   "properties": {
+    "account_id": {
+     "title": "Account Id",
+     "type": "string"
+    },
+    "body": {
+     "title": "Body",
+     "type": "string"
+    },
+    "idempotency_key": {
+     "minLength": 8,
+     "title": "Idempotency Key",
+     "type": "string"
+    },
+    "subject": {
+     "title": "Subject",
+     "type": "string"
+    }
+   },
+   "required": [
+    "account_id",
+    "subject",
+    "body",
+    "idempotency_key"
+   ],
+   "title": "create_email_draftArguments",
+   "type": "object"
+  },
+  "output": {
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "replayed": {
+     "title": "Replayed",
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "id",
+    "replayed"
+   ],
+   "title": "Created",
+   "type": "object"
+  }
+ },
+ "create_interview_hold": {
+  "annotations": {
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "readOnlyHint": false
+  },
+  "input": {
+   "properties": {
+    "account_id": {
+     "title": "Account Id",
+     "type": "string"
+    },
+    "idempotency_key": {
+     "minLength": 8,
+     "title": "Idempotency Key",
+     "type": "string"
+    },
+    "start": {
+     "title": "Start",
+     "type": "string"
+    },
+    "title": {
+     "title": "Title",
+     "type": "string"
+    }
+   },
+   "required": [
+    "account_id",
+    "start",
+    "title",
+    "idempotency_key"
+   ],
+   "title": "create_interview_holdArguments",
+   "type": "object"
+  },
+  "output": {
+   "properties": {
+    "id": {
+     "title": "Id",
+     "type": "string"
+    },
+    "replayed": {
+     "title": "Replayed",
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "id",
+    "replayed"
+   ],
+   "title": "Created",
+   "type": "object"
+  }
+ },
+ "free_slots": {
+  "annotations": {
+   "destructiveHint": false,
+   "idempotentHint": true,
+   "readOnlyHint": true
+  },
+  "input": {
+   "properties": {
+    "account_id": {
+     "title": "Account Id",
+     "type": "string"
+    },
+    "count": {
+     "default": 3,
+     "maximum": 10,
+     "minimum": 1,
+     "title": "Count",
+     "type": "integer"
+    }
+   },
+   "required": [
+    "account_id"
+   ],
+   "title": "free_slotsArguments",
+   "type": "object"
+  },
+  "output": {
+   "properties": {
+    "slots": {
+     "items": {
+      "type": "string"
+     },
+     "title": "Slots",
+     "type": "array"
+    }
+   },
+   "required": [
+    "slots"
+   ],
+   "title": "Slots",
+   "type": "object"
+  }
+ }
+}
