@@ -1,3 +1,3 @@
-def retrieve(query: str, index, k: int = 5):
-    # TODO: Implement the mandatory baseline: dense top-k cosine retrieval.
-    raise NotImplementedError
+"""V0: dense top-k cosine on the whole job post (baseline)."""
+def run(index, query):
+    return index.dense(query.job_text)

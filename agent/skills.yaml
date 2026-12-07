@@ -1,0 +1,47 @@
+# The system's own skill lexicon, worded independently of the simulator's phrasings.
+# name: [aliases], description used for semantic matching of unnamed skills.
+Python: {aliases: [python], desc: "general purpose programming and scripting in Python"}
+PyTorch: {aliases: [pytorch, torch], desc: "deep learning neural network training"}
+scikit-learn: {aliases: [scikit-learn, sklearn], desc: "classical machine learning models and cross validation"}
+LangChain: {aliases: [langchain], desc: "LLM application chains with prompts and tools"}
+LangGraph: {aliases: [langgraph], desc: "stateful agent workflows as graphs with checkpoints"}
+RAG: {aliases: [rag, retrieval augmented, retrieval-augmented], desc: "question answering over private documents with retrieved citations"}
+Pinecone: {aliases: [pinecone], desc: "vector database for embedding similarity search"}
+FastAPI: {aliases: [fastapi], desc: "asynchronous Python REST API endpoints"}
+Computer Vision: {aliases: [computer vision, opencv, yolo], desc: "image and video object detection"}
+NLP: {aliases: [nlp, natural language processing], desc: "text classification and information extraction"}
+MLflow: {aliases: [mlflow], desc: "experiment tracking and model registry"}
+Docker: {aliases: [docker, dockerfile], desc: "containerised packaging and deployment"}
+Celery: {aliases: [celery], desc: "asynchronous background task queue and workers"}
+AWS: {aliases: [aws, amazon web services, lambda, s3], desc: "Amazon cloud infrastructure"}
+React: {aliases: [react, react.js], desc: "component based user interfaces"}
+Next.js: {aliases: [next.js, nextjs], desc: "server side rendered React websites with routing"}
+TypeScript: {aliases: [typescript], desc: "statically typed JavaScript"}
+Node.js: {aliases: [node.js, nodejs, express], desc: "server side JavaScript backend"}
+PostgreSQL: {aliases: [postgresql, postgres], desc: "relational database schema design and query optimisation"}
+Django: {aliases: [django], desc: "Python web framework with admin panel"}
+Stripe: {aliases: [stripe], desc: "online payments, subscriptions and billing webhooks"}
+Tailwind CSS: {aliases: [tailwind], desc: "utility class responsive styling"}
+GraphQL: {aliases: [graphql], desc: "typed query API where clients choose fields"}
+Redis: {aliases: [redis], desc: "in-memory caching and rate limiting"}
+Playwright: {aliases: [playwright], desc: "end to end browser test automation"}
+Shopify: {aliases: [shopify, liquid theme], desc: "hosted online store customisation"}
+SQL: {aliases: [sql], desc: "database queries with joins and window functions"}
+Power BI: {aliases: [power bi, powerbi, dax], desc: "Microsoft business intelligence dashboards"}
+Tableau: {aliases: [tableau], desc: "interactive visual analytics workbooks"}
+pandas: {aliases: [pandas, dataframe], desc: "cleaning and transforming tabular data"}
+dbt: {aliases: [dbt], desc: "tested, versioned warehouse transformation models"}
+Airflow: {aliases: [airflow], desc: "scheduled data pipeline orchestration"}
+Excel: {aliases: [excel, spreadsheet, pivot table], desc: "spreadsheet formulas and pivot tables"}
+Looker Studio: {aliases: [looker studio, data studio], desc: "Google marketing reporting dashboards"}
+BigQuery: {aliases: [bigquery], desc: "Google cloud data warehouse"}
+A/B Testing: {aliases: [a/b test, ab test], desc: "controlled experiments and statistical significance"}
+Forecasting: {aliases: [forecast], desc: "time series demand prediction"}
+Unity: {aliases: [unity], desc: "3D game development"}
+Solidity: {aliases: [solidity, smart contract], desc: "blockchain smart contracts"}
+Swift: {aliases: [swift], desc: "iOS mobile apps"}
+Kotlin: {aliases: [kotlin], desc: "Android mobile apps"}
+Video Editing: {aliases: [video editing, video editor], desc: "editing and colour grading video"}
+SEO: {aliases: [seo], desc: "search engine ranking and keywords"}
+AutoCAD: {aliases: [autocad], desc: "engineering technical drawings"}
+SAP: {aliases: [sap], desc: "enterprise resource planning configuration"}
