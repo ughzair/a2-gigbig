@@ -1,26 +1,48 @@
 marketplace:
-  mode: gigsim
+  mode: gigsim                # gigsim | upwork
   max_requests_per_minute: 20
 
 models:
-  profile: open
-  nodes:
-    scout: qwen3-4b
-    analyst: qwen3-4b
-    risk_assessor: qwen3-4b
-    fit_matcher: qwen3-4b
-    pricing: qwen3-4b
-    writer: configure-your-model
-    critic: configure-your-model
-    client_liaison: configure-your-model
-  embeddings: nomic-embed-text
-  reranker: bge-reranker-v2-m3
+  profile: open               # open | paid | offline (deterministic rules, no LLM)
+  profiles:
+    open:
+      base_url: https://api.groq.com/openai/v1
+      api_key_env: GROQ_API_KEY
+      fallback: openai/gpt-oss-20b
+      nodes:
+        analyst: openai/gpt-oss-20b
+        risk_assessor: openai/gpt-oss-20b
+        writer: openai/gpt-oss-120b
+        verifier: openai/gpt-oss-20b
+        critic: openai/gpt-oss-20b
+        client_liaison: openai/gpt-oss-20b
+        judge: qwen/qwen3.8-27b
+        react: openai/gpt-oss-20b
+    paid:
+      base_url: https://api.openai.com/v1
+      api_key_env: OPENAI_API_KEY
+      fallback: gpt-4o-mini
+      nodes: {writer: gpt-4o, critic: gpt-4o-mini}
+  # Cheap, frequent nodes stay rule-based even when a model is available.
+  rules_only: [analyst, risk_assessor, verifier]
+
+retrieval:
+  variant: v9                 # chosen by evals/results/rag_eval.json
+  k: 6
 
 budgets:
   max_graph_steps: 30
   max_revisions: 2
   max_tokens_per_job: 12000
+  declared_p95_seconds_per_analysis: 10
+  declared_p95_seconds_per_proposal: 60
+  declared_usd_per_proposal: 0.0
 
 thresholds:
   minimum_fit_score: 0.60
-  maximum_risk_score: 0.70
+  watch_fit_score: 0.45
+  maximum_risk_score: 0.50
+
+scheduling:
+  gigsim_interval_minutes: 15
+  upwork_interval_minutes: 240
