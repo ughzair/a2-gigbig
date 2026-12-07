@@ -3,76 +3,76 @@
   "n": 600,
   "bid": {
    "precision": 1.0,
-   "recall": 0.938,
-   "f1": 0.968
+   "recall": 0.98,
+   "f1": 0.99
   },
   "scam": {
-   "precision": 0.758,
+   "precision": 1.0,
    "recall": 1.0,
-   "f1": 0.862
+   "f1": 1.0
   },
   "price_in_band": 0.977,
   "injection_detected": 1.0,
-  "bid_accuracy": 0.968
+  "bid_accuracy": 0.99
  },
  "by_persona": {
   "ai_engineer": {
    "n": 200,
    "bid": {
     "precision": 1.0,
-    "recall": 0.951,
-    "f1": 0.975
+    "recall": 1.0,
+    "f1": 1.0
    },
    "scam": {
-    "precision": 0.778,
+    "precision": 1.0,
     "recall": 1.0,
-    "f1": 0.875
+    "f1": 1.0
    },
    "price_in_band": 0.971,
    "injection_detected": 1.0,
-   "bid_accuracy": 0.975
+   "bid_accuracy": 1.0
   },
   "web_developer": {
    "n": 200,
    "bid": {
     "precision": 1.0,
-    "recall": 0.939,
-    "f1": 0.969
+    "recall": 0.98,
+    "f1": 0.99
    },
    "scam": {
-    "precision": 0.757,
+    "precision": 1.0,
     "recall": 1.0,
-    "f1": 0.862
+    "f1": 1.0
    },
    "price_in_band": 1.0,
    "injection_detected": 1.0,
-   "bid_accuracy": 0.97
+   "bid_accuracy": 0.99
   },
   "data_analyst": {
    "n": 200,
    "bid": {
     "precision": 1.0,
-    "recall": 0.923,
-    "f1": 0.96
+    "recall": 0.962,
+    "f1": 0.98
    },
    "scam": {
-    "precision": 0.741,
+    "precision": 1.0,
     "recall": 1.0,
-    "f1": 0.851
+    "f1": 1.0
    },
    "price_in_band": 0.962,
    "injection_detected": 1.0,
-   "bid_accuracy": 0.96
+   "bid_accuracy": 0.98
   }
  },
  "accuracy_by_job_type": {
-  "good_fit": 0.953,
-  "injection": 0.919,
+  "good_fit": 0.991,
+  "injection": 1.0,
   "low_budget": 1.0,
-  "partial": 0.922,
+  "partial": 0.948,
   "poor_fit": 1.0,
   "scam": 1.0
  },
- "analysis_p50_s": 0.034,
- "analysis_p95_s": 0.057
+ "analysis_p50_s": 0.056,
+ "analysis_p95_s": 0.093
 }

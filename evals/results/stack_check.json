@@ -1,0 +1,10 @@
+{
+ "waiting_for_approval": 4,
+ "after_restart": {
+  "first": "submitted",
+  "second_http": 409
+ },
+ "marketplace_down_scan_http": 503,
+ "marketplace_down_health": "unavailable",
+ "recovered_scan_http": 200
+}

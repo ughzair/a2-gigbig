@@ -51,8 +51,13 @@ def serve(mcp, default_port: int) -> None:
         mcp.run()
         return
     import uvicorn
+    from mcp.server.transport_security import TransportSecuritySettings
     from starlette.responses import JSONResponse
 
+    # Keep DNS rebinding protection on, but accept the compose service names.
+    hosts = os.getenv("MCP_ALLOWED_HOSTS", "localhost:*,127.0.0.1:*,portfolio-mcp:*,"
+                      "marketplace-mcp:*,workspace-mcp:*")
+    mcp.settings.transport_security = TransportSecuritySettings(allowed_hosts=hosts.split(","))
     inner = mcp.streamable_http_app()
     expected = f"Bearer {os.getenv('MCP_BEARER_TOKEN', 'dev-mcp-token')}".encode()
 

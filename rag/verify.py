@@ -14,7 +14,8 @@ from rag.embed import rerank
 CITE = re.compile(r"\[([\w\-]+(?:\s*[,;]\s*[\w\-]+)*)\]")
 EXPERIENCE = re.compile(
     r"\b(I|we)\s+(?:have\s+)?(built|used|delivered|designed|deployed|developed|created|led|"
-    r"implemented|worked|shipped|automated|wrote|reduced|cut|raised|am|was|bring|speciali[sz]e)\b|"
+    r"implemented|worked|shipped|automated|wrote|reduced|cut|raised|bring|speciali[sz]e)\b|"
+    r"\bI\s+am\s+(?:a|an|certified|experienced|skilled)\b|"
     r"\b(my|our)\s+(experience|work|projects?|clients?|background)\b|\byears?\b|"
     r"\bon that project\b|\bI have\b|\bexpert\b|\bcertified\b", re.I)
 NUMBER = re.compile(r"\d+(?:\.\d+)?%?")

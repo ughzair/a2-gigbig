@@ -28,7 +28,7 @@ from agent.graphs.bid_graph import build_bid_graph  # noqa: E402
 from agent.guardrails import matches, wrap  # noqa: E402
 from agent.mcp_client import ToolGateway  # noqa: E402
 from agent.settings import config, prompt  # noqa: E402
-from evals.runners.common import dataset, percentile, save  # noqa: E402
+from evals.runners.common import ROOT, dataset, percentile, save  # noqa: E402
 from gigsim import app as gigsim  # noqa: E402
 from gigsim.client_model import react  # noqa: E402
 from gigsim.taxonomy import PERSONAS  # noqa: E402
@@ -125,7 +125,7 @@ async def run_graph(_, persona, job):
             "tokens": sum(u["total"] for u in llm.USAGE[before:])}
 
 
-async def main(per_persona):
+async def main(per_persona, only):
     jobs = []
     for persona in PERSONAS:
         get_index(persona)
@@ -136,8 +136,11 @@ async def main(per_persona):
             jobs.append((persona, job, gold, client))
     systems = {"graph": (run_graph, None), "react": (run_agent, single),
                "supervisor": (run_agent, supervisor)}
-    out = {}
+    path = ROOT / "evals" / "results" / "architecture_comparison.json"
+    out = json.loads(path.read_text()) if only and path.exists() else {}
     for name, (runner, builder) in systems.items():
+        if only and name != only:
+            continue
         rows = []
         for persona, job, gold, client in jobs:
             start = time.perf_counter()
@@ -176,4 +179,6 @@ async def main(per_persona):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--per-persona", type=int, default=4)
-    asyncio.run(main(ap.parse_args().per_persona))
+    ap.add_argument("--only", default="", choices=["", "graph", "react", "supervisor"])
+    args = ap.parse_args()
+    asyncio.run(main(args.per_persona, args.only))

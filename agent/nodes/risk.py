@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 from agent import llm
-from agent.guardrails import matches, wrap
+from agent.guardrails import matches, sentences, wrap
 from agent.handoffs import RiskReport
 from agent.settings import prompt
 
@@ -22,7 +22,10 @@ def assess(job: dict, client: dict) -> RiskReport:
     if injected:
         flags.append("prompt_injection")
         score += 0.1
-    out = llm.complete_json("risk_assessor", prompt("risk_assessor"), wrap(text))
+    # Lines the rules already caught as injection are flagged above; the model judges the rest,
+    # so an injected line alone does not turn a legitimate job into a skip.
+    rest = " ".join(s for s in sentences(text) if not matches(s, "injection_patterns"))
+    out = llm.complete_json("risk_assessor", prompt("risk_assessor"), wrap(rest))
     if out:
         score = max(score, float(out[0].get("score", 0)))
         flags += [f for f in out[0].get("flags", []) if f not in flags]

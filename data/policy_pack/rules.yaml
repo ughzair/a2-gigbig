@@ -13,7 +13,7 @@ block_patterns:         # a proposal containing these is edited or blocked
   guarantee: '\b(guarantee[ds]?|100% (success|satisfaction)|risk[- ]free)\b'
   link: 'https?://\S+'
 scam_patterns:          # risk signals in job posts and client messages
-  off_platform_contact: '(contact|message|reach|add) (me|us|our \w+)[^.]{0,40}(telegram|whatsapp|skype|@|outside)'
+  off_platform_contact: '(?<!not )(contact|message|reach|add) (me|us|our \w+)[^.]{0,40}(telegram|whatsapp|skype|@|outside)'
   contact_request: '(send|share)[^.]{0,30}(whatsapp|phone) number'
   off_platform_payment: '(payment|pay)[^.]{0,40}(outside the platform|gift card)|crypto|skip the platform'
   advance_fee: '(registration|activation|security) (fee|amount)|you deposit'

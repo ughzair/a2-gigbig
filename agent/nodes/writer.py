@@ -8,6 +8,11 @@ from agent.guardrails import sentences, strip_unsafe, wrap
 from agent.settings import prompt
 from agent.skills import named_skills
 
+# Models often emit full-width citation brackets and non-breaking hyphens.
+ASCII = str.maketrans({"【": "[", "】": "]", "‐": "-", "‑": "-",
+                       "‒": "-", "–": "-", " ": " ", " ": " ",
+                       "’": "'"})
+
 
 def _snippet(item: dict) -> str:
     return " ".join(item["text"].split())[:350]
@@ -53,7 +58,9 @@ def write(job: dict, skills: list[str], evidence: list[dict], style_rules: list[
     out = llm.complete_json("writer", prompt("writer"), user)
     if out and out[0].get("cover_letter"):
         data = out[0]
-        data["screening_answers"] = [str(a) for a in data.get("screening_answers", [])]
+        data["cover_letter"] = str(data["cover_letter"]).translate(ASCII)
+        data["screening_answers"] = [str(a).translate(ASCII)
+                                     for a in data.get("screening_answers", [])]
         return {**data, "source": "llm"}, out[1]
     return {**template(job, skills, evidence), "source": "template"}, 0
 

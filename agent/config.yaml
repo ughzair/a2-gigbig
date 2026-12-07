@@ -12,7 +12,7 @@ models:
       nodes:
         analyst: openai/gpt-oss-20b
         risk_assessor: openai/gpt-oss-20b
-        writer: openai/gpt-oss-120b
+        writer: openai/gpt-oss-20b      # 20b vs 120b: evals/results/llm_eval.json
         verifier: openai/gpt-oss-20b
         critic: openai/gpt-oss-20b
         client_liaison: openai/gpt-oss-20b
