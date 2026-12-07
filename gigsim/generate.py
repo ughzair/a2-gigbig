@@ -106,9 +106,9 @@ def make_persona(rng: random.Random, pid: str) -> dict:
 
     reviews = []
     for i, pr in enumerate(rng.sample(projects, 12)):
-        text = (f"Great work on our {pr['title'].lower()}. "
-                f"{say(rng, rng.choice(pr['skills']), 0.5).replace('We ', 'They ').replace('I used', 'They used')} "
-                f"Communication was clear.")
+        said = say(rng, rng.choice(pr["skills"]), 0.5)
+        said = said.replace("We ", "They ").replace("I used", "They used")
+        text = f"Great work on our {pr['title'].lower()}. {said} Communication was clear."
         reviews.append({"id": f"{pid}-r{i:02d}", "project": pr["id"], "text": text,
                         "rating": rng.choice([4.5, 4.8, 5.0])})
         add("review", f"{pid}-r{i:02d}", pr, f"Client review: {pr['title']}", text)

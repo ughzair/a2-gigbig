@@ -1,0 +1,8 @@
+{
+ "n": 150,
+ "evidence_first_reply_rate": 0.66,
+ "question_first_reply_rate": 0.533,
+ "only_evidence_first_replied": 19,
+ "only_question_first_replied": 0,
+ "mcnemar_exact_p": 4e-06
+}

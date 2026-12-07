@@ -1,0 +1,44 @@
+{
+ "full": {
+  "recall@5": 0.94,
+  "coverage@5": 0.9806,
+  "mrr": 0.9667,
+  "ndcg@10": 0.9329,
+  "n": 120
+ },
+ "no_decomposition": {
+  "recall@5": 0.98,
+  "coverage@5": 0.8149,
+  "mrr": 0.9861,
+  "ndcg@10": 0.973,
+  "n": 120
+ },
+ "no_graph_edges": {
+  "recall@5": 0.8717,
+  "coverage@5": 0.9451,
+  "mrr": 0.9444,
+  "ndcg@10": 0.8473,
+  "n": 120
+ },
+ "no_own_skill_bonus": {
+  "recall@5": 0.9417,
+  "coverage@5": 0.9806,
+  "mrr": 0.9667,
+  "ndcg@10": 0.9335,
+  "n": 120
+ },
+ "no_industry_bonus": {
+  "recall@5": 0.9417,
+  "coverage@5": 0.9806,
+  "mrr": 0.9667,
+  "ndcg@10": 0.9324,
+  "n": 120
+ },
+ "no_outcome_bonus": {
+  "recall@5": 0.9433,
+  "coverage@5": 0.9826,
+  "mrr": 0.9667,
+  "ndcg@10": 0.9318,
+  "n": 120
+ }
+}

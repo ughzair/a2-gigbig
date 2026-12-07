@@ -1,0 +1,30 @@
+{
+ "writer_120b": {
+  "model": "openai/gpt-oss-120b",
+  "n": 15,
+  "claims_per_proposal": 4.67,
+  "unsupported_before": 1.2,
+  "unsupported_after": 0.0,
+  "judge_score": 3.47,
+  "judged": 15,
+  "reply_rate": 0.4,
+  "p50_s": 3.07,
+  "p95_s": 4.0,
+  "tokens_per_proposal": 1153,
+  "usd": 0.0
+ },
+ "writer_20b": {
+  "model": "openai/gpt-oss-20b",
+  "n": 15,
+  "claims_per_proposal": 3.4,
+  "unsupported_before": 1.6,
+  "unsupported_after": 0.0,
+  "judge_score": 3.6,
+  "judged": 15,
+  "reply_rate": 0.533,
+  "p50_s": 2.86,
+  "p95_s": 3.24,
+  "tokens_per_proposal": 1076,
+  "usd": 0.0
+ }
+}

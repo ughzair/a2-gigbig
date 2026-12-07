@@ -1,0 +1,66 @@
+{
+ "v0": {
+  "n": 150,
+  "reply_rate": 0.667,
+  "hire_rate": 0.18,
+  "mean_reply_probability": 0.6523,
+  "unsupported_per_proposal": 0.0,
+  "p95_s": 0.444
+ },
+ "v1": {
+  "n": 150,
+  "reply_rate": 0.653,
+  "hire_rate": 0.18,
+  "mean_reply_probability": 0.65,
+  "unsupported_per_proposal": 0.0,
+  "p95_s": 0.305
+ },
+ "v2": {
+  "n": 150,
+  "reply_rate": 0.66,
+  "hire_rate": 0.18,
+  "mean_reply_probability": 0.648,
+  "unsupported_per_proposal": 0.0,
+  "p95_s": 0.316
+ },
+ "v3": {
+  "n": 150,
+  "reply_rate": 0.66,
+  "hire_rate": 0.18,
+  "mean_reply_probability": 0.6513,
+  "unsupported_per_proposal": 0.0,
+  "p95_s": 3.505
+ },
+ "v4": {
+  "n": 150,
+  "reply_rate": 0.66,
+  "hire_rate": 0.18,
+  "mean_reply_probability": 0.648,
+  "unsupported_per_proposal": 0.0,
+  "p95_s": 0.327
+ },
+ "v5": {
+  "n": 150,
+  "reply_rate": 0.653,
+  "hire_rate": 0.18,
+  "mean_reply_probability": 0.6468,
+  "unsupported_per_proposal": 0.0,
+  "p95_s": 0.301
+ },
+ "v8": {
+  "n": 150,
+  "reply_rate": 0.66,
+  "hire_rate": 0.18,
+  "mean_reply_probability": 0.6481,
+  "unsupported_per_proposal": 0.0,
+  "p95_s": 4.43
+ },
+ "v9": {
+  "n": 150,
+  "reply_rate": 0.66,
+  "hire_rate": 0.18,
+  "mean_reply_probability": 0.6491,
+  "unsupported_per_proposal": 0.0,
+  "p95_s": 0.721
+ }
+}

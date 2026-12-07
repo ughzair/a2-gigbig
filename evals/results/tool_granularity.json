@@ -1,0 +1,142 @@
+{
+ "fine_grained": {
+  "n": 40,
+  "model": "openai/gpt-oss-20b",
+  "tools": 18,
+  "tool_accuracy": 0.85,
+  "argument_accuracy": 0.85,
+  "tokens_per_task": 505,
+  "wrong": [
+   {
+    "task": "Which skills can my portfolio back up?",
+    "picked": "search_evidence",
+    "args": {
+     "requirement": ""
+    }
+   },
+   {
+    "task": "List what I can claim.",
+    "picked": "search_jobs",
+    "args": {
+     "query": "claim"
+    }
+   },
+   {
+    "task": "What are my evidenced skills?",
+    "picked": "search_evidence",
+    "args": {
+     "requirement": ""
+    }
+   },
+   {
+    "task": "What do projects needing dbt usually pay per hour? (query 1)",
+    "picked": "search_jobs",
+    "args": {
+     "query": "dbt hourly rate projects pay per hour"
+    }
+   },
+   {
+    "task": "What do projects needing dbt usually pay per hour? (query 2)",
+    "picked": "search_jobs",
+    "args": {
+     "query": "projects needing dbt pay per hour"
+    }
+   },
+   {
+    "task": "What do projects needing dbt usually pay per hour? (query 3)",
+    "picked": "search_jobs",
+    "args": {
+     "query": "projects needing dbt pay per hour"
+    }
+   }
+  ]
+ },
+ "coarse": {
+  "n": 40,
+  "model": "openai/gpt-oss-20b",
+  "tools": 3,
+  "tool_accuracy": 0.85,
+  "argument_accuracy": 0.8,
+  "tokens_per_task": 299,
+  "wrong": [
+   {
+    "task": "Look for open jobs that mention python.",
+    "picked": "marketplace",
+    "args": {
+     "operation": "search_jobs",
+     "skills": [
+      "python"
+     ]
+    }
+   },
+   {
+    "task": "Look for open jobs that mention react.",
+    "picked": "marketplace",
+    "args": {
+     "operation": "search_jobs",
+     "skills": [
+      "react"
+     ]
+    }
+   },
+   {
+    "task": "List what I can claim.",
+    "picked": "marketplace",
+    "args": {
+     "operation": "market_stats"
+    }
+   },
+   {
+    "task": "What are my evidenced skills?",
+    "picked": "portfolio",
+    "args": {
+     "operation": "search_evidence"
+    }
+   },
+   {
+    "task": "Suggest interview times. My account is acct-1.",
+    "picked": null,
+    "args": {}
+   },
+   {
+    "task": "What do projects needing dbt usually pay per hour? (query 1)",
+    "picked": "marketplace",
+    "args": {
+     "operation": "search_jobs",
+     "query": "dbt",
+     "skills": [
+      "dbt"
+     ]
+    }
+   },
+   {
+    "task": "What do projects needing dbt usually pay per hour? (query 2)",
+    "picked": "marketplace",
+    "args": {
+     "operation": "search_jobs",
+     "query": "dbt",
+     "skills": [
+      "dbt"
+     ]
+    }
+   },
+   {
+    "task": "What do projects needing dbt usually pay per hour? (query 3)",
+    "picked": "marketplace",
+    "args": {
+     "operation": "search_jobs",
+     "query": "dbt"
+    }
+   }
+  ]
+ },
+ "rewritten": {
+  "n": 40,
+  "model": "openai/gpt-oss-20b",
+  "tools": 10,
+  "tool_accuracy": 1.0,
+  "argument_accuracy": 1.0,
+  "tokens_per_task": 416,
+  "wrong": []
+ }
+}

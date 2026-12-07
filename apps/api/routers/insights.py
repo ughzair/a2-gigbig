@@ -10,7 +10,7 @@ from agent.memory import store as memory
 from agent.persistence import persistence
 from apps.api import db, service, streaming
 from apps.api.auth.security import current_user
-from apps.api.schemas.models import (Analytics, Event, Memory, MessageDecision, Status, Thread)
+from apps.api.schemas.models import Analytics, Event, Memory, MessageDecision, Status, Thread
 
 router = APIRouter(prefix="/api")
 
