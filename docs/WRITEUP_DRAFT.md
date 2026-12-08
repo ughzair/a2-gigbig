@@ -105,3 +105,11 @@ that, and bid-or-skip F1 moved from 0.968 to 0.990.
 I started this project thinking the hard part would be getting agents to write good proposals.
 The writing turned out to be the easier part to measure and to improve. Knowing whether a defense
 works on words you have not seen is much harder, and a green dashboard will not tell you.
+
+## If you are building something similar
+
+Three questions are worth asking before trusting a filter. Who wrote the attacks it was tested
+on? What happens to a legitimate request that merely contains an attack? And if the filter
+misses, what is the worst thing the system can still do? My answers were, at first, "I did",
+"it gets thrown away" and "write a false claim into a proposal". Each one pointed to a different
+fix, and only one of the three fixes was a better filter.

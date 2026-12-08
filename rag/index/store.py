@@ -28,6 +28,7 @@ class Index:
         self.chunks: list[tuple[str, str]] = []  # (item id, chunk text)
         self.item_skills: dict[str, list[str]] = {}
         self._wins: dict[str, float] = defaultdict(float)
+        self.bm25 = None  # built once there is something to index
         self.client.create_collection(
             self.collection,
             vectors_config=models.VectorParams(size=embed(["x"]).shape[1],
@@ -64,6 +65,8 @@ class Index:
         return _best_per_item([(self.chunks[h.id][0], h.score) for h in hits])
 
     def sparse(self, query: str, limit: int = 40) -> list[tuple[str, float]]:
+        if self.bm25 is None:
+            return []
         scores = self.bm25.get_scores(tokens(query))
         order = sorted(range(len(scores)), key=lambda i: -scores[i])[:limit]
         return _best_per_item([(self.chunks[i][0], float(scores[i])) for i in order

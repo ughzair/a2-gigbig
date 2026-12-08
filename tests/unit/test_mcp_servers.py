@@ -48,3 +48,16 @@ async def test_submit_needs_approval_and_is_idempotent(world):
 async def test_agents_only_get_their_own_tools(world):
     with pytest.raises(PermissionError):
         await ToolGateway("fit_matcher").call("marketplace", "submit_proposal", {})
+
+
+async def test_portfolio_works_on_a_users_own_folder(world, tmp_path, monkeypatch):
+    folder = tmp_path / "mine"
+    folder.mkdir()
+    (folder / "shop.md").write_text("I used Django and Stripe to build a shop checkout.")
+    monkeypatch.setenv("PORTFOLIO_PERSONA", "my_profile")
+    monkeypatch.setenv("PORTFOLIO_DIR", str(folder))
+    async with connect(portfolio.mcp._mcp_server) as s:
+        skills = (await s.call_tool("list_skills", {})).structuredContent["skills"]
+        found = (await s.call_tool("search_evidence",
+                                   {"requirement": "payments"})).structuredContent["items"]
+    assert {"Django", "Stripe"} <= set(skills) and found[0]["title"] == "shop"
