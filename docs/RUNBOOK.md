@@ -18,12 +18,24 @@ The reviewer account is `REVIEWER_EMAIL` and `REVIEWER_PASSWORD`. Without them,
 docker compose -f infra/docker-compose.yml up --build
 ```
 
-## Deploy (one container)
+## Public link (tunnel from a laptop)
 
-The root `Dockerfile` serves the web app and API on port 7860 with GigSim and the MCP servers in
-the same container. It fits a Hugging Face Docker Space or any container host. Set these as
-secrets: `APP_SECRET_KEY`, `GROQ_API_KEY`, `REVIEWER_EMAIL`, `REVIEWER_PASSWORD`. SQLite state is
-lost when a free host restarts; set `DATABASE_URL` to a hosted Postgres to keep it.
+The app is not on a cloud host. An ngrok tunnel gives the local app a public address.
+
+1. In `.env`, set `APP_SECRET_KEY` (long random text), `REVIEWER_EMAIL` and `REVIEWER_PASSWORD`.
+   Do not use the local defaults, because they are public in this repository.
+2. Delete `logs/` once, so that no account with a default password remains.
+3. Start the app: `python scripts/run_local.py`.
+4. In a second terminal: `ngrok http 8000`.
+
+Keep the laptop plugged in, awake and online. Only port 8000 is exposed; GigSim on port 8081 stays
+local. ngrok's free plan shows a warning page on the first visit (press **Visit Site**) and has
+monthly traffic limits.
+
+## Deploy to a container host (not done)
+
+The root `Dockerfile` serves the web app and API on port 7860. It used about 660 MB at peak in a
+local test, so a host should have at least 1 GB of memory.
 
 ## Schedules
 

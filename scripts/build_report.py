@@ -324,8 +324,10 @@ T("Table 10. Budgets against measurements.", [
 P("One optimization that helped is skipping early: in the graph run, skipped jobs used about 300 "
   "to 450 tokens, whereas drafted jobs used about 2,000.")
 S("What was not done")
-P("There is no public deployment, demo video or published write-up at the time of writing; these "
-  "need my own accounts. Live Upwork mode and GitHub ingestion are written but untested. The "
+P("The app is not on a cloud host. For the public URL, I use an ngrok tunnel to the app on my "
+  "laptop. Therefore, the link works only while the laptop is on and connected, and it should not "
+  "be treated as a production deployment. There is also no demo video or published write-up at "
+  "the time of writing. Live Upwork mode and GitHub ingestion are written but untested. The "
   "judge calibration needs 30 labels from me, and no human panel rated proposals. V6 and V7 were "
   "not implemented. The LangSmith public traces were not produced. The open profile was compared "
   "with two hosted models only; no local model was measured, and no paid profile was run.")

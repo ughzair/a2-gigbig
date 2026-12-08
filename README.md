@@ -6,8 +6,8 @@ approves it.
 
 ![30-second demo](docs/images/demo.gif)
 
-**Live link:** not deployed yet. **Demo video:** not recorded yet. **Public traces:** not
-published yet. **Report:** [docs/GigBid_RnD_Report.pdf](docs/GigBid_RnD_Report.pdf).
+**Live link:** to be added. It is a tunnel to my laptop, not a cloud host, so it works only while
+the laptop is on. **Demo video:** not recorded yet. **Public traces:** not published yet. **Report:** [docs/GigBid_RnD_Report.pdf](docs/GigBid_RnD_Report.pdf).
 
 > The instructor's GigSim, persona data and dev set were not available to me. `gigsim/` and the
 > corpora here are my own synthetic stand-in, so the numbers below are not comparable with the
@@ -75,7 +75,7 @@ differently. Rules plus a small model caught 18, with 2 false alarms in 10 harml
 
 ## Not done or not tested
 
-Public deployment, demo video, published write-up, LangSmith public traces, judge calibration
+Cloud deployment (the public link is a tunnel to my laptop), demo video, published write-up, LangSmith public traces, judge calibration
 (sheet ready in `evals/results/judge_labels.csv`), human panel, live Upwork mode (written,
 untested), GitHub MCP ingestion (written, untested), variants V6 and V7, the 2 November policy
 update (not received), a local-model profile.

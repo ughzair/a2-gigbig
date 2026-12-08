@@ -5,7 +5,10 @@ import subprocess
 import sys
 from pathlib import Path
 
+from dotenv import load_dotenv
+
 ROOT = Path(__file__).resolve().parents[1]
+load_dotenv(ROOT / ".env")  # before the defaults below, so .env can override them
 env = os.environ | {"PYTHONPATH": str(ROOT)}
 env.setdefault("REVIEWER_EMAIL", "reviewer@gigbid.local")
 env.setdefault("REVIEWER_PASSWORD", "review-gigbid-2026")
